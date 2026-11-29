@@ -1824,5 +1824,22 @@
       "volume",
       "rsi_low"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 58802.16,
+    "exit": 58331.74272,
+    "pnl_pct": 0.6,
+    "pnl_usd": 0.29,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "swing",
+    "close_time": "2026-11-29T10:31:57.621328+00:00",
+    "balance_after": 96.74,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
