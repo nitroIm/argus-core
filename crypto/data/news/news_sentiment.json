@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T10:05:39.096738+00:00",
+  "generated_at": "2026-11-29T11:05:37.004740+00:00",
   "total_news": 106,
-  "avg_sentiment": -0.483,
+  "avg_sentiment": -0.511,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 12,
   "bearish_count": 43,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:39.011952+00:00",
-      "effective_weight": 1.8,
+      "collected_at": "2026-11-29T11:05:36.960346+00:00",
+      "effective_weight": 1.2,
       "title_original": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:38.014985+00:00",
+      "collected_at": "2026-11-29T11:05:35.708917+00:00",
       "effective_weight": 1.0,
       "title_original": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:37.925184+00:00",
+      "collected_at": "2026-11-29T11:05:35.597077+00:00",
       "effective_weight": 0.8,
       "title_original": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:38.107797+00:00",
+      "collected_at": "2026-11-29T11:05:35.836183+00:00",
       "effective_weight": 0.8,
       "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:38.108064+00:00",
+      "collected_at": "2026-11-29T11:05:35.836255+00:00",
       "effective_weight": 0.8,
       "title_original": "Hedge Funds Out, Advisors In: Who Really Owns the Bitcoin ETFs?",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-11-29T10:38:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.2,
+      "collected_at": "2026-11-29T11:05:35.357049+00:00",
+      "effective_weight": 1.56,
+      "title_original": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+      "cross_check": 1
+    },
     {
       "title": "CZ: Нынешний медвежий рынок лучше любого другого медвежьего рынка",
       "url": "https://forklog.com/exclusive/cz-nyneshnij-medvezhij-rynok-luchshe-lyubogo-drugogo-medvezhego-rynka",
@@ -145,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:39.012020+00:00",
+      "collected_at": "2026-11-29T11:05:36.960383+00:00",
       "effective_weight": 0.96,
       "title_original": "CZ: Нынешний медвежий рынок лучше любого другого медвежьего рынка",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:39.012084+00:00",
+      "collected_at": "2026-11-29T11:05:36.960420+00:00",
       "effective_weight": 0.96,
       "title_original": "Goldman Sachs увидел риск переоценки акций Unitree на 48%",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:39.012153+00:00",
+      "collected_at": "2026-11-29T11:05:36.960456+00:00",
       "effective_weight": 0.96,
       "title_original": "На BBW рассказали об использовании ИИ во время взлома Binance",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:39.012215+00:00",
+      "collected_at": "2026-11-29T11:05:36.960490+00:00",
       "effective_weight": 0.96,
       "title_original": "Связанный с Трампом токен WLFI обвалился более чем на 50%",
       "cross_check": 1
-    },
-    {
-      "title": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T02:30:47+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T10:05:37.924854+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
-      "cross_check": 4
     }
   ]
 }
