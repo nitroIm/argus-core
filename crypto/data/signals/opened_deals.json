@@ -22,5 +22,19 @@
       "volume",
       "rsi_low"
     ]
+  },
+  "swing": {
+    "type": "LONG",
+    "entry": 58457.05,
+    "sl": 58046.51928571428,
+    "tp1": 58924.7064,
+    "tp2": 59626.191000000006,
+    "size_left_pct": 100,
+    "tp1_hit": false,
+    "open_time": "2026-11-29T11:02:08.597401+00:00",
+    "active_signals": [
+      "volume",
+      "rsi_low"
+    ]
   }
 }
