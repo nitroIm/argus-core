@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:11:48.204547+00:00",
+  "updated_at": "2026-11-29T17:11:44.594036+00:00",
   "force_reset_old": false,
   "global": {
     "fee_pct": 0.001,
@@ -65,12 +65,12 @@
     "threshold_long": 1.5,
     "threshold_short": 1.5,
     "weights": {
-      "macd": 0.17,
-      "ema": 0.17,
-      "volume": 0.17,
-      "rsi_low": 3.258,
-      "rsi_mid": 0.17,
-      "rsi_high": 2.062
+      "macd": 0.168,
+      "ema": 0.168,
+      "volume": 0.168,
+      "rsi_low": 3.294,
+      "rsi_mid": 0.168,
+      "rsi_high": 2.035
     },
     "trailing_activation_pct": 2.0,
     "trailing_atr_multiplier": 4.5
@@ -83,12 +83,12 @@
     "threshold_long": 4.2,
     "threshold_short": 1.5,
     "weights": {
-      "macd": 0.133,
-      "ema": 0.133,
-      "volume": 1.614,
-      "rsi_low": 3.802,
-      "rsi_mid": 0.133,
-      "rsi_high": 0.185
+      "macd": 0.132,
+      "ema": 0.132,
+      "volume": 1.606,
+      "rsi_low": 3.785,
+      "rsi_mid": 0.132,
+      "rsi_high": 0.212
     },
     "trailing_activation_pct": 2.2,
     "trailing_atr_multiplier": 5.0
