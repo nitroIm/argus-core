@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T23:05:39.496434+00:00",
-  "total_news": 94,
-  "avg_sentiment": -0.548,
+  "generated_at": "2026-11-29T00:05:42.125152+00:00",
+  "total_news": 95,
+  "avg_sentiment": -0.559,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 10,
-  "bearish_count": 43,
-  "neutral_count": 41,
+  "bearish_count": 42,
+  "neutral_count": 43,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
@@ -22,10 +22,10 @@
     "Bitcoin.com": {
       "total": 8,
       "bull": 1,
-      "bear": 7
+      "bear": 6
     },
     "CryptoSlate": {
-      "total": 6,
+      "total": 7,
       "bull": 0,
       "bear": 2
     },
@@ -42,23 +42,6 @@
   },
   "top_bullish": [
     {
-      "title": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
-      "url": "https://cryptopotato.com/rwas-are-quietly-taking-over-crypto-heres-where-the-real-adoption-is-happening/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-28T22:45:28+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.462263+00:00",
-      "effective_weight": 1.5,
-      "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
-      "cross_check": 1
-    },
-    {
       "title": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
       "url": "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
       "source": "Bitcoin.com",
@@ -70,9 +53,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.256600+00:00",
+      "collected_at": "2026-11-29T00:05:40.585899+00:00",
       "effective_weight": 1.0,
       "title_original": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
+      "cross_check": 1
+    },
+    {
+      "title": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
+      "url": "https://cryptopotato.com/rwas-are-quietly-taking-over-crypto-heres-where-the-real-adoption-is-happening/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-28T22:45:28+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-29T00:05:40.810603+00:00",
+      "effective_weight": 1.0,
+      "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
       "cross_check": 1
     },
     {
@@ -87,7 +87,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.462418+00:00",
+      "collected_at": "2026-11-29T00:05:40.810723+00:00",
       "effective_weight": 1.0,
       "title_original": "Hedge Funds Out, Advisors In: Who Really Owns the Bitcoin ETFs?",
       "cross_check": 1
@@ -104,7 +104,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:39.430579+00:00",
+      "collected_at": "2026-11-29T00:05:42.060921+00:00",
       "effective_weight": 0.96,
       "title_original": "В Малайзии запустят первый в мире шариатский спотовый биткоин-ETF",
       "cross_check": 1
@@ -121,7 +121,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.013378+00:00",
+      "collected_at": "2026-11-29T00:05:40.299489+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 1
@@ -140,7 +140,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.256531+00:00",
+      "collected_at": "2026-11-29T00:05:40.585837+00:00",
       "effective_weight": 1.0,
       "title_original": "Pavel Durov and CZ Warn iPhone Users of Massive iOS Hacks",
       "cross_check": 1
@@ -157,7 +157,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.256665+00:00",
+      "collected_at": "2026-11-29T00:05:40.585955+00:00",
       "effective_weight": 1.0,
       "title_original": "Liquid Network Hackers Move 598.5 BTC After Months of Dormancy",
       "cross_check": 1
@@ -174,7 +174,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.256732+00:00",
+      "collected_at": "2026-11-29T00:05:40.586010+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds",
       "cross_check": 1
@@ -191,7 +191,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.357851+00:00",
+      "collected_at": "2026-11-29T00:05:40.691690+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink",
       "cross_check": 1
@@ -208,7 +208,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-28T23:05:38.462332+00:00",
+      "collected_at": "2026-11-29T00:05:40.810665+00:00",
       "effective_weight": 1.0,
       "title_original": "Binance Hackers Have Moved $600M Through THORChain: Report",
       "cross_check": 1
