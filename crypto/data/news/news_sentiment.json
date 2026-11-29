@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T06:05:34.896215+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.554,
+  "generated_at": "2026-11-29T07:05:42.243643+00:00",
+  "total_news": 98,
+  "avg_sentiment": -0.593,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 12,
-  "bearish_count": 44,
-  "neutral_count": 50,
+  "bullish_count": 9,
+  "bearish_count": 42,
+  "neutral_count": 47,
   "fake_count": 0,
   "cross_confirmed": 13,
   "by_source": {
@@ -31,13 +31,8 @@
     },
     "CryptoPotato": {
       "total": 29,
-      "bull": 4,
-      "bear": 13
-    },
-    "Bitcoinist": {
-      "total": 8,
-      "bull": 2,
-      "bear": 3
+      "bull": 3,
+      "bear": 14
     },
     "ForkLog": {
       "total": 13,
@@ -58,7 +53,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:34.848675+00:00",
+      "collected_at": "2026-11-29T07:05:42.193500+00:00",
       "effective_weight": 0.96,
       "title_original": "В Малайзии запустят первый в мире шариатский спотовый биткоин-ETF",
       "cross_check": 1
@@ -75,7 +70,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:33.776150+00:00",
+      "collected_at": "2026-11-29T07:05:41.211105+00:00",
       "effective_weight": 0.8,
       "title_original": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
       "cross_check": 1
@@ -92,7 +87,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:33.959668+00:00",
+      "collected_at": "2026-11-29T07:05:41.304679+00:00",
       "effective_weight": 0.8,
       "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
       "cross_check": 1
@@ -109,7 +104,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:33.959745+00:00",
+      "collected_at": "2026-11-29T07:05:41.304766+00:00",
       "effective_weight": 0.8,
       "title_original": "Hedge Funds Out, Advisors In: Who Really Owns the Bitcoin ETFs?",
       "cross_check": 1
@@ -126,13 +121,30 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:33.429507+00:00",
+      "collected_at": "2026-11-29T07:05:41.065755+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "World Liberty Dumped ETH to Defend WLFI Loan but WLFI Crashes to Another ATL",
+      "url": "https://cryptopotato.com/world-liberty-dumped-eth-to-defend-wlfi-loan-but-wlfi-crashes-to-another-atl/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T06:51:01+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.5,
+      "freshness": 1.5,
+      "fake_score": 0.2,
+      "collected_at": "2026-11-29T07:05:41.304578+00:00",
+      "effective_weight": 1.2,
+      "title_original": "World Liberty Dumped ETH to Defend WLFI Loan but WLFI Crashes to Another ATL",
+      "cross_check": 3
+    },
     {
       "title": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
       "url": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/",
@@ -145,7 +157,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:33.775980+00:00",
+      "collected_at": "2026-11-29T07:05:41.210899+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
       "cross_check": 4
@@ -162,7 +174,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:34.848475+00:00",
+      "collected_at": "2026-11-29T07:05:42.193264+00:00",
       "effective_weight": 0.96,
       "title_original": "CZ: Нынешний медвежий рынок лучше любого другого медвежьего рынка",
       "cross_check": 1
@@ -179,7 +191,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:34.848518+00:00",
+      "collected_at": "2026-11-29T07:05:42.193313+00:00",
       "effective_weight": 0.96,
       "title_original": "Goldman Sachs увидел риск переоценки акций Unitree на 48%",
       "cross_check": 1
@@ -196,26 +208,9 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:34.848565+00:00",
+      "collected_at": "2026-11-29T07:05:42.193368+00:00",
       "effective_weight": 0.96,
       "title_original": "На BBW рассказали об использовании ИИ во время взлома Binance",
-      "cross_check": 1
-    },
-    {
-      "title": "Связанный с Трампом токен WLFI обвалился более чем на 50%",
-      "url": "https://forklog.com/news/svyazannyj-s-trampom-token-wlfi-obvalilsya-bolee-chem-na-50",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-11-28T11:12:51+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T06:05:34.848600+00:00",
-      "effective_weight": 0.96,
-      "title_original": "Связанный с Трампом токен WLFI обвалился более чем на 50%",
       "cross_check": 1
     }
   ]
