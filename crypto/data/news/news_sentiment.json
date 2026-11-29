@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T20:05:38.125189+00:00",
-  "total_news": 105,
-  "avg_sentiment": -0.602,
+  "generated_at": "2026-11-29T21:05:36.892486+00:00",
+  "total_news": 103,
+  "avg_sentiment": -0.627,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 11,
+  "bullish_count": 10,
   "bearish_count": 48,
-  "neutral_count": 46,
+  "neutral_count": 45,
   "fake_count": 0,
   "cross_confirmed": 11,
   "by_source": {
@@ -25,12 +25,12 @@
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 8,
-      "bull": 1,
+      "total": 7,
+      "bull": 0,
       "bear": 3
     },
     "CryptoPotato": {
-      "total": 29,
+      "total": 28,
       "bull": 3,
       "bear": 17
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:37.024408+00:00",
+      "collected_at": "2026-11-29T21:05:35.763663+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
       "cross_check": 1
@@ -75,26 +75,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:38.063179+00:00",
+      "collected_at": "2026-11-29T21:05:36.832642+00:00",
       "effective_weight": 0.96,
       "title_original": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
-      "cross_check": 1
-    },
-    {
-      "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-      "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T08:30:14+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:36.873426+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
       "cross_check": 1
     },
     {
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:37.024881+00:00",
+      "collected_at": "2026-11-29T21:05:35.764113+00:00",
       "effective_weight": 0.8,
       "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
       "cross_check": 1
@@ -126,9 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:36.468004+00:00",
+      "collected_at": "2026-11-29T21:05:34.996037+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
+      "cross_check": 1
+    },
+    {
+      "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
+      "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-11-27T13:44:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-29T21:05:34.996295+00:00",
+      "effective_weight": 0.65,
+      "title_original": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
       "cross_check": 1
     }
   ],
@@ -143,10 +143,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.2,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:36.797108+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-11-29T21:05:35.475411+00:00",
+      "effective_weight": 1.0,
       "title_original": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
       "cross_check": 2
     },
@@ -162,7 +162,7 @@
       "bear_weight": 3.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:36.797274+00:00",
+      "collected_at": "2026-11-29T21:05:35.475578+00:00",
       "effective_weight": 1.0,
       "title_original": "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
       "cross_check": 2
@@ -179,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:36.873136+00:00",
+      "collected_at": "2026-11-29T21:05:35.634273+00:00",
       "effective_weight": 1.0,
       "title_original": "S&P cuts France’s credit outlook. What Bitcoin traders should watch Monday",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:36.873205+00:00",
+      "collected_at": "2026-11-29T21:05:35.634342+00:00",
       "effective_weight": 1.0,
       "title_original": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T20:05:37.024354+00:00",
+      "collected_at": "2026-11-29T21:05:35.763608+00:00",
       "effective_weight": 1.0,
       "title_original": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?",
       "cross_check": 2
