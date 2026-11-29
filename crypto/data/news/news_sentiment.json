@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T08:05:39.470907+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.566,
+  "generated_at": "2026-11-29T09:05:46.157157+00:00",
+  "total_news": 97,
+  "avg_sentiment": -0.514,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 11,
-  "bearish_count": 44,
-  "neutral_count": 51,
+  "bullish_count": 10,
+  "bearish_count": 40,
+  "neutral_count": 47,
   "fake_count": 0,
-  "cross_confirmed": 16,
+  "cross_confirmed": 13,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
@@ -26,41 +26,36 @@
     },
     "CryptoSlate": {
       "total": 7,
-      "bull": 0,
-      "bear": 2
+      "bull": 1,
+      "bear": 1
     },
     "CryptoPotato": {
       "total": 29,
       "bull": 3,
       "bear": 14
     },
-    "Bitcoinist": {
-      "total": 8,
-      "bull": 2,
-      "bear": 3
-    },
     "ForkLog": {
-      "total": 13,
+      "total": 12,
       "bull": 2,
       "bear": 5
     }
   },
   "top_bullish": [
     {
-      "title": "В Малайзии запустят первый в мире шариатский спотовый биткоин-ETF",
-      "url": "https://forklog.com/v-malajzii-zapustyat-pervyj-v-mire-shariatskij-spotovyj-bitkoin-etf",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-11-28T08:55:00+00:00",
+      "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
+      "url": "https://cryptoslate.com/grayscale-ethereum-etf-cash-redemptions-staked-ether/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T08:30:14+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 0.8,
+      "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:39.385639+00:00",
-      "effective_weight": 0.96,
-      "title_original": "В Малайзии запустят первый в мире шариатский спотовый биткоин-ETF",
+      "collected_at": "2026-11-29T09:05:45.206460+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
       "cross_check": 1
     },
     {
@@ -75,7 +70,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:38.348197+00:00",
+      "collected_at": "2026-11-29T09:05:45.154371+00:00",
       "effective_weight": 0.8,
       "title_original": "Blackrock Leads Record $5.78B Bitcoin ETF Exodus With $4.83B Exit",
       "cross_check": 1
@@ -92,7 +87,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:38.495278+00:00",
+      "collected_at": "2026-11-29T09:05:45.266208+00:00",
       "effective_weight": 0.8,
       "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
       "cross_check": 1
@@ -109,7 +104,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:38.495413+00:00",
+      "collected_at": "2026-11-29T09:05:45.266291+00:00",
       "effective_weight": 0.8,
       "title_original": "Hedge Funds Out, Advisors In: Who Really Owns the Bitcoin ETFs?",
       "cross_check": 1
@@ -126,30 +121,13 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:38.137028+00:00",
+      "collected_at": "2026-11-29T09:05:44.970090+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T02:30:47+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:38.347841+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
-      "cross_check": 4
-    },
     {
       "title": "CZ: Нынешний медвежий рынок лучше любого другого медвежьего рынка",
       "url": "https://forklog.com/exclusive/cz-nyneshnij-medvezhij-rynok-luchshe-lyubogo-drugogo-medvezhego-rynka",
@@ -162,7 +140,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:39.385288+00:00",
+      "collected_at": "2026-11-29T09:05:46.107959+00:00",
       "effective_weight": 0.96,
       "title_original": "CZ: Нынешний медвежий рынок лучше любого другого медвежьего рынка",
       "cross_check": 1
@@ -179,7 +157,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:39.385368+00:00",
+      "collected_at": "2026-11-29T09:05:46.108009+00:00",
       "effective_weight": 0.96,
       "title_original": "Goldman Sachs увидел риск переоценки акций Unitree на 48%",
       "cross_check": 1
@@ -196,7 +174,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:39.385439+00:00",
+      "collected_at": "2026-11-29T09:05:46.108055+00:00",
       "effective_weight": 0.96,
       "title_original": "На BBW рассказали об использовании ИИ во время взлома Binance",
       "cross_check": 1
@@ -213,10 +191,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T08:05:39.385505+00:00",
+      "collected_at": "2026-11-29T09:05:46.108097+00:00",
       "effective_weight": 0.96,
       "title_original": "Связанный с Трампом токен WLFI обвалился более чем на 50%",
       "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-held-at-a-loss-tops-2022-bear-market-levels-analyst-says/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T02:30:47+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.7,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-29T09:05:45.154169+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says",
+      "cross_check": 4
     }
   ]
 }
