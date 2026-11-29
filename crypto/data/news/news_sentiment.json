@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T21:05:36.892486+00:00",
-  "total_news": 103,
-  "avg_sentiment": -0.627,
+  "generated_at": "2026-11-29T22:05:37.242777+00:00",
+  "total_news": 102,
+  "avg_sentiment": -0.64,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 10,
   "bearish_count": 48,
-  "neutral_count": 45,
+  "neutral_count": 44,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
@@ -25,7 +25,7 @@
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 7,
+      "total": 6,
       "bull": 0,
       "bear": 3
     },
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
-      "url": "https://cryptopotato.com/bitcoin-faces-a-13b-liquidity-problem-that-could-kill-the-next-rally/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T15:40:57+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.763663+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
-      "cross_check": 1
-    },
-    {
       "title": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
       "url": "https://forklog.com/news/v-cryptoquant-nazvali-rost-predlozheniya-usdt-usloviem-ustojchivogo-vosstanovleniya-bitkoina",
       "source": "ForkLog",
@@ -75,9 +58,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:36.832642+00:00",
+      "collected_at": "2026-11-29T22:05:37.164609+00:00",
       "effective_weight": 0.96,
       "title_original": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
+      "url": "https://cryptopotato.com/bitcoin-faces-a-13b-liquidity-problem-that-could-kill-the-next-rally/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T15:40:57+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-29T22:05:36.284821+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
       "cross_check": 1
     },
     {
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.764113+00:00",
+      "collected_at": "2026-11-29T22:05:36.285462+00:00",
       "effective_weight": 0.8,
       "title_original": "RWAs Are Quietly Taking Over Crypto: Here’s Where the Real Adoption Is Happening",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:34.996037+00:00",
+      "collected_at": "2026-11-29T22:05:35.836979+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:34.996295+00:00",
+      "collected_at": "2026-11-29T22:05:35.837324+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+      "url": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T21:40:24+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-29T22:05:36.115807+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+      "cross_check": 1
+    },
     {
       "title": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
       "url": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
@@ -145,26 +162,9 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.475411+00:00",
+      "collected_at": "2026-11-29T22:05:36.115895+00:00",
       "effective_weight": 1.0,
       "title_original": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
-      "cross_check": 2
-    },
-    {
-      "title": "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
-      "url": "https://news.bitcoin.com/security/ibs-token-crashes-to-zero-after-5-72m-pots-money-exploit/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T15:12:34+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.475578+00:00",
-      "effective_weight": 1.0,
-      "title_original": "IBS Token Crashes to Zero After $5.72M Pots Money Exploit",
       "cross_check": 2
     },
     {
@@ -179,27 +179,10 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.634273+00:00",
+      "collected_at": "2026-11-29T22:05:36.184393+00:00",
       "effective_weight": 1.0,
       "title_original": "S&P cuts France’s credit outlook. What Bitcoin traders should watch Monday",
       "cross_check": 1
-    },
-    {
-      "title": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
-      "url": "https://cryptoslate.com/texas-bitcoin-mine-power-cap-corsicana/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T15:10:36+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.634342+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Riot’s Bitcoin mine could lose access to power even when Texas has electricity to spare",
-      "cross_check": 2
     },
     {
       "title": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?",
@@ -213,9 +196,26 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-29T21:05:35.763608+00:00",
+      "collected_at": "2026-11-29T22:05:36.284745+00:00",
       "effective_weight": 1.0,
       "title_original": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?",
+      "cross_check": 2
+    },
+    {
+      "title": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
+      "url": "https://forklog.com/news/world-liberty-prodala-eth-i-snizila-tsenu-likvidatsii-zajma-pod-zalog-wlfi-na-fone-obvala",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-11-29T12:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-29T22:05:37.164327+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
       "cross_check": 2
     }
   ]
