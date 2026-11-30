@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T05:05:40.122702+00:00",
+  "generated_at": "2026-11-30T06:05:42.072365+00:00",
   "total_news": 99,
-  "avg_sentiment": -0.603,
+  "avg_sentiment": -0.595,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 11,
   "bearish_count": 47,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.563556+00:00",
+      "collected_at": "2026-11-30T06:05:40.613355+00:00",
       "effective_weight": 1.0,
       "title_original": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:40.060187+00:00",
+      "collected_at": "2026-11-30T06:05:42.000678+00:00",
       "effective_weight": 0.96,
       "title_original": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.906422+00:00",
+      "collected_at": "2026-11-30T06:05:40.877436+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.275314+00:00",
+      "collected_at": "2026-11-30T06:05:40.217154+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 2
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.275554+00:00",
+      "collected_at": "2026-11-30T06:05:40.217433+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
-      "url": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T23:30:38+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.563608+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
-      "cross_check": 1
-    },
     {
       "title": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
       "url": "https://forklog.com/news/world-liberty-prodala-eth-i-snizila-tsenu-likvidatsii-zajma-pod-zalog-wlfi-na-fone-obvala",
@@ -162,7 +145,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:40.059950+00:00",
+      "collected_at": "2026-11-30T06:05:42.000432+00:00",
       "effective_weight": 0.96,
       "title_original": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
       "cross_check": 2
@@ -179,10 +162,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.2,
-      "collected_at": "2026-11-30T05:05:38.275126+00:00",
+      "collected_at": "2026-11-30T06:05:40.216924+00:00",
       "effective_weight": 0.832,
       "title_original": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
       "cross_check": 2
+    },
+    {
+      "title": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
+      "url": "https://news.bitcoin.com/featured/bitcoin-price-faces-20-november-loss-as-analysts-question-tax-selling/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T23:30:38+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T06:05:40.613419+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
+      "cross_check": 1
     },
     {
       "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
@@ -196,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.563655+00:00",
+      "collected_at": "2026-11-30T06:05:40.613476+00:00",
       "effective_weight": 0.8,
       "title_original": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T05:05:38.563719+00:00",
+      "collected_at": "2026-11-30T06:05:40.613549+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
       "cross_check": 2
