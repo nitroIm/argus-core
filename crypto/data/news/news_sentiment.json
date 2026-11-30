@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T20:05:39.795922+00:00",
-  "total_news": 102,
-  "avg_sentiment": -0.395,
+  "generated_at": "2026-11-30T21:05:47.080896+00:00",
+  "total_news": 101,
+  "avg_sentiment": -0.397,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 15,
-  "bearish_count": 41,
+  "bearish_count": 40,
   "neutral_count": 46,
   "fake_count": 0,
   "cross_confirmed": 14,
@@ -25,14 +25,14 @@
       "bear": 5
     },
     "CryptoSlate": {
-      "total": 10,
+      "total": 9,
       "bull": 1,
       "bear": 2
     },
     "CryptoPotato": {
       "total": 26,
       "bull": 5,
-      "bear": 16
+      "bear": 15
     },
     "Bitcoinist": {
       "total": 8,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:37.949511+00:00",
+      "collected_at": "2026-11-30T21:05:45.456051+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin misses tech rally as Anthropic reclaims $100",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:37.949619+00:00",
+      "collected_at": "2026-11-30T21:05:45.456193+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:37.949729+00:00",
+      "collected_at": "2026-11-30T21:05:45.456328+00:00",
       "effective_weight": 1.04,
       "title_original": "French Senate advances 2027 budget with higher proposed crypto fines",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.244024+00:00",
+      "collected_at": "2026-11-30T21:05:45.673827+00:00",
       "effective_weight": 1.0,
       "title_original": "First Sharia-Compliant Spot Bitcoin ETF to Test Muslim Investors",
       "cross_check": 1
@@ -126,13 +126,47 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.514075+00:00",
+      "collected_at": "2026-11-30T21:05:45.814963+00:00",
       "effective_weight": 1.0,
       "title_original": "Important Cardano News and ADA Price Update: November 30",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-11-30T20:26:02+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T21:05:45.495457+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+      "cross_check": 3
+    },
+    {
+      "title": "Bitcoin’s Sleeping Millionaires Stir as Panic Grips Crypto Market",
+      "url": "https://news.bitcoin.com/featured/bitcoins-sleeping-millionaires-stir-panic-grips-crypto-market/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-30T20:28:47+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T21:05:45.673737+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s Sleeping Millionaires Stir as Panic Grips Crypto Market",
+      "cross_check": 1
+    },
     {
       "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
       "url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
@@ -145,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.026019+00:00",
+      "collected_at": "2026-11-30T21:05:45.495514+00:00",
       "effective_weight": 1.1,
       "title_original": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
       "cross_check": 1
@@ -162,7 +196,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.026070+00:00",
+      "collected_at": "2026-11-30T21:05:45.495567+00:00",
       "effective_weight": 1.1,
       "title_original": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
       "cross_check": 2
@@ -179,44 +213,10 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.026119+00:00",
+      "collected_at": "2026-11-30T21:05:45.495621+00:00",
       "effective_weight": 1.1,
       "title_original": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
       "cross_check": 2
-    },
-    {
-      "title": "Bitcoin Price Slips Below $59K as Strategy’s MSCI Exit Deepens Demand Concerns",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-30T17:09:56+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.244073+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin Price Slips Below $59K as Strategy’s MSCI Exit Deepens Demand Concerns",
-      "cross_check": 7
-    },
-    {
-      "title": "Bitmine and Strive Keep Buying Crypto Despite $11B in Combined Paper Losses",
-      "url": "https://news.bitcoin.com/crypto-news/bitmine-strive-keep-buying-crypto-despite-11b-combined-paper-losses/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-30T16:30:57+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T20:05:38.244111+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitmine and Strive Keep Buying Crypto Despite $11B in Combined Paper Losses",
-      "cross_check": 1
     }
   ]
 }
