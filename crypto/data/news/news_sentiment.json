@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-11-30T11:05:37.036331+00:00",
+  "generated_at": "2026-11-30T12:05:39.665217+00:00",
   "total_news": 103,
-  "avg_sentiment": -0.422,
+  "avg_sentiment": -0.37,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 15,
-  "bearish_count": 44,
-  "neutral_count": 44,
+  "bearish_count": 43,
+  "neutral_count": 45,
   "fake_count": 0,
-  "cross_confirmed": 7,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
       "bull": 4,
-      "bear": 9
+      "bear": 8
     },
     "Decrypt": {
-      "total": 15,
+      "total": 16,
       "bull": 0,
       "bear": 8
     },
@@ -25,13 +25,13 @@
       "bear": 2
     },
     "CryptoSlate": {
-      "total": 7,
+      "total": 8,
       "bull": 2,
       "bear": 0
     },
     "CryptoPotato": {
       "total": 26,
-      "bull": 3,
+      "bull": 4,
       "bear": 16
     },
     "Bitcoinist": {
@@ -40,12 +40,29 @@
       "bear": 3
     },
     "ForkLog": {
-      "total": 14,
-      "bull": 3,
+      "total": 12,
+      "bull": 2,
       "bear": 6
     }
   },
   "top_bullish": [
+    {
+      "title": "Viral Altcoin Bitway (BTW) Explodes 160%: More Gains Ahead?",
+      "url": "https://cryptopotato.com/viral-altcoin-bitway-btw-explodes-160-more-gains-ahead/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-30T11:55:39+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T12:05:37.364388+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Viral Altcoin Bitway (BTW) Explodes 160%: More Gains Ahead?",
+      "cross_check": 1
+    },
     {
       "title": "French Senate advances 2027 budget with higher proposed crypto fines",
       "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.029187+00:00",
+      "collected_at": "2026-11-30T12:05:36.897819+00:00",
       "effective_weight": 1.3,
       "title_original": "French Senate advances 2027 budget with higher proposed crypto fines",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:36.992260+00:00",
+      "collected_at": "2026-11-30T12:05:39.604925+00:00",
       "effective_weight": 1.2,
       "title_original": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.330331+00:00",
+      "collected_at": "2026-11-30T12:05:37.136013+00:00",
       "effective_weight": 1.0,
       "title_original": "XRP Price at $0.94 Needs a Late Rally to Dodge Its Worst November",
       "cross_check": 1
@@ -109,63 +126,29 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.450998+00:00",
+      "collected_at": "2026-11-30T12:05:37.236861+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
       "cross_check": 3
-    },
-    {
-      "title": "A Solana update can cut off one supply feed while servers still look healthy",
-      "url": "https://cryptoslate.com/a-solana-update-can-cut-off-one-supply-feed-while-servers-still-look-healthy/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-30T07:20:06+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 0.8,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.451080+00:00",
-      "effective_weight": 1.0,
-      "title_original": "A Solana update can cut off one supply feed while servers still look healthy",
-      "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-      "source": "Decrypt",
-      "source_weight": 1.1,
+      "title": "Popular Investor Is Down 84% on Trump-Linked WLFI as the Token Collapses",
+      "url": "https://news.bitcoin.com/defi/garrett-jin-wlfi-loss-26-8-million/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-11-30T10:29:56+00:00",
+      "pub_date": "2026-11-30T11:30:37+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.107135+00:00",
-      "effective_weight": 1.65,
-      "title_original": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-      "cross_check": 2
-    },
-    {
-      "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
-      "url": "https://cryptopotato.com/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-30T10:42:28+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.896305+00:00",
+      "collected_at": "2026-11-30T12:05:37.135795+00:00",
       "effective_weight": 1.5,
-      "title_original": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
-      "cross_check": 1
+      "title_original": "Popular Investor Is Down 84% on Trump-Linked WLFI as the Token Collapses",
+      "cross_check": 3
     },
     {
       "title": "На плече NVIDIA: рынок выкупил панику, биткоин удержал $60 000, декабрь решит ФРС",
@@ -179,9 +162,43 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:36.992222+00:00",
+      "collected_at": "2026-11-30T12:05:39.604864+00:00",
       "effective_weight": 1.2,
       "title_original": "На плече NVIDIA: рынок выкупил панику, биткоин удержал $60 000, декабрь решит ФРС",
+      "cross_check": 1
+    },
+    {
+      "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-11-30T10:29:56+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T12:05:36.974173+00:00",
+      "effective_weight": 1.1,
+      "title_original": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+      "cross_check": 3
+    },
+    {
+      "title": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
+      "url": "https://cryptopotato.com/bitcoin-fights-for-60k-as-extreme-fear-continues-to-dominate-market-watch/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-30T10:42:28+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T12:05:37.364447+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Fights for $60K as Extreme Fear Continues to Dominate: Market Watch",
       "cross_check": 1
     },
     {
@@ -196,27 +213,10 @@
       "bear_weight": 2.3,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:35.896390+00:00",
+      "collected_at": "2026-11-30T12:05:37.364558+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week?",
       "cross_check": 1
-    },
-    {
-      "title": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
-      "url": "https://forklog.com/news/world-liberty-prodala-eth-i-snizila-tsenu-likvidatsii-zajma-pod-zalog-wlfi-na-fone-obvala",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-11-29T12:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T11:05:36.992308+00:00",
-      "effective_weight": 0.96,
-      "title_original": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
-      "cross_check": 2
     }
   ]
 }
