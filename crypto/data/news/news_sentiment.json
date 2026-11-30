@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T03:05:47.779416+00:00",
-  "total_news": 101,
-  "avg_sentiment": -0.596,
+  "generated_at": "2026-11-30T04:05:39.114157+00:00",
+  "total_news": 100,
+  "avg_sentiment": -0.594,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 11,
   "bearish_count": 47,
-  "neutral_count": 43,
+  "neutral_count": 42,
   "fake_count": 0,
   "cross_confirmed": 7,
   "by_source": {
     "Cointelegraph": {
-      "total": 25,
+      "total": 24,
       "bull": 3,
       "bear": 9
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.372439+00:00",
+      "collected_at": "2026-11-30T04:05:37.669735+00:00",
       "effective_weight": 1.0,
       "title_original": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:47.723992+00:00",
+      "collected_at": "2026-11-30T04:05:39.037834+00:00",
       "effective_weight": 0.96,
       "title_original": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.523775+00:00",
+      "collected_at": "2026-11-30T04:05:37.869641+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.112572+00:00",
+      "collected_at": "2026-11-30T04:05:37.273878+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 2
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.112775+00:00",
+      "collected_at": "2026-11-30T04:05:37.274233+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
       "cross_check": 1
@@ -145,26 +145,9 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.372487+00:00",
+      "collected_at": "2026-11-30T04:05:37.669804+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
-      "cross_check": 1
-    },
-    {
-      "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-      "url": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T21:40:24+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.372531+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
       "cross_check": 1
     },
     {
@@ -179,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:46.523679+00:00",
+      "collected_at": "2026-11-30T04:05:37.869498+00:00",
       "effective_weight": 1.0,
       "title_original": "NovaTech Founders Ordered to Pay $1.37B in New York Crypto Ponzi Case",
       "cross_check": 1
@@ -196,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T03:05:47.723810+00:00",
+      "collected_at": "2026-11-30T04:05:39.037553+00:00",
       "effective_weight": 0.96,
       "title_original": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
       "cross_check": 2
@@ -213,10 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.2,
-      "collected_at": "2026-11-30T03:05:46.112398+00:00",
+      "collected_at": "2026-11-30T04:05:37.273613+00:00",
       "effective_weight": 0.832,
       "title_original": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
       "cross_check": 2
+    },
+    {
+      "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+      "url": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-29T21:40:24+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T04:05:37.669871+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
+      "cross_check": 1
     }
   ]
 }
