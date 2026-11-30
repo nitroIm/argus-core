@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T06:05:42.072365+00:00",
+  "generated_at": "2026-11-30T07:05:43.662831+00:00",
   "total_news": 99,
-  "avg_sentiment": -0.595,
+  "avg_sentiment": -0.597,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 11,
-  "bearish_count": 47,
-  "neutral_count": 41,
+  "bearish_count": 45,
+  "neutral_count": 43,
   "fake_count": 0,
   "cross_confirmed": 7,
   "by_source": {
@@ -20,14 +20,14 @@
       "bear": 7
     },
     "Bitcoin.com": {
-      "total": 8,
+      "total": 9,
       "bull": 1,
       "bear": 4
     },
     "CryptoSlate": {
       "total": 5,
       "bull": 0,
-      "bear": 1
+      "bear": 0
     },
     "CryptoPotato": {
       "total": 28,
@@ -40,9 +40,9 @@
       "bear": 3
     },
     "ForkLog": {
-      "total": 13,
+      "total": 12,
       "bull": 2,
-      "bear": 6
+      "bear": 5
     }
   },
   "top_bullish": [
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.613355+00:00",
+      "collected_at": "2026-11-30T07:05:42.539362+00:00",
       "effective_weight": 1.0,
       "title_original": "$1.8 Trillion Asset Manager Franklin Templeton Adds HYPE to Crypto ETF",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:42.000678+00:00",
+      "collected_at": "2026-11-30T07:05:43.592857+00:00",
       "effective_weight": 0.96,
       "title_original": "В CryptoQuant назвали рост предложения USDT условием устойчивого восстановления биткоина",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.877436+00:00",
+      "collected_at": "2026-11-30T07:05:42.674250+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.217154+00:00",
+      "collected_at": "2026-11-30T07:05:42.307163+00:00",
       "effective_weight": 0.65,
       "title_original": "Franklin Templeton makes room for HYPE in crypto index ETF",
       "cross_check": 2
@@ -126,13 +126,47 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.217433+00:00",
+      "collected_at": "2026-11-30T07:05:42.307430+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week?",
+      "url": "https://cryptopotato.com/ethereum-price-prediction-will-eth-aim-at-2k-or-dump-toward-1-5k-this-week/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-30T06:37:35+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.3,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T07:05:42.674001+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Ethereum Price Prediction: Will ETH Aim at $2K or Dump Toward $1.5K This Week?",
+      "cross_check": 1
+    },
+    {
+      "title": "Chainlink Drops Support for 11 Blockchains Today. What Went Wrong?",
+      "url": "https://bitcoinist.com/chainlink-ccip-11-blockchains/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-11-30T06:23:53+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-11-30T07:05:42.793688+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Chainlink Drops Support for 11 Blockchains Today. What Went Wrong?",
+      "cross_check": 1
+    },
     {
       "title": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
       "url": "https://forklog.com/news/world-liberty-prodala-eth-i-snizila-tsenu-likvidatsii-zajma-pod-zalog-wlfi-na-fone-obvala",
@@ -145,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:42.000432+00:00",
+      "collected_at": "2026-11-30T07:05:43.592617+00:00",
       "effective_weight": 0.96,
       "title_original": "Связанный с Трампом проект WLFI продал ETH с убытком ради защиты своих токенов от ликвидации",
       "cross_check": 2
@@ -162,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.2,
-      "collected_at": "2026-11-30T06:05:40.216924+00:00",
+      "collected_at": "2026-11-30T07:05:42.306937+00:00",
       "effective_weight": 0.832,
       "title_original": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
       "cross_check": 2
@@ -179,44 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.613419+00:00",
+      "collected_at": "2026-11-30T07:05:42.539421+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Faces 20% November Loss as Analysts Question Tax Selling",
       "cross_check": 1
-    },
-    {
-      "title": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-      "url": "https://news.bitcoin.com/mining/kuwait-seizes-hundreds-of-bitcoin-miners-in-residential-mining-bust/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T21:40:24+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.613476+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Kuwait Seizes Hundreds of Bitcoin Miners in Residential Mining Bust",
-      "cross_check": 1
-    },
-    {
-      "title": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
-      "url": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-29T19:30:24+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-11-30T06:05:40.613549+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Crypto Fear and Greed Index Hits 11 as ‘Extreme Fear’ Enters 17th Straight Day",
-      "cross_check": 2
     }
   ]
 }
