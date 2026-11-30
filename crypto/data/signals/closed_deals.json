@@ -1935,5 +1935,22 @@
       "volume",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 59912.71,
+    "exit": 60517.11285714286,
+    "pnl_pct": 0.81,
+    "pnl_usd": 0.39,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "swing",
+    "close_time": "2026-11-30T02:46:32.368399+00:00",
+    "balance_after": 96.43,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
