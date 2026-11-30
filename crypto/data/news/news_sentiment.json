@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T15:05:41.234296+00:00",
-  "total_news": 103,
-  "avg_sentiment": -0.279,
+  "generated_at": "2026-11-30T16:05:40.550783+00:00",
+  "total_news": 102,
+  "avg_sentiment": -0.356,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 16,
   "bearish_count": 36,
-  "neutral_count": 51,
+  "neutral_count": 50,
   "fake_count": 0,
-  "cross_confirmed": 12,
+  "cross_confirmed": 14,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -22,12 +22,12 @@
     "Bitcoin.com": {
       "total": 8,
       "bull": 1,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 10,
       "bull": 3,
-      "bear": 0
+      "bear": 1
     },
     "CryptoPotato": {
       "total": 26,
@@ -37,12 +37,12 @@
     "Bitcoinist": {
       "total": 8,
       "bull": 1,
-      "bear": 3
+      "bear": 2
     },
     "ForkLog": {
-      "total": 12,
+      "total": 11,
       "bull": 2,
-      "bear": 3
+      "bear": 2
     }
   },
   "top_bullish": [
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:39.718859+00:00",
+      "collected_at": "2026-11-30T16:05:38.723671+00:00",
       "effective_weight": 1.3,
       "title_original": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
       "cross_check": 1
@@ -73,28 +73,11 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:39.719078+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-11-30T16:05:38.723838+00:00",
+      "effective_weight": 1.04,
       "title_original": "French Senate advances 2027 budget with higher proposed crypto fines",
-      "cross_check": 1
-    },
-    {
-      "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
-      "url": "https://bitcoinist.com/solana-stablecoin-senders-growth-supply/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-11-30T14:25:16+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.0,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-11-30T15:05:40.330176+00:00",
-      "effective_weight": 1.215,
-      "title_original": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
       "cross_check": 1
     },
     {
@@ -109,63 +92,80 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:40.065785+00:00",
+      "collected_at": "2026-11-30T16:05:39.191690+00:00",
       "effective_weight": 1.0,
       "title_original": "Will Flare’s FXRP update change how holders get their XRP back?",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
-      "url": "https://cryptoslate.com/bitcoin-etfs-face-major-trading-overhaul-after-record-5-8-billion-investor-exodus/",
-      "source": "CryptoSlate",
+      "title": "Viral Altcoin Bitway (BTW) Explodes 160%: More Gains Ahead?",
+      "url": "https://cryptopotato.com/viral-altcoin-bitway-btw-explodes-160-more-gains-ahead/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-11-30T09:50:39+00:00",
+      "pub_date": "2026-11-30T11:55:39+00:00",
       "sentiment": 1.0,
-      "bull_weight": 2.4,
+      "bull_weight": 1.0,
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:40.065976+00:00",
+      "collected_at": "2026-11-30T16:05:39.382676+00:00",
       "effective_weight": 1.0,
-      "title_original": "Bitcoin ETFs face major trading overhaul after record $5.8 billion investor exodus",
-      "cross_check": 3
+      "title_original": "Viral Altcoin Bitway (BTW) Explodes 160%: More Gains Ahead?",
+      "cross_check": 1
+    },
+    {
+      "title": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
+      "url": "https://forklog.com/ryad-rossijskih-brokerov-otlozhil-zapusk-torgov-usdt-iz-za-nds",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-11-30T07:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-11-30T16:05:40.492154+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
+      "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "Buy the Top, Sell the Bottom: How This ETH Trader Lost $25 Million?",
-      "url": "https://cryptopotato.com/buy-the-top-sell-the-bottom-how-this-eth-trader-lost-25-million/",
-      "source": "CryptoPotato",
+      "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
+      "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/",
+      "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-11-30T14:18:52+00:00",
+      "pub_date": "2026-11-30T15:30:49+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:40.158371+00:00",
+      "collected_at": "2026-11-30T16:05:39.191527+00:00",
       "effective_weight": 1.5,
-      "title_original": "Buy the Top, Sell the Bottom: How This ETH Trader Lost $25 Million?",
-      "cross_check": 1
+      "title_original": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms",
+      "cross_check": 2
     },
     {
-      "title": "На плече NVIDIA: рынок выкупил панику, биткоин удержал $60 000, декабрь решит ФРС",
-      "url": "https://forklog.com/news/na-pleche-nvidia-rynok-vykupil-paniku-bitkoin-uderzhal-60-000-dekabr-reshit-frs",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-11-30T09:17:18+00:00",
+      "title": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag",
+      "url": "https://cryptopotato.com/bitcoin-price-analysis-btc-loses-60k-as-weak-coinbase-premium-raises-a-red-flag/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-11-30T16:00:50+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
+      "bear_weight": 2.3,
+      "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:41.160339+00:00",
-      "effective_weight": 1.2,
-      "title_original": "На плече NVIDIA: рынок выкупил панику, биткоин удержал $60 000, декабрь решит ФРС",
-      "cross_check": 1
+      "collected_at": "2026-11-30T16:05:39.382525+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Price Analysis: BTC Loses $60K as Weak Coinbase Premium Raises a Red Flag",
+      "cross_check": 2
     },
     {
       "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:39.778376+00:00",
+      "collected_at": "2026-11-30T16:05:38.855854+00:00",
       "effective_weight": 1.1,
       "title_original": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:39.986053+00:00",
+      "collected_at": "2026-11-30T16:05:39.061046+00:00",
       "effective_weight": 1.0,
       "title_original": "Cathie Wood Says Bitcoin Could Resist AI Hacks Better Than Banks",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-11-30T15:05:39.986115+00:00",
+      "collected_at": "2026-11-30T16:05:39.061097+00:00",
       "effective_weight": 1.0,
       "title_original": "Popular Investor Is Down 84% on Trump-Linked WLFI as the Token Collapses",
       "cross_check": 3
