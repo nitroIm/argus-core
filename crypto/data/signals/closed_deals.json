@@ -2313,5 +2313,20 @@
       "volume",
       "rsi_high"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 61128.41,
+    "exit": 61006.15318,
+    "pnl_pct": 0.0,
+    "pnl_usd": 0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "swing",
+    "close_time": "2026-12-01T15:47:02.171456+00:00",
+    "balance_after": 92.57,
+    "active_signals": [
+      "volume",
+      "rsi_high"
+    ]
   }
 ]
