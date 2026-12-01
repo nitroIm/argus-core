@@ -2266,5 +2266,21 @@
     "active_signals": [
       "rsi_high"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 60605.1,
+    "exit": 61089.9408,
+    "pnl_pct": 0.6,
+    "pnl_usd": 0.24,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "intraday",
+    "close_time": "2026-12-01T15:02:17.183233+00:00",
+    "balance_after": 80.23,
+    "active_signals": [
+      "macd",
+      "ema",
+      "rsi_mid"
+    ]
   }
 ]
