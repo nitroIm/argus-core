@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T19:05:50.604495+00:00",
-  "total_news": 92,
-  "avg_sentiment": -0.271,
+  "generated_at": "2026-12-01T20:05:41.710976+00:00",
+  "total_news": 91,
+  "avg_sentiment": -0.339,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 16,
+  "bullish_count": 15,
   "bearish_count": 31,
   "neutral_count": 45,
   "fake_count": 0,
   "cross_confirmed": 12,
   "by_source": {
     "Cointelegraph": {
-      "total": 22,
+      "total": 23,
       "bull": 4,
       "bear": 7
     },
@@ -20,13 +20,13 @@
       "bear": 5
     },
     "Bitcoin.com": {
-      "total": 10,
+      "total": 9,
       "bull": 0,
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 8,
-      "bull": 2,
+      "total": 7,
+      "bull": 1,
       "bear": 4
     },
     "CryptoPotato": {
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-01T14:01:03+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.820437+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-      "cross_check": 3
-    },
-    {
       "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
       "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -75,10 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.697881+00:00",
+      "collected_at": "2026-12-01T20:05:39.956988+00:00",
       "effective_weight": 1.04,
       "title_original": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:49.228405+00:00",
+      "collected_at": "2026-12-01T20:05:40.339496+00:00",
       "effective_weight": 1.0,
       "title_original": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
       "cross_check": 1
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:49.408067+00:00",
+      "collected_at": "2026-12-01T20:05:40.481727+00:00",
       "effective_weight": 1.0,
       "title_original": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
       "cross_check": 1
@@ -126,13 +109,47 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:49.408133+00:00",
+      "collected_at": "2026-12-01T20:05:40.481776+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November",
       "cross_check": 1
+    },
+    {
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-01T14:01:03+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-01T20:05:40.055498+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "cross_check": 3
     }
   ],
   "top_bearish": [
+    {
+      "title": "WLFI’s Brutal Sell-Off Raises Prospect of Democratic Probe Into Trump’s Crypto Venture, TD Cowen Says",
+      "url": "https://cryptopotato.com/wlfis-brutal-sell-off-raises-prospect-of-democratic-probe-into-trumps-crypto-venture-td-cowen-says/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-01T19:35:12+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-01T20:05:40.481613+00:00",
+      "effective_weight": 1.5,
+      "title_original": "WLFI’s Brutal Sell-Off Raises Prospect of Democratic Probe Into Trump’s Crypto Venture, TD Cowen Says",
+      "cross_check": 1
+    },
     {
       "title": "Judge backs six-week deadline to return crypto from Binance hack",
       "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.697453+00:00",
+      "collected_at": "2026-12-01T20:05:39.956669+00:00",
       "effective_weight": 1.04,
       "title_original": "Judge backs six-week deadline to return crypto from Binance hack",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.697533+00:00",
+      "collected_at": "2026-12-01T20:05:39.956727+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.697665+00:00",
+      "collected_at": "2026-12-01T20:05:39.956833+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
       "cross_check": 5
@@ -196,26 +213,9 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.697750+00:00",
+      "collected_at": "2026-12-01T20:05:39.956891+00:00",
       "effective_weight": 1.04,
       "title_original": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "cross_check": 1
-    },
-    {
-      "title": "Mercado Bitcoin restores more trading services after $49M hack",
-      "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-11-30T22:37:43+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-01T19:05:48.698084+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Mercado Bitcoin restores more trading services after $49M hack",
       "cross_check": 1
     }
   ]
