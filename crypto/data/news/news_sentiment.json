@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-01T22:05:39.082272+00:00",
-  "total_news": 92,
-  "avg_sentiment": -0.253,
+  "generated_at": "2026-12-01T23:05:39.956574+00:00",
+  "total_news": 91,
+  "avg_sentiment": -0.3,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 15,
-  "bearish_count": 29,
-  "neutral_count": 48,
+  "bullish_count": 14,
+  "bearish_count": 30,
+  "neutral_count": 47,
   "fake_count": 0,
-  "cross_confirmed": 10,
+  "cross_confirmed": 9,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
-      "bull": 5,
-      "bear": 6
+      "bull": 4,
+      "bear": 7
     },
     "Decrypt": {
-      "total": 15,
+      "total": 14,
       "bull": 1,
       "bear": 5
     },
     "Bitcoin.com": {
       "total": 9,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 7,
@@ -32,7 +32,7 @@
     "CryptoPotato": {
       "total": 24,
       "bull": 7,
-      "bear": 9
+      "bear": 10
     },
     "Bitcoinist": {
       "total": 8,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.280293+00:00",
+      "collected_at": "2026-12-01T23:05:38.039716+00:00",
       "effective_weight": 1.3,
       "title_original": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
       "cross_check": 1
@@ -75,27 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.281085+00:00",
+      "collected_at": "2026-12-01T23:05:38.040245+00:00",
       "effective_weight": 1.04,
       "title_original": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
       "cross_check": 2
-    },
-    {
-      "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
-      "url": "https://cryptoslate.com/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-01T16:30:49+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.619499+00:00",
-      "effective_weight": 1.0,
-      "title_original": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
-      "cross_check": 1
     },
     {
       "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
@@ -109,45 +92,79 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.988933+00:00",
+      "collected_at": "2026-12-01T23:05:38.670810+00:00",
       "effective_weight": 1.0,
       "title_original": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
       "cross_check": 1
     },
     {
-      "title": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November",
-      "url": "https://cryptopotato.com/ethereum-wallet-count-hit-new-record-even-as-eth-tanked-in-november/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
+      "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+      "source": "Decrypt",
+      "source_weight": 1.1,
       "lang": "en",
-      "pub_date": "2026-12-01T17:03:11+00:00",
+      "pub_date": "2026-12-01T14:01:03+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.988996+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ethereum Wallet Count Hit New Record Even as ETH Tanked in November",
+      "collected_at": "2026-12-01T23:05:38.120345+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+      "cross_check": 3
+    },
+    {
+      "title": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
+      "url": "https://cryptoslate.com/simpleswap-q3-2026-stablecoin-swap-report-where-the-rallys-money-went/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-01T16:30:49+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-01T23:05:38.565006+00:00",
+      "effective_weight": 0.8,
+      "title_original": "SimpleSwap Q3 2026 Stablecoin Swap Report: Where the Rally’s Money Went",
       "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "Binance uses Bitcoin itself to serve North Korean hackers with a $6.5 billion court order",
-      "url": "https://cryptoslate.com/binance-uses-bitcoin-itself-to-serve-north-korean-hackers-with-a-6-5-billion-court-order/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
       "lang": "en",
-      "pub_date": "2026-12-01T21:50:10+00:00",
+      "pub_date": "2026-12-01T22:13:01+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
+      "bear_weight": 1.2,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.619190+00:00",
+      "collected_at": "2026-12-01T23:05:38.039660+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Binance admits delay in firing executive over suspicious transfers",
+      "cross_check": 2
+    },
+    {
+      "title": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures",
+      "url": "https://cryptopotato.com/fdic-chair-rejects-using-deposit-fund-for-stablecoin-bank-failures/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-01T22:44:11+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-01T23:05:38.670569+00:00",
       "effective_weight": 1.5,
-      "title_original": "Binance uses Bitcoin itself to serve North Korean hackers with a $6.5 billion court order",
+      "title_original": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures",
       "cross_check": 1
     },
     {
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.280658+00:00",
+      "collected_at": "2026-12-01T23:05:38.039922+00:00",
       "effective_weight": 1.04,
       "title_original": "Judge backs six-week deadline to return crypto from Binance hack",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.280737+00:00",
+      "collected_at": "2026-12-01T23:05:38.039992+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.280880+00:00",
+      "collected_at": "2026-12-01T23:05:38.040090+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "cross_check": 5
-    },
-    {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-01T09:49:59+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-01T22:05:37.280957+00:00",
-      "effective_weight": 1.04,
-      "title_original": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "cross_check": 1
+      "cross_check": 4
     }
   ]
 }
