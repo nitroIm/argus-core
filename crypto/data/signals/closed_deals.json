@@ -2238,5 +2238,33 @@
     "active_signals": [
       "rsi_high"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 61316.79,
+    "exit": 61194.15642,
+    "pnl_pct": 0.0,
+    "pnl_usd": 0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "intraday",
+    "close_time": "2026-12-01T14:02:15.839211+00:00",
+    "balance_after": 79.99,
+    "active_signals": [
+      "rsi_high"
+    ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 61316.79,
+    "exit": 61194.15642,
+    "pnl_pct": 0.0,
+    "pnl_usd": 0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "swing",
+    "close_time": "2026-12-01T14:02:15.843956+00:00",
+    "balance_after": 92.29,
+    "active_signals": [
+      "rsi_high"
+    ]
   }
 ]
