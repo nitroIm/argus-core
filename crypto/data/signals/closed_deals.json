@@ -2081,5 +2081,22 @@
     "active_signals": [
       "rsi_low"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 59257.83,
+    "exit": 59922.87535714286,
+    "pnl_pct": -1.32,
+    "pnl_usd": -1.27,
+    "reason": "STOP_LOSS",
+    "mode": "swing",
+    "close_time": "2026-12-01T02:31:57.267045+00:00",
+    "balance_after": 94.65,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
