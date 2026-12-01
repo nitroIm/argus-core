@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T05:05:48.214687+00:00",
-  "total_news": 93,
-  "avg_sentiment": -0.375,
+  "generated_at": "2026-12-01T06:05:37.746153+00:00",
+  "total_news": 92,
+  "avg_sentiment": -0.34,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 12,
-  "bearish_count": 34,
+  "bearish_count": 33,
   "neutral_count": 47,
   "fake_count": 0,
   "cross_confirmed": 10,
@@ -20,8 +20,8 @@
       "bear": 8
     },
     "Bitcoin.com": {
-      "total": 9,
-      "bull": 2,
+      "total": 8,
+      "bull": 1,
       "bear": 2
     },
     "CryptoSlate": {
@@ -31,8 +31,8 @@
     },
     "CryptoPotato": {
       "total": 25,
-      "bull": 4,
-      "bear": 14
+      "bull": 5,
+      "bear": 13
     },
     "Bitcoinist": {
       "total": 8,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains",
+      "url": "https://cryptopotato.com/analyst-sees-no-xrp-all-time-high-in-2027-but-expects-gains/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-01T05:13:30+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 3.8,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-01T06:05:36.722285+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Analyst Sees No XRP All-Time High in 2027, but Expects Gains",
+      "cross_check": 1
+    },
+    {
       "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
       "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.531045+00:00",
+      "collected_at": "2026-12-01T06:05:36.168666+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin misses tech rally as Anthropic reclaims $100",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.531179+00:00",
+      "collected_at": "2026-12-01T06:05:36.168804+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.531393+00:00",
+      "collected_at": "2026-12-01T06:05:36.169016+00:00",
       "effective_weight": 1.04,
       "title_original": "French Senate advances 2027 budget with higher proposed crypto fines",
       "cross_check": 1
@@ -109,26 +126,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:48.150959+00:00",
+      "collected_at": "2026-12-01T06:05:37.684490+00:00",
       "effective_weight": 0.96,
       "title_original": "Ряд российских брокеров отложил запуск торгов USDT из-за НДС",
-      "cross_check": 1
-    },
-    {
-      "title": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days",
-      "url": "https://news.bitcoin.com/crypto-news/xrp-ledger-lending-vote-holds-steady-could-launch-11-days/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-11-30T22:25:58+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.767082+00:00",
-      "effective_weight": 0.8,
-      "title_original": "XRP Ledger Lending Vote Holds Steady, Could Launch in 11 Days",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.530824+00:00",
+      "collected_at": "2026-12-01T06:05:36.168442+00:00",
       "effective_weight": 1.04,
       "title_original": "Mercado Bitcoin restores more trading services after $49M hack",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 4.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.766826+00:00",
+      "collected_at": "2026-12-01T06:05:36.453219+00:00",
       "effective_weight": 1.0,
       "title_original": "Crypto Exchanges Embrace Cold Storage as 2026 Hack Losses Mount",
       "cross_check": 2
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:48.150893+00:00",
+      "collected_at": "2026-12-01T06:05:37.684424+00:00",
       "effective_weight": 0.96,
       "title_original": "На плече NVIDIA: рынок выкупил панику, биткоин удержал $60 000, декабрь решит ФРС",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.573148+00:00",
+      "collected_at": "2026-12-01T06:05:36.236888+00:00",
       "effective_weight": 0.88,
       "title_original": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
       "cross_check": 3
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-01T05:05:46.573250+00:00",
+      "collected_at": "2026-12-01T06:05:36.236987+00:00",
       "effective_weight": 0.88,
       "title_original": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
       "cross_check": 1
