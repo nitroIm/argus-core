@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:11:53.587337+00:00",
+  "updated_at": "2026-12-01T21:11:57.762617+00:00",
   "force_reset_old": false,
   "global": {
     "fee_pct": 0.001,
@@ -67,10 +67,10 @@
     "weights": {
       "macd": 0.172,
       "ema": 0.172,
-      "volume": 0.41,
-      "rsi_low": 2.705,
-      "rsi_mid": 2.082,
-      "rsi_high": 0.46
+      "volume": 0.351,
+      "rsi_low": 2.826,
+      "rsi_mid": 2.085,
+      "rsi_high": 0.394
     },
     "trailing_activation_pct": 2.0,
     "trailing_atr_multiplier": 4.5
