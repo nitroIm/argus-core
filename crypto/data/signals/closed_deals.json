@@ -2282,5 +2282,21 @@
       "ema",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 60605.1,
+    "exit": 60726.3102,
+    "pnl_pct": 0.0,
+    "pnl_usd": 0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "intraday",
+    "close_time": "2026-12-01T15:16:45.958304+00:00",
+    "balance_after": 80.23,
+    "active_signals": [
+      "macd",
+      "ema",
+      "rsi_mid"
+    ]
   }
 ]
