@@ -2417,5 +2417,22 @@
       "ema",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 60076.09,
+    "exit": 59595.48127999999,
+    "pnl_pct": 0.6,
+    "pnl_usd": 0.24,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "intraday",
+    "close_time": "2026-12-02T10:31:55.568127+00:00",
+    "balance_after": 79.83,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
