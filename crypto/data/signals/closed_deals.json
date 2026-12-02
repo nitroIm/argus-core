@@ -2401,5 +2401,21 @@
     "active_signals": [
       "rsi_low"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 60070.18,
+    "exit": 60634.59785714286,
+    "pnl_pct": -1.14,
+    "pnl_usd": -0.92,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2026-12-02T08:16:45.552969+00:00",
+    "balance_after": 79.59,
+    "active_signals": [
+      "macd",
+      "ema",
+      "rsi_mid"
+    ]
   }
 ]
