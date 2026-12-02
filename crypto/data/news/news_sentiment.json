@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T06:05:48.822491+00:00",
-  "total_news": 89,
-  "avg_sentiment": -0.155,
+  "generated_at": "2026-12-02T07:05:40.362547+00:00",
+  "total_news": 88,
+  "avg_sentiment": -0.188,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 16,
+  "bullish_count": 15,
   "bearish_count": 27,
   "neutral_count": 46,
   "fake_count": 0,
@@ -11,7 +11,7 @@
   "by_source": {
     "Cointelegraph": {
       "total": 21,
-      "bull": 4,
+      "bull": 3,
       "bear": 7
     },
     "Decrypt": {
@@ -40,29 +40,12 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 6,
+      "total": 5,
       "bull": 0,
       "bear": 1
     }
   },
   "top_bullish": [
-    {
-      "title": "Bitcoin Price in December: A 30% Rally Would Only Undo November",
-      "url": "https://bitcoinist.com/bitcoin-price-december-rally-november-losses/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-02T05:21:52+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-02T06:05:47.692231+00:00",
-      "effective_weight": 1.215,
-      "title_original": "Bitcoin Price in December: A 30% Rally Would Only Undo November",
-      "cross_check": 4
-    },
     {
       "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
       "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031363+00:00",
+      "collected_at": "2026-12-02T07:05:39.105501+00:00",
       "effective_weight": 1.04,
       "title_original": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
       "cross_check": 1
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031830+00:00",
+      "collected_at": "2026-12-02T07:05:39.106221+00:00",
       "effective_weight": 1.04,
       "title_original": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
       "cross_check": 2
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.314652+00:00",
+      "collected_at": "2026-12-02T07:05:39.299094+00:00",
       "effective_weight": 1.0,
       "title_original": "Solana Stock Token Wallets Jump 25x to 2.2M, xStocks Volume Hits $11B",
       "cross_check": 1
@@ -126,10 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.098006+00:00",
+      "collected_at": "2026-12-02T07:05:39.170725+00:00",
       "effective_weight": 0.88,
       "title_original": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
       "cross_check": 2
+    },
+    {
+      "title": "Bitcoin Price in December: A 30% Rally Would Only Undo November",
+      "url": "https://bitcoinist.com/bitcoin-price-december-rally-november-losses/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-02T05:21:52+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-02T07:05:39.574588+00:00",
+      "effective_weight": 0.81,
+      "title_original": "Bitcoin Price in December: A 30% Rally Would Only Undo November",
+      "cross_check": 3
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031314+00:00",
+      "collected_at": "2026-12-02T07:05:39.105426+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance admits delay in firing executive over suspicious transfers",
       "cross_check": 2
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031538+00:00",
+      "collected_at": "2026-12-02T07:05:39.105816+00:00",
       "effective_weight": 1.04,
       "title_original": "Judge backs six-week deadline to return crypto from Binance hack",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031597+00:00",
+      "collected_at": "2026-12-02T07:05:39.105894+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031684+00:00",
+      "collected_at": "2026-12-02T07:05:39.106020+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
       "cross_check": 4
@@ -213,7 +213,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T06:05:47.031746+00:00",
+      "collected_at": "2026-12-02T07:05:39.106093+00:00",
       "effective_weight": 1.04,
       "title_original": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
       "cross_check": 1
