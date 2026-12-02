@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-02T13:05:38.749357+00:00",
-  "total_news": 89,
-  "avg_sentiment": -0.083,
+  "generated_at": "2026-12-02T14:05:38.496707+00:00",
+  "total_news": 88,
+  "avg_sentiment": -0.005,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 16,
-  "bearish_count": 27,
-  "neutral_count": 46,
+  "bullish_count": 17,
+  "bearish_count": 24,
+  "neutral_count": 47,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
-      "bull": 4,
-      "bear": 8
+      "bull": 5,
+      "bear": 7
     },
     "Decrypt": {
-      "total": 13,
+      "total": 12,
       "bull": 1,
       "bear": 5
     },
@@ -32,7 +32,7 @@
     "CryptoPotato": {
       "total": 24,
       "bull": 7,
-      "bear": 7
+      "bear": 5
     },
     "Bitcoinist": {
       "total": 7,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+      "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-02T13:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-02T14:05:36.047306+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+      "cross_check": 1
+    },
+    {
       "title": "Dutch cop jailed for stealing crypto using police records",
       "url": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -56,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.326075+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-02T14:05:36.047391+00:00",
+      "effective_weight": 1.3,
       "title_original": "Dutch cop jailed for stealing crypto using police records",
       "cross_check": 1
     },
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.326144+00:00",
+      "collected_at": "2026-12-02T14:05:36.047427+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.326553+00:00",
+      "collected_at": "2026-12-02T14:05:36.047619+00:00",
       "effective_weight": 1.04,
       "title_original": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
       "cross_check": 1
@@ -109,26 +126,9 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.546616+00:00",
+      "collected_at": "2026-12-02T14:05:36.341711+00:00",
       "effective_weight": 1.0,
       "title_original": "MSTR Jumps 7% Outside MSCI as Saylor Claims Strategy Outbought Miners",
-      "cross_check": 1
-    },
-    {
-      "title": "The Upbit Effect Strikes Again: Lesser-Known Altcoin Explodes 1,600%",
-      "url": "https://cryptopotato.com/the-upbit-effect-strikes-again-lesser-known-altcoin-explodes-1600/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-02T11:54:47+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.726204+00:00",
-      "effective_weight": 1.0,
-      "title_original": "The Upbit Effect Strikes Again: Lesser-Known Altcoin Explodes 1,600%",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.396338+00:00",
+      "collected_at": "2026-12-02T14:05:36.141781+00:00",
       "effective_weight": 1.1,
       "title_original": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
       "cross_check": 1
@@ -162,27 +162,10 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.326484+00:00",
+      "collected_at": "2026-12-02T14:05:36.047582+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance admits delay in firing executive over suspicious transfers",
       "cross_check": 2
-    },
-    {
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-01T13:05:43+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.326821+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Judge backs six-week deadline to return crypto from Binance hack",
-      "cross_check": 1
     },
     {
       "title": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple",
@@ -196,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.546554+00:00",
+      "collected_at": "2026-12-02T14:05:36.341677+00:00",
       "effective_weight": 1.0,
       "title_original": "XRP Below $1 for 18 Days but Fans Say New Fed Rule Favors Ripple",
       "cross_check": 1
@@ -211,12 +194,29 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T13:05:37.628988+00:00",
-      "effective_weight": 1.0,
+      "collected_at": "2026-12-02T14:05:36.475532+00:00",
+      "effective_weight": 0.8,
       "title_original": "A $24 million crypto fraud exposes a dangerous misunderstanding about FDIC insurance",
       "cross_check": 1
+    },
+    {
+      "title": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge",
+      "url": "https://cryptoslate.com/bitcoin-fund-loses-16-5-in-november-after-deribit-outage-leaves-it-unable-to-hedge/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-02T03:40:26+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-02T14:05:36.475666+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin fund loses 16.5% in November after Deribit outage leaves it unable to hedge",
+      "cross_check": 3
     }
   ]
 }
