@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-02T20:05:49.707139+00:00",
-  "total_news": 87,
-  "avg_sentiment": -0.143,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 18,
-  "bearish_count": 28,
-  "neutral_count": 41,
+  "generated_at": "2026-12-02T21:05:39.676484+00:00",
+  "total_news": 85,
+  "avg_sentiment": -0.173,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 17,
+  "bearish_count": 26,
+  "neutral_count": 42,
   "fake_count": 0,
   "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
       "bull": 5,
-      "bear": 11
+      "bear": 10
     },
     "Decrypt": {
-      "total": 13,
+      "total": 12,
       "bull": 1,
-      "bear": 6
+      "bear": 5
     },
     "Bitcoin.com": {
       "total": 9,
@@ -30,8 +30,8 @@
       "bear": 1
     },
     "CryptoPotato": {
-      "total": 24,
-      "bull": 7,
+      "total": 23,
+      "bull": 6,
       "bear": 6
     },
     "Bitcoinist": {
@@ -56,29 +56,12 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.554639+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-02T21:05:37.843003+00:00",
+      "effective_weight": 1.3,
       "title_original": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
       "cross_check": 1
-    },
-    {
-      "title": "World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy",
-      "url": "https://cryptoslate.com/world-liberty-sacrificed-30-million-in-ethereum-value-to-unwind-its-risky-wlfi-borrowing-strategy/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-02T19:50:12+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:48.145413+00:00",
-      "effective_weight": 1.5,
-      "title_original": "World Liberty sacrificed $30 million in Ethereum value to unwind its risky WLFI borrowing strategy",
-      "cross_check": 2
     },
     {
       "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.554965+00:00",
+      "collected_at": "2026-12-02T21:05:37.843436+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
       "cross_check": 1
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.555073+00:00",
+      "collected_at": "2026-12-02T21:05:37.843573+00:00",
       "effective_weight": 1.04,
       "title_original": "Dutch cop jailed for stealing crypto using police records",
       "cross_check": 1
@@ -126,13 +109,47 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.555124+00:00",
+      "collected_at": "2026-12-02T21:05:37.843639+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "cross_check": 1
+    },
+    {
+      "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
+      "url": "https://news.bitcoin.com/press-releases/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-02T18:43:15+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-02T21:05:38.226864+00:00",
+      "effective_weight": 1.0,
+      "title_original": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-steadies-8-1b-losses-jobs-data-fed-decision-loom-bitfinex/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-02T20:17:47+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-02T21:05:38.226709+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Price Steadies After $8.1B Losses as Jobs Data, Fed Decision Loom: Bitfinex",
+      "cross_check": 2
+    },
     {
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
       "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,10 +160,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.2,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.554700+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-02T21:05:37.843075+00:00",
+      "effective_weight": 1.3,
       "title_original": "South Korean parliament passes bill delaying crypto tax until 2029",
       "cross_check": 1
     },
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.554747+00:00",
+      "collected_at": "2026-12-02T21:05:37.843142+00:00",
       "effective_weight": 1.3,
       "title_original": "Frozen USD1 from Binance hack returned to exchange",
       "cross_check": 2
@@ -179,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.554804+00:00",
+      "collected_at": "2026-12-02T21:05:37.843215+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
       "cross_check": 2
@@ -196,27 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.618492+00:00",
+      "collected_at": "2026-12-02T21:05:37.880148+00:00",
       "effective_weight": 1.1,
       "title_original": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
       "cross_check": 1
-    },
-    {
-      "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-      "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-02T17:06:03+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.2,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-02T20:05:47.618546+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-      "cross_check": 2
     }
   ]
 }
