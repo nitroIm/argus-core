@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-03T22:05:37.483238+00:00",
-  "total_news": 95,
-  "avg_sentiment": -0.598,
+  "generated_at": "2026-12-03T23:05:38.782998+00:00",
+  "total_news": 91,
+  "avg_sentiment": -0.656,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 12,
-  "bearish_count": 43,
+  "bullish_count": 9,
+  "bearish_count": 42,
   "neutral_count": 40,
   "fake_count": 0,
-  "cross_confirmed": 15,
+  "cross_confirmed": 12,
   "by_source": {
     "Cointelegraph": {
-      "total": 23,
-      "bull": 4,
+      "total": 21,
+      "bull": 2,
       "bear": 11
     },
     "Decrypt": {
-      "total": 18,
+      "total": 17,
       "bull": 1,
       "bear": 10
     },
     "Bitcoin.com": {
       "total": 9,
       "bull": 2,
-      "bear": 5
+      "bear": 4
     },
     "CryptoSlate": {
-      "total": 7,
+      "total": 6,
       "bull": 1,
       "bear": 4
     },
     "CryptoPotato": {
       "total": 27,
-      "bull": 4,
+      "bull": 3,
       "bear": 12
     },
     "Bitcoinist": {
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
-      "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-03T21:10:27+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:36.184823+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
-      "cross_check": 3
-    },
-    {
       "title": "Bitcoin’s Ancient Whale Strikes Again as Another 450 BTC From 2009 Awakens",
       "url": "https://news.bitcoin.com/crypto-news/bitcoin-ancient-whale-strikes-again-another-450-btc-2009-awakens/",
       "source": "Bitcoin.com",
@@ -75,10 +58,27 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:36.056646+00:00",
+      "collected_at": "2026-12-03T23:05:37.120712+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Ancient Whale Strikes Again as Another 450 BTC From 2009 Awakens",
       "cross_check": 1
+    },
+    {
+      "title": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+      "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-03T21:10:27+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T23:05:37.422657+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+      "cross_check": 3
     },
     {
       "title": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:36.322457+00:00",
+      "collected_at": "2026-12-03T23:05:37.521560+00:00",
       "effective_weight": 1.0,
       "title_original": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:36.056722+00:00",
+      "collected_at": "2026-12-03T23:05:37.120845+00:00",
       "effective_weight": 0.8,
       "title_original": "Quantum-Resistant Cryptos Explode Higher as Bitcoin Takes a Beating",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:35.709007+00:00",
+      "collected_at": "2026-12-03T23:05:36.949625+00:00",
       "effective_weight": 0.65,
       "title_original": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
       "cross_check": 2
@@ -143,46 +143,12 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 2.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:35.708434+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-03T23:05:36.948718+00:00",
+      "effective_weight": 1.3,
       "title_original": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
       "cross_check": 4
-    },
-    {
-      "title": "Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-03T21:16:02+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:35.801324+00:00",
-      "effective_weight": 1.65,
-      "title_original": "Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
-      "cross_check": 3
-    },
-    {
-      "title": "Nevis wants to give crypto finance a privilege traditional banks would not have",
-      "url": "https://cryptoslate.com/nevis-wants-to-give-crypto-finance-a-privilege-traditional-banks-would-not-have/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-03T21:40:21+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:36.184776+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Nevis wants to give crypto finance a privilege traditional banks would not have",
-      "cross_check": 1
     },
     {
       "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
@@ -196,9 +162,43 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:35.708531+00:00",
+      "collected_at": "2026-12-03T23:05:36.948867+00:00",
       "effective_weight": 1.3,
       "title_original": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "cross_check": 1
+    },
+    {
+      "title": "Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-03T21:16:02+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T23:05:36.996025+00:00",
+      "effective_weight": 1.1,
+      "title_original": "Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "cross_check": 3
+    },
+    {
+      "title": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+      "url": "https://decrypt.co/384507/satoshi-era-bitcoin-stirs-oldest-ever-dormant-coins-move",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-03T18:04:54+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T23:05:36.996233+00:00",
+      "effective_weight": 1.1,
+      "title_original": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
       "cross_check": 1
     },
     {
@@ -211,10 +211,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T22:05:35.708573+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-03T23:05:36.948937+00:00",
+      "effective_weight": 1.04,
       "title_original": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
       "cross_check": 1
     }
