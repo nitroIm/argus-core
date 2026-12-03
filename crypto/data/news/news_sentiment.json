@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-03T21:05:44.141949+00:00",
-  "total_news": 93,
-  "avg_sentiment": -0.661,
+  "generated_at": "2026-12-03T22:05:37.483238+00:00",
+  "total_news": 95,
+  "avg_sentiment": -0.598,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 10,
+  "bullish_count": 12,
   "bearish_count": 43,
   "neutral_count": 40,
   "fake_count": 0,
-  "cross_confirmed": 12,
+  "cross_confirmed": 15,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
       "bull": 4,
-      "bear": 10
+      "bear": 11
     },
     "Decrypt": {
-      "total": 17,
+      "total": 18,
       "bull": 1,
-      "bear": 9
+      "bear": 10
     },
     "Bitcoin.com": {
       "total": 9,
       "bull": 2,
-      "bear": 6
+      "bear": 5
     },
     "CryptoSlate": {
       "total": 7,
-      "bull": 0,
-      "bear": 5
+      "bull": 1,
+      "bear": 4
     },
     "CryptoPotato": {
-      "total": 26,
-      "bull": 3,
+      "total": 27,
+      "bull": 4,
       "bear": 12
     },
     "Bitcoinist": {
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+      "url": "https://cryptoslate.com/ethereum-and-solana-accelerate-quantum-security-upgrades-as-bitcoin-faces-a-tougher-choice/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-03T21:10:27+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T22:05:36.184823+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Ethereum and Solana accelerate quantum security upgrades as Bitcoin faces a tougher choice",
+      "cross_check": 3
+    },
+    {
       "title": "Bitcoin’s Ancient Whale Strikes Again as Another 450 BTC From 2009 Awakens",
       "url": "https://news.bitcoin.com/crypto-news/bitcoin-ancient-whale-strikes-again-another-450-btc-2009-awakens/",
       "source": "Bitcoin.com",
@@ -58,9 +75,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.397303+00:00",
+      "collected_at": "2026-12-03T22:05:36.056646+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Ancient Whale Strikes Again as Another 450 BTC From 2009 Awakens",
+      "cross_check": 1
+    },
+    {
+      "title": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
+      "url": "https://cryptopotato.com/algorand-algo-defies-the-crypto-carnage-with-a-30-explosion-is-a-bigger-rally-next/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-03T21:05:11+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T22:05:36.322457+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
       "cross_check": 1
     },
     {
@@ -73,28 +107,11 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.397417+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Quantum-Resistant Cryptos Explode Higher as Bitcoin Takes a Beating",
-      "cross_check": 1
-    },
-    {
-      "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-      "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-02T21:16:04+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.4,
-      "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.209299+00:00",
-      "effective_weight": 0.88,
-      "title_original": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+      "collected_at": "2026-12-03T22:05:36.056722+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Quantum-Resistant Cryptos Explode Higher as Bitcoin Takes a Beating",
       "cross_check": 1
     },
     {
@@ -109,62 +126,62 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.126156+00:00",
+      "collected_at": "2026-12-03T22:05:35.709007+00:00",
       "effective_weight": 0.65,
       "title_original": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-      "cross_check": 2
-    },
-    {
-      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-      "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-02T13:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.126442+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
       "cross_check": 2
     }
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Nears $1 Trillion Market Cap as Quantum Panic Grips Investors",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-nears-1-trillion-market-cap-as-quantum-panic-grips-investors/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
       "lang": "en",
-      "pub_date": "2026-12-03T20:32:32+00:00",
+      "pub_date": "2026-12-03T21:09:19+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
+      "bear_weight": 2.0,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.397014+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Nears $1 Trillion Market Cap as Quantum Panic Grips Investors",
-      "cross_check": 1
+      "collected_at": "2026-12-03T22:05:35.708434+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "cross_check": 4
     },
     {
-      "title": "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap",
-      "url": "https://cryptoslate.com/babylons-bitcoin-stake-plunges-85-as-aave-risk-adviser-proposes-a-20-btc-collateral-cap/",
+      "title": "Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-03T21:16:02+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T22:05:35.801324+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+      "cross_check": 3
+    },
+    {
+      "title": "Nevis wants to give crypto finance a privilege traditional banks would not have",
+      "url": "https://cryptoslate.com/nevis-wants-to-give-crypto-finance-a-privilege-traditional-banks-would-not-have/",
       "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-03T20:20:08+00:00",
+      "pub_date": "2026-12-03T21:40:21+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.916329+00:00",
+      "collected_at": "2026-12-03T22:05:36.184776+00:00",
       "effective_weight": 1.5,
-      "title_original": "Babylon’s Bitcoin stake plunges 85% as Aave risk adviser proposes a 20 BTC collateral cap",
+      "title_original": "Nevis wants to give crypto finance a privilege traditional banks would not have",
       "cross_check": 1
     },
     {
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.125467+00:00",
+      "collected_at": "2026-12-03T22:05:35.708531+00:00",
       "effective_weight": 1.3,
       "title_original": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:41.125531+00:00",
+      "collected_at": "2026-12-03T22:05:35.708573+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-      "cross_check": 1
-    },
-    {
-      "title": "Solana и Zcash ускорили переход на постквантовую криптографию после предупреждения АНБ",
-      "url": "https://forklog.com/news/solana-i-zcash-uskorili-perehod-na-postkvantovuyu-kriptografiyu-posle-preduprezhdeniya-anb",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-03T16:03:26+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T21:05:44.081868+00:00",
-      "effective_weight": 1.2,
-      "title_original": "Solana и Zcash ускорили переход на постквантовую криптографию после предупреждения АНБ",
       "cross_check": 1
     }
   ]
