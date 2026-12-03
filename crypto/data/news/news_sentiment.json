@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T07:05:55.129947+00:00",
-  "total_news": 83,
-  "avg_sentiment": -0.196,
+  "generated_at": "2026-12-03T08:06:07.393835+00:00",
+  "total_news": 85,
+  "avg_sentiment": -0.226,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 15,
   "bearish_count": 21,
-  "neutral_count": 47,
+  "neutral_count": 49,
   "fake_count": 0,
-  "cross_confirmed": 8,
+  "cross_confirmed": 9,
   "by_source": {
     "Cointelegraph": {
       "total": 21,
@@ -21,18 +21,18 @@
     },
     "Bitcoin.com": {
       "total": 10,
-      "bull": 1,
+      "bull": 0,
       "bear": 2
     },
     "CryptoSlate": {
       "total": 9,
       "bull": 1,
-      "bear": 1
+      "bear": 2
     },
     "CryptoPotato": {
-      "total": 24,
-      "bull": 5,
-      "bear": 8
+      "total": 25,
+      "bull": 6,
+      "bear": 7
     },
     "Bitcoinist": {
       "total": 6,
@@ -40,7 +40,7 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 2,
+      "total": 3,
       "bull": 0,
       "bear": 0
     }
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462166+00:00",
+      "collected_at": "2026-12-03T08:06:05.750528+00:00",
       "effective_weight": 1.04,
       "title_original": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
       "cross_check": 3
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462407+00:00",
+      "collected_at": "2026-12-03T08:06:05.750853+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462492+00:00",
+      "collected_at": "2026-12-03T08:06:05.750988+00:00",
       "effective_weight": 1.04,
       "title_original": "Dutch cop jailed for stealing crypto using police records",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462536+00:00",
+      "collected_at": "2026-12-03T08:06:05.751051+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.508022+00:00",
+      "collected_at": "2026-12-03T08:06:05.793957+00:00",
       "effective_weight": 0.88,
       "title_original": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
       "cross_check": 2
@@ -134,21 +134,21 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe?",
-      "url": "https://cryptopotato.com/bitcoin-crashes-to-56k-as-us-agencies-warn-of-new-cryptography-threat-is-btc-actually-safe/",
-      "source": "CryptoPotato",
+      "title": "Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack",
+      "url": "https://cryptoslate.com/binance-clears-a-key-voting-threshold-to-recover-8426-eth-and-74-5-million-arb-frozen-after-hack/",
+      "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-03T06:44:00+00:00",
+      "pub_date": "2026-12-03T07:30:13+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 2.0,
+      "bear_weight": 1.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.836080+00:00",
+      "collected_at": "2026-12-03T08:06:06.029267+00:00",
       "effective_weight": 1.5,
-      "title_original": "Bitcoin Crashes to $56K as US Agencies Warn of New Cryptography Threat: Is BTC Actually Safe?",
-      "cross_check": 1
+      "title_original": "Binance clears a key voting threshold to recover 8,426 ETH and 74.5 million ARB frozen after hack",
+      "cross_check": 2
     },
     {
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
@@ -162,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462210+00:00",
+      "collected_at": "2026-12-03T08:06:05.750589+00:00",
       "effective_weight": 1.04,
       "title_original": "South Korean parliament passes bill delaying crypto tax until 2029",
       "cross_check": 1
@@ -179,10 +179,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462259+00:00",
+      "collected_at": "2026-12-03T08:06:05.750654+00:00",
       "effective_weight": 1.04,
       "title_original": "Frozen USD1 from Binance hack returned to exchange",
-      "cross_check": 2
+      "cross_check": 3
     },
     {
       "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
@@ -196,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.462307+00:00",
+      "collected_at": "2026-12-03T08:06:05.750718+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 3.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T07:05:53.654744+00:00",
+      "collected_at": "2026-12-03T08:06:05.947932+00:00",
       "effective_weight": 1.0,
       "title_original": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
       "cross_check": 1
