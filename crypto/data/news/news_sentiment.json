@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T10:05:38.820004+00:00",
-  "total_news": 87,
-  "avg_sentiment": -0.231,
+  "generated_at": "2026-12-03T11:05:41.765926+00:00",
+  "total_news": 89,
+  "avg_sentiment": -0.218,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 14,
-  "bearish_count": 24,
-  "neutral_count": 49,
+  "bullish_count": 15,
+  "bearish_count": 26,
+  "neutral_count": 48,
   "fake_count": 0,
   "cross_confirmed": 8,
   "by_source": {
@@ -15,9 +15,9 @@
       "bear": 6
     },
     "Decrypt": {
-      "total": 12,
+      "total": 13,
       "bull": 2,
-      "bear": 3
+      "bear": 4
     },
     "Bitcoin.com": {
       "total": 10,
@@ -26,8 +26,8 @@
     },
     "CryptoSlate": {
       "total": 9,
-      "bull": 1,
-      "bear": 3
+      "bull": 2,
+      "bear": 4
     },
     "CryptoPotato": {
       "total": 26,
@@ -40,12 +40,29 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 3,
+      "total": 4,
       "bull": 0,
       "bear": 0
     }
   },
   "top_bullish": [
+    {
+      "title": "Bitcoin can outperform stocks and still make an investment portfolio worse",
+      "url": "https://cryptoslate.com/bitcoin-can-outperform-stocks-and-still-make-an-investment-portfolio-worse/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-03T11:00:48+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T11:05:40.440119+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin can outperform stocks and still make an investment portfolio worse",
+      "cross_check": 1
+    },
     {
       "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
       "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046447+00:00",
+      "collected_at": "2026-12-03T11:05:39.912393+00:00",
       "effective_weight": 1.04,
       "title_original": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
       "cross_check": 3
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046634+00:00",
+      "collected_at": "2026-12-03T11:05:39.912749+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046700+00:00",
+      "collected_at": "2026-12-03T11:05:39.912874+00:00",
       "effective_weight": 1.04,
       "title_original": "Dutch cop jailed for stealing crypto using police records",
       "cross_check": 2
@@ -109,62 +126,45 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046734+00:00",
+      "collected_at": "2026-12-03T11:05:39.912937+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
-      "cross_check": 1
-    },
-    {
-      "title": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
-      "url": "https://cryptoslate.com/ethereum-could-let-305000-eth-leave-staking-each-day-under-its-next-major-upgrade/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-03T08:40:02+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.464758+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ethereum could let 305,000 ETH leave staking each day under its next major upgrade",
       "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
-      "url": "https://cryptoslate.com/nsas-quantum-security-warning-exposes-a-problem-facing-both-banks-and-bitcoin/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
+      "title": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
+      "url": "https://decrypt.co/384455/bitcoin-plunges-double-digits-as-big-tech-urges-switch-to-post-quantum-cryptography",
+      "source": "Decrypt",
+      "source_weight": 1.1,
       "lang": "en",
-      "pub_date": "2026-12-03T09:50:29+00:00",
+      "pub_date": "2026-12-03T10:12:22+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 2.7,
+      "bear_weight": 1.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.464714+00:00",
-      "effective_weight": 1.5,
-      "title_original": "NSA’s quantum security warning exposes a problem facing both banks and Bitcoin",
+      "collected_at": "2026-12-03T11:05:40.057894+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
       "cross_check": 2
     },
     {
-      "title": "$100B Gone From Crypto Markets as BTC Tanks Below $54K: Market Watch",
-      "url": "https://cryptopotato.com/100b-gone-from-crypto-markets-as-btc-tanks-below-54k-market-watch/",
-      "source": "CryptoPotato",
+      "title": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
+      "url": "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/",
+      "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-03T09:52:39+00:00",
+      "pub_date": "2026-12-03T10:19:29+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.0,
+      "bear_weight": 4.2,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.602408+00:00",
+      "collected_at": "2026-12-03T11:05:40.440245+00:00",
       "effective_weight": 1.5,
-      "title_original": "$100B Gone From Crypto Markets as BTC Tanks Below $54K: Market Watch",
+      "title_original": "Bitcoin crashes to two-year low as quantum fears mount and nearly $2 billion in crypto bets unravel",
       "cross_check": 2
     },
     {
@@ -179,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046488+00:00",
+      "collected_at": "2026-12-03T11:05:39.912467+00:00",
       "effective_weight": 1.04,
       "title_original": "South Korean parliament passes bill delaying crypto tax until 2029",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046520+00:00",
+      "collected_at": "2026-12-03T11:05:39.912541+00:00",
       "effective_weight": 1.04,
       "title_original": "Frozen USD1 from Binance hack returned to exchange",
       "cross_check": 3
@@ -213,7 +213,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T10:05:37.046557+00:00",
+      "collected_at": "2026-12-03T11:05:39.912608+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
       "cross_check": 1
