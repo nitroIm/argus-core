@@ -2494,5 +2494,33 @@
     "active_signals": [
       "rsi_low"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 56834.72,
+    "exit": 56948.38944,
+    "pnl_pct": -0.0,
+    "pnl_usd": -0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "intraday",
+    "close_time": "2026-12-03T06:48:10.991100+00:00",
+    "balance_after": 81.65,
+    "active_signals": [
+      "rsi_low"
+    ]
+  },
+  {
+    "type": "LONG",
+    "entry": 57379.33,
+    "exit": 56546.73357142857,
+    "pnl_pct": -1.65,
+    "pnl_usd": -1.51,
+    "reason": "STOP_LOSS",
+    "mode": "swing",
+    "close_time": "2026-12-03T06:48:10.996198+00:00",
+    "balance_after": 90.23,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
