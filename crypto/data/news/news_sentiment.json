@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T05:05:44.325668+00:00",
-  "total_news": 82,
-  "avg_sentiment": -0.139,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 16,
+  "generated_at": "2026-12-03T06:05:50.207356+00:00",
+  "total_news": 76,
+  "avg_sentiment": -0.164,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 14,
   "bearish_count": 19,
-  "neutral_count": 47,
+  "neutral_count": 43,
   "fake_count": 0,
   "cross_confirmed": 5,
   "by_source": {
@@ -31,13 +31,8 @@
     },
     "CryptoPotato": {
       "total": 23,
-      "bull": 6,
-      "bear": 6
-    },
-    "Bitcoinist": {
-      "total": 6,
-      "bull": 1,
-      "bear": 1
+      "bull": 5,
+      "bear": 7
     },
     "ForkLog": {
       "total": 2,
@@ -58,10 +53,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.692513+00:00",
+      "collected_at": "2026-12-03T06:05:48.526809+00:00",
       "effective_weight": 1.04,
       "title_original": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
@@ -75,7 +70,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.692879+00:00",
+      "collected_at": "2026-12-03T06:05:48.527181+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
       "cross_check": 1
@@ -92,7 +87,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.693044+00:00",
+      "collected_at": "2026-12-03T06:05:48.527329+00:00",
       "effective_weight": 1.04,
       "title_original": "Dutch cop jailed for stealing crypto using police records",
       "cross_check": 2
@@ -109,7 +104,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.693116+00:00",
+      "collected_at": "2026-12-03T06:05:48.527398+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
       "cross_check": 1
@@ -126,47 +121,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.734045+00:00",
+      "collected_at": "2026-12-03T06:05:48.574750+00:00",
       "effective_weight": 0.88,
       "title_original": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
       "cross_check": 2
     }
   ],
   "top_bearish": [
-    {
-      "title": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
-      "url": "https://news.bitcoin.com/featured/robert-kiyosaki-points-to-bitcoin-and-nvidia-in-latest-crash-warning/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-03T04:30:31+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.853612+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
-      "cross_check": 1
-    },
-    {
-      "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
-      "url": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-03T04:50:17+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.930298+00:00",
-      "effective_weight": 1.5,
-      "title_original": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
-      "cross_check": 1
-    },
     {
       "title": "South Korean parliament passes bill delaying crypto tax until 2029",
       "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -179,7 +140,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.692580+00:00",
+      "collected_at": "2026-12-03T06:05:48.526877+00:00",
       "effective_weight": 1.04,
       "title_original": "South Korean parliament passes bill delaying crypto tax until 2029",
       "cross_check": 1
@@ -196,7 +157,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.692642+00:00",
+      "collected_at": "2026-12-03T06:05:48.526939+00:00",
       "effective_weight": 1.04,
       "title_original": "Frozen USD1 from Binance hack returned to exchange",
       "cross_check": 2
@@ -213,9 +174,43 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-03T05:05:42.692721+00:00",
+      "collected_at": "2026-12-03T06:05:48.527020+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "cross_check": 1
+    },
+    {
+      "title": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
+      "url": "https://news.bitcoin.com/featured/robert-kiyosaki-points-to-bitcoin-and-nvidia-in-latest-crash-warning/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-03T04:30:31+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.2,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T06:05:48.829828+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Robert Kiyosaki Points to Bitcoin and Nvidia in Latest Crash Warning",
+      "cross_check": 1
+    },
+    {
+      "title": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
+      "url": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-03T04:50:17+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-03T06:05:48.917789+00:00",
+      "effective_weight": 1.0,
+      "title_original": "South Korea makes unregistered cross-border crypto transfer services a criminal offense",
       "cross_check": 1
     }
   ]
