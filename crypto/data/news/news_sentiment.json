@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-04T21:05:40.051727+00:00",
-  "total_news": 101,
-  "avg_sentiment": -0.49,
+  "generated_at": "2026-12-04T22:06:01.803783+00:00",
+  "total_news": 99,
+  "avg_sentiment": -0.515,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 10,
-  "bearish_count": 38,
+  "bearish_count": 36,
   "neutral_count": 53,
   "fake_count": 0,
-  "cross_confirmed": 25,
+  "cross_confirmed": 24,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
       "bull": 1,
-      "bear": 10
+      "bear": 9
     },
     "Decrypt": {
       "total": 22,
       "bull": 1,
-      "bear": 12
+      "bear": 13
     },
     "Bitcoin.com": {
       "total": 8,
@@ -25,14 +25,14 @@
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 8,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoPotato": {
-      "total": 25,
+      "total": 24,
       "bull": 6,
-      "bear": 6
+      "bear": 5
     },
     "Bitcoinist": {
       "total": 6,
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
-      "url": "https://news.bitcoin.com/market-updates/blackrock-fidelity-lead-716m-bitcoin-etf-exit-in-worst-day-since-may/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-04T16:05:24+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.613220+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
-      "cross_check": 1
-    },
-    {
       "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "url": "https://cryptopotato.com/vitalik-buterin-says-ethereums-quantum-safe-upgrade-is-now-relatively-simple/",
       "source": "CryptoPotato",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.870791+00:00",
+      "collected_at": "2026-12-04T22:06:00.570909+00:00",
       "effective_weight": 1.0,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 3
@@ -92,9 +75,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.871018+00:00",
+      "collected_at": "2026-12-04T22:06:00.571065+00:00",
       "effective_weight": 1.0,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
+      "cross_check": 1
+    },
+    {
+      "title": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
+      "url": "https://news.bitcoin.com/market-updates/blackrock-fidelity-lead-716m-bitcoin-etf-exit-in-worst-day-since-may/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-04T16:05:24+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-04T22:06:00.400793+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
       "cross_check": 1
     },
     {
@@ -107,10 +107,10 @@
       "sentiment": 1.0,
       "bull_weight": 2.2,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.871156+00:00",
-      "effective_weight": 1.0,
+      "collected_at": "2026-12-04T22:06:00.571162+00:00",
+      "effective_weight": 0.8,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
     },
@@ -126,13 +126,47 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.871450+00:00",
+      "collected_at": "2026-12-04T22:06:00.571343+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
       "cross_check": 7
     }
   ],
   "top_bearish": [
+    {
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-04T21:48:33+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.7,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-04T22:06:00.104246+00:00",
+      "effective_weight": 1.95,
+      "title_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "cross_check": 1
+    },
+    {
+      "title": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears",
+      "url": "https://news.bitcoin.com/finance/people-rushing-buy-gold-crypto-bitcoin-plunges-quantum-fears/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-04T21:55:19+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.7,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-04T22:06:00.400524+00:00",
+      "effective_weight": 1.5,
+      "title_original": "People Are Rushing to Buy Gold With Crypto as Bitcoin Plunges on Quantum Fears",
+      "cross_check": 6
+    },
     {
       "title": "CFTC sets out public-interest test for prediction markets",
       "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,9 +179,26 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.323824+00:00",
+      "collected_at": "2026-12-04T22:06:00.104492+00:00",
       "effective_weight": 1.3,
       "title_original": "CFTC sets out public-interest test for prediction markets",
+      "cross_check": 1
+    },
+    {
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-04T21:05:03+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-04T22:06:00.152538+00:00",
+      "effective_weight": 1.1,
+      "title_original": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
       "cross_check": 1
     },
     {
@@ -162,61 +213,10 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.423502+00:00",
+      "collected_at": "2026-12-04T22:06:00.152732+00:00",
       "effective_weight": 1.1,
       "title_original": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
       "cross_check": 7
-    },
-    {
-      "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case",
-      "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-04T17:36:03+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.423566+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case",
-      "cross_check": 2
-    },
-    {
-      "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-04T15:45:42+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.423704+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-      "cross_check": 2
-    },
-    {
-      "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-      "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-04T12:38:40+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-04T21:05:38.324177+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-      "cross_check": 2
     }
   ]
 }
