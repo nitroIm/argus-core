@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T16:05:37.490246+00:00",
+  "generated_at": "2026-12-05T17:05:41.023862+00:00",
   "total_news": 105,
-  "avg_sentiment": -0.588,
+  "avg_sentiment": -0.614,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 10,
   "bearish_count": 42,
@@ -15,7 +15,7 @@
       "bear": 8
     },
     "Decrypt": {
-      "total": 23,
+      "total": 24,
       "bull": 0,
       "bear": 14
     },
@@ -25,7 +25,7 @@
       "bear": 6
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 8,
       "bull": 2,
       "bear": 2
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.154114+00:00",
+      "collected_at": "2026-12-05T17:05:38.978369+00:00",
       "effective_weight": 1.3,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 2
@@ -73,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.421057+00:00",
-      "effective_weight": 1.0,
+      "collected_at": "2026-12-05T17:05:39.391039+00:00",
+      "effective_weight": 0.8,
       "title_original": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
       "cross_check": 1
     },
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.421122+00:00",
+      "collected_at": "2026-12-05T17:05:39.391122+00:00",
       "effective_weight": 0.8,
       "title_original": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
       "cross_check": 1
@@ -109,10 +109,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.523530+00:00",
+      "collected_at": "2026-12-05T17:05:39.499609+00:00",
       "effective_weight": 0.8,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-      "cross_check": 4
+      "cross_check": 5
     },
     {
       "title": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.523722+00:00",
+      "collected_at": "2026-12-05T17:05:39.499829+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -134,20 +134,20 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
-      "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/",
+      "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
+      "url": "https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-05T16:00:16+00:00",
+      "pub_date": "2026-12-05T16:30:59+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
+      "bear_weight": 2.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.349629+00:00",
+      "collected_at": "2026-12-05T17:05:39.267914+00:00",
       "effective_weight": 1.5,
-      "title_original": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+      "title_original": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
       "cross_check": 1
     },
     {
@@ -160,10 +160,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.154171+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-05T17:05:38.978484+00:00",
+      "effective_weight": 1.04,
       "title_original": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "cross_check": 2
     },
@@ -179,7 +179,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.154332+00:00",
+      "collected_at": "2026-12-05T17:05:38.978699+00:00",
       "effective_weight": 1.04,
       "title_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "cross_check": 1
@@ -196,27 +196,27 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.154622+00:00",
+      "collected_at": "2026-12-05T17:05:38.979056+00:00",
       "effective_weight": 1.04,
       "title_original": "CFTC sets out public-interest test for prediction markets",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-nears-40k-as-crypto-liquidations-swell-to-4-34-billion/",
+      "title": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+      "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-05T14:05:21+00:00",
+      "pub_date": "2026-12-05T16:00:16+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
+      "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T16:05:36.349802+00:00",
+      "collected_at": "2026-12-05T17:05:39.268005+00:00",
       "effective_weight": 1.0,
-      "title_original": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion",
-      "cross_check": 2
+      "title_original": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+      "cross_check": 1
     }
   ]
 }
