@@ -3012,5 +3012,19 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 42869.59,
+    "exit": 42955.32917999999,
+    "pnl_pct": -0.0,
+    "pnl_usd": -0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "swing",
+    "close_time": "2026-12-05T17:46:31.099398+00:00",
+    "balance_after": 74.16,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
