@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T22:05:37.151655+00:00",
-  "total_news": 104,
-  "avg_sentiment": -0.618,
+  "generated_at": "2026-12-05T23:05:53.831654+00:00",
+  "total_news": 105,
+  "avg_sentiment": -0.613,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 10,
   "bearish_count": 41,
-  "neutral_count": 53,
+  "neutral_count": 54,
   "fake_count": 0,
   "cross_confirmed": 27,
   "by_source": {
@@ -25,7 +25,7 @@
       "bear": 4
     },
     "CryptoSlate": {
-      "total": 8,
+      "total": 9,
       "bull": 2,
       "bear": 2
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.413062+00:00",
+      "collected_at": "2026-12-05T23:05:52.180227+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.849175+00:00",
+      "collected_at": "2026-12-05T23:05:52.576689+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.849218+00:00",
+      "collected_at": "2026-12-05T23:05:52.576761+00:00",
       "effective_weight": 0.8,
       "title_original": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.998425+00:00",
+      "collected_at": "2026-12-05T23:05:52.678361+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 5
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.998537+00:00",
+      "collected_at": "2026-12-05T23:05:52.678547+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -145,26 +145,9 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.413102+00:00",
+      "collected_at": "2026-12-05T23:05:52.180292+00:00",
       "effective_weight": 1.04,
       "title_original": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "cross_check": 1
-    },
-    {
-      "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
-      "url": "https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T16:30:59+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.728777+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
       "cross_check": 1
     },
     {
@@ -179,7 +162,7 @@
       "bear_weight": 3.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.997910+00:00",
+      "collected_at": "2026-12-05T23:05:52.677506+00:00",
       "effective_weight": 1.0,
       "title_original": "Robert Kiyosaki Says the ‘Greatest Crash in History’ Has Begun as Bitcoin Plunges",
       "cross_check": 1
@@ -196,27 +179,44 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:37.109089+00:00",
+      "collected_at": "2026-12-05T23:05:53.756379+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
       "cross_check": 1
     },
     {
-      "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
-      "source": "Decrypt",
-      "source_weight": 1.1,
+      "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
+      "url": "https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-04T22:06:02+00:00",
+      "pub_date": "2026-12-05T16:30:59+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
+      "bear_weight": 2.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T22:05:35.506262+00:00",
-      "effective_weight": 0.88,
-      "title_original": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-      "cross_check": 4
+      "collected_at": "2026-12-05T23:05:52.424387+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+      "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-05T16:00:16+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T23:05:52.424466+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
+      "cross_check": 1
     }
   ]
 }
