@@ -2956,5 +2956,19 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 41822.2,
+    "exit": 42658.644,
+    "pnl_pct": 1.8,
+    "pnl_usd": 0.68,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "swing",
+    "close_time": "2026-12-05T14:01:54.919318+00:00",
+    "balance_after": 75.93,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
