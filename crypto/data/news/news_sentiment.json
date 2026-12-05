@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T11:05:49.542666+00:00",
+  "generated_at": "2026-12-05T12:05:38.927625+00:00",
   "total_news": 104,
-  "avg_sentiment": -0.577,
+  "avg_sentiment": -0.592,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 11,
   "bearish_count": 45,
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 10,
       "bull": 0,
-      "bear": 8
+      "bear": 7
     },
     "CryptoSlate": {
       "total": 9,
@@ -32,7 +32,7 @@
     "CryptoPotato": {
       "total": 26,
       "bull": 6,
-      "bear": 8
+      "bear": 9
     },
     "Bitcoinist": {
       "total": 6,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.182950+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-05T12:05:37.372368+00:00",
+      "effective_weight": 1.0,
       "title_original": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.183004+00:00",
+      "collected_at": "2026-12-05T12:05:37.372431+00:00",
       "effective_weight": 1.0,
       "title_original": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.245196+00:00",
+      "collected_at": "2026-12-05T12:05:37.494851+00:00",
       "effective_weight": 0.8,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.245336+00:00",
+      "collected_at": "2026-12-05T12:05:37.495010+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.245426+00:00",
+      "collected_at": "2026-12-05T12:05:37.495140+00:00",
       "effective_weight": 0.8,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
+      "url": "https://cryptopotato.com/ripple-xrp-nosedives-to-a-2-year-low-where-is-the-real-bottom/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-05T11:25:54+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T12:05:37.494431+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
+      "cross_check": 1
+    },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,45 +160,11 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:47.716246+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-05T12:05:37.018326+00:00",
+      "effective_weight": 1.3,
       "title_original": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
-      "cross_check": 2
-    },
-    {
-      "title": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
-      "url": "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T11:00:46+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.182890+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin drops below $42,000 as two days of crypto liquidations top $7 billion",
-      "cross_check": 3
-    },
-    {
-      "title": "Bitcoin (BTC) Tanks Toward a 3-Year Low, This Viral Altcoin Hits a New ATH: Market Watch",
-      "url": "https://cryptopotato.com/bitcoin-btc-tanks-toward-a-3-year-low-this-viral-altcoin-hits-a-new-ath-market-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T10:23:21+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:48.244862+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin (BTC) Tanks Toward a 3-Year Low, This Viral Altcoin Hits a New ATH: Market Watch",
       "cross_check": 2
     },
     {
@@ -196,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:49.484467+00:00",
+      "collected_at": "2026-12-05T12:05:38.867359+00:00",
       "effective_weight": 1.2,
       "title_original": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T11:05:47.716445+00:00",
+      "collected_at": "2026-12-05T12:05:37.018546+00:00",
       "effective_weight": 1.04,
       "title_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "cross_check": 1
+    },
+    {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-04T17:48:49+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T12:05:37.018810+00:00",
+      "effective_weight": 1.04,
+      "title_original": "CFTC sets out public-interest test for prediction markets",
       "cross_check": 1
     }
   ]
