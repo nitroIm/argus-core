@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T00:05:41.450263+00:00",
+  "generated_at": "2026-12-05T01:05:38.269835+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.549,
+  "avg_sentiment": -0.525,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 10,
-  "bearish_count": 38,
-  "neutral_count": 54,
+  "bearish_count": 37,
+  "neutral_count": 55,
   "fake_count": 0,
   "cross_confirmed": 31,
   "by_source": {
@@ -27,7 +27,7 @@
     "CryptoSlate": {
       "total": 9,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 24,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.482615+00:00",
+      "collected_at": "2026-12-05T01:05:37.142490+00:00",
       "effective_weight": 1.0,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 3
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.292036+00:00",
+      "collected_at": "2026-12-05T01:05:36.587219+00:00",
       "effective_weight": 0.8,
       "title_original": "Blackrock, Fidelity Lead $716M Bitcoin ETF Exit in Worst Day Since May",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.482798+00:00",
+      "collected_at": "2026-12-05T01:05:37.142619+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.482911+00:00",
+      "collected_at": "2026-12-05T01:05:37.142697+00:00",
       "effective_weight": 0.8,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.483110+00:00",
+      "collected_at": "2026-12-05T01:05:37.142845+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
       "cross_check": 7
@@ -134,55 +134,21 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-to-41666-as-3-62b-in-liquidations-shake-markets/",
+      "title": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target",
+      "url": "https://news.bitcoin.com/finance/metaplanet-sets-15-bitcoin-sale-guideline-drops-100k-btc-target/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-04T23:54:34+00:00",
+      "pub_date": "2026-12-05T00:55:15+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
+      "bear_weight": 1.0,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.291636+00:00",
+      "collected_at": "2026-12-05T01:05:36.586895+00:00",
       "effective_weight": 1.5,
-      "title_original": "Bitcoin Price Sinks to $41,666 as $3.62B in Liquidations Shake Markets",
-      "cross_check": 2
-    },
-    {
-      "title": "Euro Users See Smaller Bitcoin Losses Than Americans, Thanks to USD",
-      "url": "https://news.bitcoin.com/opinion-and-analysis/euro-users-smaller-bitcoin-losses-americans-thanks-usd/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-04T23:25:13+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.291691+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Euro Users See Smaller Bitcoin Losses Than Americans, Thanks to USD",
-      "cross_check": 1
-    },
-    {
-      "title": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
-      "url": "https://cryptoslate.com/selling-bitcoin-over-quantum-fears-check-what-your-banks-login-actually-protects/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-04T23:40:30+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.373565+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Selling Bitcoin over quantum fears? Check what your bank’s login actually protects",
-      "cross_check": 4
+      "title_original": "Metaplanet Sets 15% Bitcoin Sale Guideline, Drops 100K BTC Target",
+      "cross_check": 3
     },
     {
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -196,7 +162,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.104594+00:00",
+      "collected_at": "2026-12-05T01:05:36.259224+00:00",
       "effective_weight": 1.3,
       "title_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "cross_check": 1
@@ -213,10 +179,44 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T00:05:40.156258+00:00",
+      "collected_at": "2026-12-05T01:05:36.343442+00:00",
       "effective_weight": 1.1,
       "title_original": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
       "cross_check": 2
+    },
+    {
+      "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "url": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-04T21:05:03+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T01:05:36.343487+00:00",
+      "effective_weight": 1.1,
+      "title_original": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
+      "cross_check": 1
+    },
+    {
+      "title": "CFTC sets out public-interest test for prediction markets",
+      "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-04T17:48:49+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T01:05:36.259425+00:00",
+      "effective_weight": 1.04,
+      "title_original": "CFTC sets out public-interest test for prediction markets",
+      "cross_check": 1
     }
   ]
 }
