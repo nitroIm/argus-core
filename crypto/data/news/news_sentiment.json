@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T06:05:42.295907+00:00",
+  "generated_at": "2026-12-05T07:05:46.595242+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.549,
+  "avg_sentiment": -0.566,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 9,
   "bearish_count": 40,
@@ -58,10 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.821758+00:00",
+      "collected_at": "2026-12-05T07:05:45.606467+00:00",
       "effective_weight": 0.8,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-      "cross_check": 3
+      "cross_check": 4
     },
     {
       "title": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.822035+00:00",
+      "collected_at": "2026-12-05T07:05:45.606628+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.822168+00:00",
+      "collected_at": "2026-12-05T07:05:45.606721+00:00",
       "effective_weight": 0.8,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.822403+00:00",
+      "collected_at": "2026-12-05T07:05:45.606896+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
       "cross_check": 7
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.822515+00:00",
+      "collected_at": "2026-12-05T07:05:45.606993+00:00",
       "effective_weight": 0.8,
       "title_original": "Important Ripple News and Critical XRP Price Updates: December 4",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
-      "url": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T05:30:23+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.607438+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
-      "cross_check": 1
-    },
     {
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.321880+00:00",
+      "collected_at": "2026-12-05T07:05:45.357029+00:00",
       "effective_weight": 1.04,
       "title_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "cross_check": 1
@@ -179,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.322213+00:00",
+      "collected_at": "2026-12-05T07:05:45.357262+00:00",
       "effective_weight": 1.04,
       "title_original": "CFTC sets out public-interest test for prediction markets",
       "cross_check": 1
@@ -196,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.322452+00:00",
+      "collected_at": "2026-12-05T07:05:45.357432+00:00",
       "effective_weight": 1.04,
       "title_original": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
       "cross_check": 1
@@ -213,10 +196,27 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T06:05:40.322639+00:00",
+      "collected_at": "2026-12-05T07:05:45.357561+00:00",
       "effective_weight": 1.04,
       "title_original": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
       "cross_check": 5
+    },
+    {
+      "title": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
+      "url": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-05T05:30:23+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T07:05:45.504741+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
+      "cross_check": 1
     }
   ]
 }
