@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T08:05:37.521817+00:00",
+  "generated_at": "2026-12-05T09:05:42.269309+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.575,
+  "avg_sentiment": -0.546,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 9,
+  "bullish_count": 10,
   "bearish_count": 41,
-  "neutral_count": 52,
+  "neutral_count": 51,
   "fake_count": 0,
-  "cross_confirmed": 37,
+  "cross_confirmed": 35,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -26,7 +26,7 @@
     },
     "CryptoSlate": {
       "total": 8,
-      "bull": 0,
+      "bull": 1,
       "bear": 1
     },
     "CryptoPotato": {
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
+      "url": "https://cryptoslate.com/ai-boom-dot-com-lessons/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-05T08:40:41+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T09:05:41.070120+00:00",
+      "effective_weight": 1.5,
+      "title_original": "AI spending boom breaks dot-com bubble record with a familiar risk hiding in corporate balance sheets",
+      "cross_check": 1
+    },
+    {
       "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "url": "https://cryptopotato.com/vitalik-buterin-says-ethereums-quantum-safe-upgrade-is-now-relatively-simple/",
       "source": "CryptoPotato",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.631246+00:00",
+      "collected_at": "2026-12-05T09:05:41.173513+00:00",
       "effective_weight": 0.8,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.631415+00:00",
+      "collected_at": "2026-12-05T09:05:41.173680+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.631519+00:00",
+      "collected_at": "2026-12-05T09:05:41.173784+00:00",
       "effective_weight": 0.8,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
@@ -109,27 +126,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.631718+00:00",
+      "collected_at": "2026-12-05T09:05:41.173981+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
       "cross_check": 7
-    },
-    {
-      "title": "Important Ripple News and Critical XRP Price Updates: December 4",
-      "url": "https://cryptopotato.com/important-ripple-news-and-critical-xrp-price-updates-december-4/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-04T09:37:48+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 0.8,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.631832+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Important Ripple News and Critical XRP Price Updates: December 4",
-      "cross_check": 1
     }
   ],
   "top_bearish": [
@@ -143,29 +143,12 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.2,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:37.463152+00:00",
-      "effective_weight": 1.8,
+      "collected_at": "2026-12-05T09:05:42.209792+00:00",
+      "effective_weight": 1.2,
       "title_original": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
       "cross_check": 1
-    },
-    {
-      "title": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report)",
-      "url": "https://cryptopotato.com/trump-media-hit-by-25-million-margin-call-as-bitcoins-price-collapses-report/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T07:17:32+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.631082+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Trump Media Hit by $25 Million Margin Call as Bitcoin’s Price Collapses (Report)",
-      "cross_check": 6
     },
     {
       "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
@@ -179,7 +162,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.294285+00:00",
+      "collected_at": "2026-12-05T09:05:40.695817+00:00",
       "effective_weight": 1.04,
       "title_original": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
       "cross_check": 1
@@ -196,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.294550+00:00",
+      "collected_at": "2026-12-05T09:05:40.696093+00:00",
       "effective_weight": 1.04,
       "title_original": "CFTC sets out public-interest test for prediction markets",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-05T08:05:36.294745+00:00",
+      "collected_at": "2026-12-05T09:05:40.696289+00:00",
       "effective_weight": 1.04,
       "title_original": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+      "cross_check": 1
+    },
+    {
+      "title": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
+      "url": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-05T05:30:23+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-05T09:05:40.975650+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Feds Charge Bronx Man Over $6M Coinbase Impersonation Crypto Fraud",
       "cross_check": 1
     }
   ]
