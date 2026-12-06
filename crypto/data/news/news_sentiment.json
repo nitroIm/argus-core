@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T12:05:46.810403+00:00",
-  "total_news": 102,
-  "avg_sentiment": -0.708,
+  "generated_at": "2026-12-06T13:06:02.859791+00:00",
+  "total_news": 103,
+  "avg_sentiment": -0.737,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 7,
-  "bearish_count": 40,
-  "neutral_count": 55,
+  "bullish_count": 6,
+  "bearish_count": 41,
+  "neutral_count": 56,
   "fake_count": 0,
   "cross_confirmed": 24,
   "by_source": {
@@ -20,18 +20,18 @@
       "bear": 14
     },
     "Bitcoin.com": {
-      "total": 9,
+      "total": 8,
       "bull": 1,
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 7,
+      "total": 8,
       "bull": 0,
-      "bear": 1
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 26,
-      "bull": 3,
+      "bull": 2,
       "bear": 10
     },
     "Bitcoinist": {
@@ -40,7 +40,7 @@
       "bear": 5
     },
     "ForkLog": {
-      "total": 9,
+      "total": 10,
       "bull": 0,
       "bear": 1
     }
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T12:05:45.683385+00:00",
+      "collected_at": "2026-12-06T13:06:01.031543+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.2,
-      "collected_at": "2026-12-06T12:05:45.804862+00:00",
+      "collected_at": "2026-12-06T13:06:01.316234+00:00",
       "effective_weight": 0.8,
       "title_original": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T12:05:45.881801+00:00",
+      "collected_at": "2026-12-06T13:06:01.503191+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -109,26 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T12:05:45.881939+00:00",
+      "collected_at": "2026-12-06T13:06:01.503353+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
     },
     {
-      "title": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
-      "url": "https://cryptopotato.com/pi-network-pi-survives-the-crypto-meltdown-can-bulls-regain-full-control/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
+      "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+      "url": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-04T15:09:37+00:00",
+      "pub_date": "2026-12-04T06:09:07+00:00",
       "sentiment": 1.0,
-      "bull_weight": 2.2,
+      "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T12:05:45.882027+00:00",
-      "effective_weight": 0.5,
-      "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
+      "fake_score": 0.1,
+      "collected_at": "2026-12-06T13:06:01.591067+00:00",
+      "effective_weight": 0.405,
+      "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
       "cross_check": 1
     }
   ],
@@ -143,28 +143,28 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 3.5,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T12:05:45.804814+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-06T13:06:01.316179+00:00",
+      "effective_weight": 1.0,
       "title_original": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
       "cross_check": 2
     },
     {
-      "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
-      "url": "https://bitcoinist.com/crypto-liquidations-market-crash/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
+      "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
+      "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-06T11:52:46+00:00",
+      "pub_date": "2026-12-06T12:05:47+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-06T12:05:45.928208+00:00",
-      "effective_weight": 1.215,
-      "title_original": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
+      "bear_weight": 2.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T13:06:01.411556+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
       "cross_check": 1
     },
     {
@@ -179,9 +179,26 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T12:05:45.881034+00:00",
+      "collected_at": "2026-12-06T13:06:01.502320+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
+      "cross_check": 1
+    },
+    {
+      "title": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
+      "url": "https://bitcoinist.com/crypto-liquidations-market-crash/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-06T11:52:46+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 1.0,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-06T13:06:01.590850+00:00",
+      "effective_weight": 0.81,
+      "title_original": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
       "cross_check": 1
     },
     {
@@ -196,26 +213,9 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T12:05:45.928252+00:00",
+      "collected_at": "2026-12-06T13:06:01.590903+00:00",
       "effective_weight": 0.81,
       "title_original": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-      "cross_check": 2
-    },
-    {
-      "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
-      "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-06T06:39:35+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.0,
-      "freshness": 1.0,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-06T12:05:45.928305+00:00",
-      "effective_weight": 0.81,
-      "title_original": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
       "cross_check": 2
     }
   ]
