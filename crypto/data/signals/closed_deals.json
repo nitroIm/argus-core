@@ -3211,5 +3211,19 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 46568.54,
+    "exit": 46070.0,
+    "pnl_pct": 0.87,
+    "pnl_usd": 0.67,
+    "reason": "TIME_EXIT_DAY",
+    "mode": "intraday",
+    "close_time": "2026-12-06T19:02:14.870333+00:00",
+    "balance_after": 77.53,
+    "active_signals": [
+      "rsi_high"
+    ]
   }
 ]
