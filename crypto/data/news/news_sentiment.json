@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T16:05:40.892853+00:00",
-  "total_news": 99,
-  "avg_sentiment": -0.766,
+  "generated_at": "2026-12-06T17:05:48.211485+00:00",
+  "total_news": 98,
+  "avg_sentiment": -0.75,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 6,
-  "bearish_count": 39,
-  "neutral_count": 54,
+  "bearish_count": 37,
+  "neutral_count": 55,
   "fake_count": 0,
-  "cross_confirmed": 23,
+  "cross_confirmed": 22,
   "by_source": {
     "Cointelegraph": {
       "total": 21,
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 7,
       "bull": 1,
-      "bear": 3
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 7,
@@ -30,9 +30,9 @@
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 26,
+      "total": 25,
       "bull": 2,
-      "bear": 10
+      "bear": 9
     },
     "Bitcoinist": {
       "total": 6,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.562457+00:00",
+      "collected_at": "2026-12-06T17:05:46.528462+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.2,
-      "collected_at": "2026-12-06T16:05:39.781651+00:00",
+      "collected_at": "2026-12-06T17:05:46.831335+00:00",
       "effective_weight": 0.64,
       "title_original": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.945580+00:00",
+      "collected_at": "2026-12-06T17:05:46.971378+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.945758+00:00",
+      "collected_at": "2026-12-06T17:05:46.971521+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T16:05:40.022572+00:00",
+      "collected_at": "2026-12-06T17:05:47.054434+00:00",
       "effective_weight": 0.405,
       "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
       "cross_check": 1
@@ -143,10 +143,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.623803+00:00",
-      "effective_weight": 1.65,
+      "collected_at": "2026-12-06T17:05:46.575805+00:00",
+      "effective_weight": 1.1,
       "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
       "cross_check": 1
     },
@@ -162,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.781520+00:00",
+      "collected_at": "2026-12-06T17:05:46.831218+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "cross_check": 1
@@ -179,10 +179,10 @@
       "bear_weight": 3.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.781594+00:00",
+      "collected_at": "2026-12-06T17:05:46.831271+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
@@ -196,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T16:05:39.865269+00:00",
+      "collected_at": "2026-12-06T17:05:46.884333+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T16:05:40.022337+00:00",
+      "collected_at": "2026-12-06T17:05:47.054217+00:00",
       "effective_weight": 0.81,
       "title_original": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
       "cross_check": 1
