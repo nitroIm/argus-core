@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T05:05:39.546333+00:00",
-  "total_news": 102,
-  "avg_sentiment": -0.713,
+  "generated_at": "2026-12-06T06:05:48.683392+00:00",
+  "total_news": 100,
+  "avg_sentiment": -0.701,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 7,
-  "bearish_count": 41,
-  "neutral_count": 54,
+  "bearish_count": 40,
+  "neutral_count": 53,
   "fake_count": 0,
   "cross_confirmed": 27,
   "by_source": {
@@ -20,9 +20,9 @@
       "bear": 14
     },
     "Bitcoin.com": {
-      "total": 9,
+      "total": 8,
       "bull": 0,
-      "bear": 4
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 8,
@@ -30,7 +30,7 @@
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 25,
+      "total": 24,
       "bull": 4,
       "bear": 9
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.196108+00:00",
+      "collected_at": "2026-12-06T06:05:47.069184+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.571170+00:00",
+      "collected_at": "2026-12-06T06:05:47.527057+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.571383+00:00",
+      "collected_at": "2026-12-06T06:05:47.527200+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.571516+00:00",
+      "collected_at": "2026-12-06T06:05:47.527305+00:00",
       "effective_weight": 0.5,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.571797+00:00",
+      "collected_at": "2026-12-06T06:05:47.527484+00:00",
       "effective_weight": 0.5,
       "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
       "cross_check": 7
     }
   ],
   "top_bearish": [
-    {
-      "title": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
-      "url": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-06T04:30:16+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.415207+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
-      "cross_check": 3
-    },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,10 +145,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.196178+00:00",
+      "collected_at": "2026-12-06T06:05:47.069232+00:00",
       "effective_weight": 1.04,
       "title_original": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "cross_check": 1
+    },
+    {
+      "title": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
+      "url": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-06T04:30:16+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.7,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T06:05:47.398711+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
+      "cross_check": 3
     },
     {
       "title": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
@@ -179,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.415271+00:00",
+      "collected_at": "2026-12-06T06:05:47.398755+00:00",
       "effective_weight": 1.0,
       "title_original": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
       "cross_check": 2
@@ -196,7 +196,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:39.471131+00:00",
+      "collected_at": "2026-12-06T06:05:48.631643+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 2.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T05:05:38.415751+00:00",
+      "collected_at": "2026-12-06T06:05:47.399009+00:00",
       "effective_weight": 0.8,
       "title_original": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
       "cross_check": 1
