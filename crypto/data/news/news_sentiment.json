@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T18:05:40.577344+00:00",
-  "total_news": 98,
-  "avg_sentiment": -0.76,
+  "generated_at": "2026-12-06T19:05:40.186166+00:00",
+  "total_news": 99,
+  "avg_sentiment": -0.795,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 6,
+  "bullish_count": 5,
   "bearish_count": 38,
-  "neutral_count": 54,
+  "neutral_count": 56,
   "fake_count": 0,
-  "cross_confirmed": 22,
+  "cross_confirmed": 23,
   "by_source": {
     "Cointelegraph": {
       "total": 21,
@@ -20,7 +20,7 @@
       "bear": 13
     },
     "Bitcoin.com": {
-      "total": 7,
+      "total": 8,
       "bull": 1,
       "bear": 2
     },
@@ -31,13 +31,13 @@
     },
     "CryptoPotato": {
       "total": 25,
-      "bull": 2,
-      "bear": 9
+      "bull": 1,
+      "bear": 10
     },
     "Bitcoinist": {
       "total": 6,
       "bull": 1,
-      "bear": 5
+      "bear": 4
     },
     "ForkLog": {
       "total": 9,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.268156+00:00",
+      "collected_at": "2026-12-06T19:05:38.538189+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.2,
-      "collected_at": "2026-12-06T18:05:39.454586+00:00",
+      "collected_at": "2026-12-06T19:05:38.833107+00:00",
       "effective_weight": 0.64,
       "title_original": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
       "cross_check": 2
@@ -92,27 +92,10 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.655338+00:00",
+      "collected_at": "2026-12-06T19:05:39.056927+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
-    },
-    {
-      "title": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
-      "url": "https://cryptopotato.com/crypto-market-rattled-by-ai-encryption-scare-as-winklevoss-takes-aim-at-cloudflare-ceo/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-04T17:10:48+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.655548+00:00",
-      "effective_weight": 0.5,
-      "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
-      "cross_check": 1
     },
     {
       "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
@@ -126,29 +109,46 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T18:05:39.732075+00:00",
+      "collected_at": "2026-12-06T19:05:39.150172+00:00",
       "effective_weight": 0.405,
       "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-04T20:15:03+00:00",
+      "sentiment": 0.296,
+      "bull_weight": 4.6,
+      "bear_weight": 2.5,
+      "freshness": 0.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T19:05:38.538563+00:00",
+      "effective_weight": 0.65,
+      "title_original": "Bitcoin exchange inflows reach highest level since FTX collapse",
       "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
-      "url": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
-      "source": "CryptoSlate",
+      "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+      "url": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-06T17:10:14+00:00",
+      "pub_date": "2026-12-06T18:27:55+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 3.0,
+      "bear_weight": 1.2,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.552798+00:00",
+      "collected_at": "2026-12-06T19:05:39.055780+00:00",
       "effective_weight": 1.5,
-      "title_original": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
-      "cross_check": 2
+      "title_original": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
+      "cross_check": 3
     },
     {
       "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.325981+00:00",
+      "collected_at": "2026-12-06T19:05:38.616144+00:00",
       "effective_weight": 1.1,
       "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
       "cross_check": 1
@@ -179,27 +179,27 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.454321+00:00",
+      "collected_at": "2026-12-06T19:05:38.832997+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-      "url": "https://cryptoslate.com/bitcoins-drop-below-50000-tests-nakamotos-new-hedge-on-its-kraken-loan/",
+      "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
+      "url": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
       "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-06T12:05:47+00:00",
+      "pub_date": "2026-12-06T17:10:14+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 2.0,
+      "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.553046+00:00",
+      "collected_at": "2026-12-06T19:05:38.927819+00:00",
       "effective_weight": 1.0,
-      "title_original": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
-      "cross_check": 1
+      "title_original": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
+      "cross_check": 2
     },
     {
       "title": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
@@ -213,7 +213,7 @@
       "bear_weight": 3.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T18:05:39.454472+00:00",
+      "collected_at": "2026-12-06T19:05:38.833058+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
       "cross_check": 1
