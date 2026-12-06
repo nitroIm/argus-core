@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T04:05:37.581197+00:00",
+  "generated_at": "2026-12-06T05:05:39.546333+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.67,
+  "avg_sentiment": -0.713,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 8,
+  "bullish_count": 7,
   "bearish_count": 41,
-  "neutral_count": 53,
+  "neutral_count": 54,
   "fake_count": 0,
-  "cross_confirmed": 26,
+  "cross_confirmed": 27,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -26,7 +26,7 @@
     },
     "CryptoSlate": {
       "total": 8,
-      "bull": 1,
+      "bull": 0,
       "bear": 2
     },
     "CryptoPotato": {
@@ -58,27 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:35.949653+00:00",
+      "collected_at": "2026-12-06T05:05:38.196108+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 2
-    },
-    {
-      "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
-      "url": "https://cryptoslate.com/bitcoins-quantum-threat-could-expose-a-hidden-weakness-in-blackrocks-38-billion-etf/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T10:10:21+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.324236+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
-      "cross_check": 1
     },
     {
       "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.450485+00:00",
+      "collected_at": "2026-12-06T05:05:38.571170+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.450661+00:00",
+      "collected_at": "2026-12-06T05:05:38.571383+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -126,29 +109,46 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.450764+00:00",
+      "collected_at": "2026-12-06T05:05:38.571516+00:00",
       "effective_weight": 0.5,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
+    },
+    {
+      "title": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
+      "url": "https://cryptopotato.com/bitcoins-post-quantum-push-gets-january-target-but-its-not-an-upgrade/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-04T11:56:03+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T05:05:38.571797+00:00",
+      "effective_weight": 0.5,
+      "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
+      "cross_check": 7
     }
   ],
   "top_bearish": [
     {
-      "title": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
-      "url": "https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/",
+      "title": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
+      "url": "https://news.bitcoin.com/featured/robert-kiyosaki-says-he-sold-all-his-crypto-after-ai-hack-warning/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-06T03:30:31+00:00",
+      "pub_date": "2026-12-06T04:30:16+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 0.8,
+      "bear_weight": 2.7,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.190273+00:00",
+      "collected_at": "2026-12-06T05:05:38.415207+00:00",
       "effective_weight": 1.5,
-      "title_original": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
-      "cross_check": 2
+      "title_original": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
+      "cross_check": 3
     },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
@@ -162,10 +162,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:35.949708+00:00",
+      "collected_at": "2026-12-06T05:05:38.196178+00:00",
       "effective_weight": 1.04,
       "title_original": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "cross_check": 1
+    },
+    {
+      "title": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
+      "url": "https://news.bitcoin.com/regulation-and-legal/lawmakers-slam-cftc-over-new-sports-prediction-market-rule/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-06T03:30:31+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T05:05:38.415271+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
+      "cross_check": 2
     },
     {
       "title": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
@@ -179,7 +196,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:37.523499+00:00",
+      "collected_at": "2026-12-06T05:05:39.471131+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 2.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.190587+00:00",
+      "collected_at": "2026-12-06T05:05:38.415751+00:00",
       "effective_weight": 0.8,
       "title_original": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
-      "url": "https://news.bitcoin.com/featured/bitcoins-false-satoshi-movement-scare-unravels-as-arkham-debunks-hack-claims/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T16:00:16+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T04:05:36.190647+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin’s False Satoshi Movement Scare Unravels as Arkham Debunks Hack Claims",
       "cross_check": 1
     }
   ]
