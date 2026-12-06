@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T06:05:48.683392+00:00",
+  "generated_at": "2026-12-06T07:05:44.485207+00:00",
   "total_news": 100,
-  "avg_sentiment": -0.701,
+  "avg_sentiment": -0.733,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 7,
+  "bullish_count": 6,
   "bearish_count": 40,
-  "neutral_count": 53,
+  "neutral_count": 54,
   "fake_count": 0,
-  "cross_confirmed": 27,
+  "cross_confirmed": 25,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -27,17 +27,17 @@
     "CryptoSlate": {
       "total": 8,
       "bull": 0,
-      "bear": 2
+      "bear": 1
     },
     "CryptoPotato": {
       "total": 24,
-      "bull": 4,
+      "bull": 3,
       "bear": 9
     },
     "Bitcoinist": {
       "total": 5,
       "bull": 1,
-      "bear": 3
+      "bear": 4
     },
     "ForkLog": {
       "total": 8,
@@ -58,10 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.069184+00:00",
+      "collected_at": "2026-12-06T07:05:43.129240+00:00",
       "effective_weight": 1.04,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.527057+00:00",
+      "collected_at": "2026-12-06T07:05:43.553964+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.527200+00:00",
+      "collected_at": "2026-12-06T07:05:43.554127+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -109,30 +109,47 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.527305+00:00",
+      "collected_at": "2026-12-06T07:05:43.554230+00:00",
       "effective_weight": 0.5,
       "title_original": "Pi Network (PI) Survives the Crypto Meltdown: Can Bulls Regain Full Control?",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
-      "url": "https://cryptopotato.com/bitcoins-post-quantum-push-gets-january-target-but-its-not-an-upgrade/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
+      "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+      "url": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-04T11:56:03+00:00",
+      "pub_date": "2026-12-04T06:09:07+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.527484+00:00",
-      "effective_weight": 0.5,
-      "title_original": "Bitcoin’s Post-Quantum Push Gets January Target: But It’s Not an Upgrade",
-      "cross_check": 7
+      "fake_score": 0.1,
+      "collected_at": "2026-12-06T07:05:43.645839+00:00",
+      "effective_weight": 0.405,
+      "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
+      "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
+      "url": "https://bitcoinist.com/strategy-bitcoin-loss-mstr-stock/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-06T06:39:35+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.0,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-06T07:05:43.645741+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Strategy’s Bitcoin Loss Hits $27.5 Billion, MSTR Closes Below $65",
+      "cross_check": 3
+    },
     {
       "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.069232+00:00",
+      "collected_at": "2026-12-06T07:05:43.129295+00:00",
       "effective_weight": 1.04,
       "title_original": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.398711+00:00",
+      "collected_at": "2026-12-06T07:05:43.366319+00:00",
       "effective_weight": 1.0,
       "title_original": "Robert Kiyosaki Says He Sold All His Crypto After AI Hack Warning",
       "cross_check": 3
@@ -179,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.398755+00:00",
+      "collected_at": "2026-12-06T07:05:43.366370+00:00",
       "effective_weight": 1.0,
       "title_original": "Lawmakers Slam CFTC Over New Sports Prediction Market Rule",
       "cross_check": 2
@@ -196,26 +213,9 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:48.631643+00:00",
+      "collected_at": "2026-12-06T07:05:44.428412+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин опускался ниже $42 000, ликвидации на крипторынке достигли $3,93 млрд",
-      "cross_check": 1
-    },
-    {
-      "title": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
-      "url": "https://news.bitcoin.com/featured/saylor-strategy-26-8b-bitcoin-loss-mstr-below-70/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-05T16:30:59+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T06:05:47.399009+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Strategy Is Sitting on $26.8B Bitcoin Loss as MSTR Sinks Below $65",
       "cross_check": 1
     }
   ]
