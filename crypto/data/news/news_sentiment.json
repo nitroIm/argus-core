@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T21:05:48.311322+00:00",
+  "generated_at": "2026-12-06T22:05:44.629076+00:00",
   "total_news": 99,
-  "avg_sentiment": -0.683,
+  "avg_sentiment": -0.72,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 6,
   "bearish_count": 37,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:47.074944+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-06T22:05:43.663154+00:00",
+      "effective_weight": 1.0,
       "title_original": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
       "cross_check": 4
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:46.756156+00:00",
+      "collected_at": "2026-12-06T22:05:43.514251+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.2,
-      "collected_at": "2026-12-06T21:05:47.004898+00:00",
+      "collected_at": "2026-12-06T22:05:43.627528+00:00",
       "effective_weight": 0.64,
       "title_original": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:47.155809+00:00",
+      "collected_at": "2026-12-06T22:05:43.714113+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T21:05:47.209472+00:00",
+      "collected_at": "2026-12-06T22:05:43.762264+00:00",
       "effective_weight": 0.405,
       "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
       "cross_check": 1
@@ -134,21 +134,21 @@
   ],
   "top_bearish": [
     {
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "source": "Decrypt",
-      "source_weight": 1.1,
+      "title": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+      "url": "https://cryptoslate.com/bases-quantum-security-plan-puts-wallet-signatures-and-ethereum-withdrawals-on-separate-timelines/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-06T15:18:20+00:00",
+      "pub_date": "2026-12-06T21:10:09+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
+      "bear_weight": 3.0,
+      "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:46.818825+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "cross_check": 1
+      "collected_at": "2026-12-06T22:05:43.663103+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
+      "cross_check": 2
     },
     {
       "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
@@ -162,7 +162,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:47.075105+00:00",
+      "collected_at": "2026-12-06T22:05:43.663311+00:00",
       "effective_weight": 1.0,
       "title_original": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
       "cross_check": 2
@@ -179,10 +179,27 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:47.154812+00:00",
+      "collected_at": "2026-12-06T22:05:43.712630+00:00",
       "effective_weight": 1.0,
       "title_original": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
       "cross_check": 3
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-06T15:18:20+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T22:05:43.541992+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "cross_check": 1
     },
     {
       "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
@@ -196,26 +213,9 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:47.004805+00:00",
+      "collected_at": "2026-12-06T22:05:43.627417+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
-      "url": "https://news.bitcoin.com/featured/bitcoins-liquidation-wave-coinbases-code-red-and-more-weekly-recap/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-06T11:30:45+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-06T21:05:47.004857+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
       "cross_check": 1
     }
   ]
