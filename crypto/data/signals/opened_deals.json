@@ -9,18 +9,17 @@
     "volume",
     "rsi_low"
   ],
-  "intraday": {
-    "type": "SHORT",
-    "entry": 46814.42,
-    "sl": 46720.79116,
-    "tp1": 46216.10999999999,
-    "tp2": 45318.645,
-    "size_left_pct": 50.0,
-    "tp1_hit": true,
-    "open_time": "2026-12-06T13:02:11.383762+00:00",
+  "swing": {
+    "type": "LONG",
+    "entry": 45936.09,
+    "sl": 45017.642142857134,
+    "tp1": 46548.38857142857,
+    "tp2": 47466.83642857143,
+    "size_left_pct": 100,
+    "tp1_hit": false,
+    "open_time": "2026-12-06T14:16:55.950485+00:00",
     "active_signals": [
-      "volume",
-      "rsi_high"
+      "ml"
     ]
   }
 }
