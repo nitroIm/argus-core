@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T15:05:47.693195+00:00",
+  "generated_at": "2026-12-06T16:05:40.892853+00:00",
   "total_news": 99,
-  "avg_sentiment": -0.759,
+  "avg_sentiment": -0.766,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 6,
-  "bearish_count": 41,
-  "neutral_count": 52,
+  "bearish_count": 39,
+  "neutral_count": 54,
   "fake_count": 0,
   "cross_confirmed": 23,
   "by_source": {
@@ -17,12 +17,12 @@
     "Decrypt": {
       "total": 23,
       "bull": 0,
-      "bear": 14
+      "bear": 13
     },
     "Bitcoin.com": {
       "total": 7,
       "bull": 1,
-      "bear": 4
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 7,
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
-      "url": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-06T09:30:27+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.2,
-      "collected_at": "2026-12-06T15:05:46.316516+00:00",
-      "effective_weight": 0.8,
-      "title_original": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
-      "cross_check": 2
-    },
-    {
       "title": "Binance announces post-quantum upgrade for blockchain security",
       "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -75,10 +58,27 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T15:05:46.067363+00:00",
+      "collected_at": "2026-12-06T16:05:39.562457+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
+    },
+    {
+      "title": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
+      "url": "https://news.bitcoin.com/regulation-and-legal/john-deaton-says-bitcoin-etf-buyers-can-sue-over-crypto-fud/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-06T09:30:27+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.2,
+      "collected_at": "2026-12-06T16:05:39.781651+00:00",
+      "effective_weight": 0.64,
+      "title_original": "John Deaton Says Bitcoin ETF Buyers Can Sue Over Crypto FUD",
+      "cross_check": 2
     },
     {
       "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T15:05:46.477207+00:00",
+      "collected_at": "2026-12-06T16:05:39.945580+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
       "cross_check": 4
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T15:05:46.477349+00:00",
+      "collected_at": "2026-12-06T16:05:39.945758+00:00",
       "effective_weight": 0.5,
       "title_original": "Crypto Market Rattled by AI Encryption Scare as Winklevoss Takes Aim at Cloudflare CEO",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T15:05:46.561708+00:00",
+      "collected_at": "2026-12-06T16:05:40.022572+00:00",
       "effective_weight": 0.405,
       "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-06T15:18:20+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-06T16:05:39.623803+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
@@ -145,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T15:05:46.316416+00:00",
+      "collected_at": "2026-12-06T16:05:39.781520+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 3.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T15:05:46.316474+00:00",
+      "collected_at": "2026-12-06T16:05:39.781594+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Liquidation Wave, Coinbase’s Code Red, and More – Weekly Recap",
       "cross_check": 2
@@ -179,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-06T15:05:46.373114+00:00",
+      "collected_at": "2026-12-06T16:05:39.865269+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s drop below $50,000 tests Nakamoto’s new hedge on its Kraken loan",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-06T15:05:46.561511+00:00",
+      "collected_at": "2026-12-06T16:05:40.022337+00:00",
       "effective_weight": 0.81,
       "title_original": "Crypto Liquidations Top $5 Billion Across Four Exchanges",
       "cross_check": 1
-    },
-    {
-      "title": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-      "url": "https://bitcoinist.com/bitcoin-whale-bitgo-152-million/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-06T09:30:42+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.0,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-06T15:05:46.561556+00:00",
-      "effective_weight": 0.81,
-      "title_original": "Bitcoin Whale Alert: $152.5 Million Leaves BitGo After 28% Drop",
-      "cross_check": 2
     }
   ]
 }
