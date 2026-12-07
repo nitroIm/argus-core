@@ -9,19 +9,5 @@
     "volume",
     "rsi_low"
   ],
-  "swing": {},
-  "intraday": {
-    "type": "SHORT",
-    "entry": 46614.48,
-    "sl": 47546.98285714286,
-    "tp1": 45992.81142857143,
-    "tp2": 45060.30857142858,
-    "size_left_pct": 100.0,
-    "tp1_hit": false,
-    "open_time": "2026-12-07T13:46:54.464141+00:00",
-    "active_signals": [
-      "macd",
-      "rsi_mid"
-    ]
-  }
+  "swing": {}
 }
