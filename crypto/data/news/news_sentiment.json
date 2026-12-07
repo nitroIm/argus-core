@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-07T22:05:39.681322+00:00",
-  "total_news": 107,
-  "avg_sentiment": -0.509,
+  "generated_at": "2026-12-07T23:05:37.782636+00:00",
+  "total_news": 106,
+  "avg_sentiment": -0.628,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 9,
-  "bearish_count": 39,
-  "neutral_count": 59,
+  "bullish_count": 8,
+  "bearish_count": 41,
+  "neutral_count": 57,
   "fake_count": 0,
-  "cross_confirmed": 30,
+  "cross_confirmed": 32,
   "by_source": {
     "Cointelegraph": {
-      "total": 24,
-      "bull": 3,
+      "total": 23,
+      "bull": 2,
       "bear": 9
     },
     "Decrypt": {
       "total": 22,
       "bull": 1,
-      "bear": 13
+      "bear": 14
     },
     "Bitcoin.com": {
       "total": 9,
       "bull": 0,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 9,
@@ -56,29 +56,12 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.262639+00:00",
-      "effective_weight": 1.95,
-      "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "cross_check": 3
-    },
-    {
-      "title": "Important Ripple News and XRP Price Update: December 7",
-      "url": "https://cryptopotato.com/important-ripple-news-and-xrp-price-update-december-7/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-07T16:32:03+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 0.8,
-      "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.664621+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Important Ripple News and XRP Price Update: December 7",
-      "cross_check": 1
+      "collected_at": "2026-12-07T23:05:36.365101+00:00",
+      "effective_weight": 1.3,
+      "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "cross_check": 3
     },
     {
       "title": "Биткоин отскочил почти на 17% от локального минимума после рекордной капитуляции",
@@ -92,9 +75,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:39.594318+00:00",
+      "collected_at": "2026-12-07T23:05:37.717238+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин отскочил почти на 17% от локального минимума после рекордной капитуляции",
+      "cross_check": 1
+    },
+    {
+      "title": "Important Ripple News and XRP Price Update: December 7",
+      "url": "https://cryptopotato.com/important-ripple-news-and-xrp-price-update-december-7/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-07T16:32:03+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 0.8,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T23:05:36.770321+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Important Ripple News and XRP Price Update: December 7",
       "cross_check": 1
     },
     {
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.664685+00:00",
+      "collected_at": "2026-12-07T23:05:36.770371+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
       "cross_check": 2
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.664944+00:00",
+      "collected_at": "2026-12-07T23:05:36.770567+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
       "cross_check": 1
@@ -134,21 +134,55 @@
   ],
   "top_bearish": [
     {
-      "title": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
-      "url": "https://cryptoslate.com/strategys-bitcoin-losses-briefly-exceeded-its-entire-market-value-but-saylor-keeps-buying/",
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-07T22:31:03+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T23:05:36.420549+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "cross_check": 1
+    },
+    {
+      "title": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
+      "url": "https://news.bitcoin.com/opinion-and-analysis/stupidest-bitcoin-sell-off-dire-warning-whole-world/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-07T23:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.7,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T23:05:36.527475+00:00",
+      "effective_weight": 1.5,
+      "title_original": "The Stupidest Bitcoin Sell-Off Is a Dire Warning to the Whole World",
+      "cross_check": 1
+    },
+    {
+      "title": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
+      "url": "https://cryptoslate.com/nearly-1-trillion-invested-in-bitcoin-is-now-underwater-after-quantum-fears-sparked-a-historic-crash/",
       "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-07T21:40:18+00:00",
+      "pub_date": "2026-12-07T23:00:27+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 3.0,
+      "bear_weight": 3.2,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.550601+00:00",
+      "collected_at": "2026-12-07T23:05:36.642066+00:00",
       "effective_weight": 1.5,
-      "title_original": "Strategy’s Bitcoin losses briefly exceeded its entire market value but Saylor keeps buying",
-      "cross_check": 3
+      "title_original": "Nearly $1 trillion invested in Bitcoin is now underwater after quantum fears sparked a historic crash",
+      "cross_check": 7
     },
     {
       "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
@@ -162,27 +196,10 @@
       "bear_weight": 2.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.262868+00:00",
+      "collected_at": "2026-12-07T23:05:36.365261+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
       "cross_check": 3
-    },
-    {
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-07T16:52:29+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.262934+00:00",
-      "effective_weight": 1.3,
-      "title_original": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "cross_check": 1
     },
     {
       "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
@@ -196,27 +213,10 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.297526+00:00",
+      "collected_at": "2026-12-07T23:05:36.420643+00:00",
       "effective_weight": 1.1,
       "title_original": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "cross_check": 11
-    },
-    {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-07T19:33:43+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T22:05:38.297599+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "cross_check": 1
+      "cross_check": 12
     }
   ]
 }
