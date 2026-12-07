@@ -3415,5 +3415,21 @@
       "macd",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 47679.98,
+    "exit": 47683.96,
+    "pnl_pct": -0.21,
+    "pnl_usd": -0.16,
+    "reason": "TIME_EXIT_DAY",
+    "mode": "intraday",
+    "close_time": "2026-12-07T19:02:22.574511+00:00",
+    "balance_after": 75.32,
+    "active_signals": [
+      "macd",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
