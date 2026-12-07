@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-07T17:05:45.250555+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.554,
+  "generated_at": "2026-12-07T18:05:39.764937+00:00",
+  "total_news": 109,
+  "avg_sentiment": -0.556,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 9,
   "bearish_count": 39,
-  "neutral_count": 58,
+  "neutral_count": 61,
   "fake_count": 0,
-  "cross_confirmed": 17,
+  "cross_confirmed": 18,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
       "bull": 2,
-      "bear": 9
+      "bear": 10
     },
     "Decrypt": {
-      "total": 21,
+      "total": 22,
       "bull": 1,
       "bear": 12
     },
     "Bitcoin.com": {
-      "total": 7,
+      "total": 8,
       "bull": 0,
       "bear": 1
     },
     "CryptoSlate": {
       "total": 10,
       "bull": 1,
-      "bear": 4
+      "bear": 3
     },
     "CryptoPotato": {
-      "total": 24,
+      "total": 25,
       "bull": 4,
-      "bear": 6
+      "bear": 7
     },
     "Bitcoinist": {
       "total": 8,
       "bull": 0,
-      "bear": 6
+      "bear": 5
     },
     "ForkLog": {
       "total": 12,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 0.8,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.738964+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-07T18:05:38.677674+00:00",
+      "effective_weight": 1.0,
       "title_original": "Important Ripple News and XRP Price Update: December 7",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.739035+00:00",
+      "collected_at": "2026-12-07T18:05:38.677736+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:45.168154+00:00",
+      "collected_at": "2026-12-07T18:05:39.677397+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин отскочил почти на 17% от локального минимума после рекордной капитуляции",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.532677+00:00",
+      "collected_at": "2026-12-07T18:05:38.546708+00:00",
       "effective_weight": 0.8,
       "title_original": "Oil rises after five tanker attacks off the UAE as Bitcoin faces a Fed test",
       "cross_check": 1
@@ -126,13 +126,64 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.739328+00:00",
+      "collected_at": "2026-12-07T18:05:38.678010+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-07T17:17:35+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T18:05:38.186889+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+      "cross_check": 1
+    },
+    {
+      "title": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion",
+      "url": "https://news.bitcoin.com/crypto-news/strategy-buys-500-more-bitcoin-as-paper-losses-hit-24-4-billion/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-07T17:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T18:05:38.402429+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Strategy Buys 500 More Bitcoin as Paper Losses Hit $24.4 Billion",
+      "cross_check": 4
+    },
+    {
+      "title": "Bitcoin Quantum Exposure Drops 3.7% as Whales Move Old BTC",
+      "url": "https://cryptopotato.com/bitcoin-quantum-exposure-drops-3-7-as-whales-move-old-btc/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-07T17:27:01+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T18:05:38.677612+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Quantum Exposure Drops 3.7% as Whales Move Old BTC",
+      "cross_check": 1
+    },
     {
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
       "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -143,28 +194,11 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.266794+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-07T18:05:38.186971+00:00",
+      "effective_weight": 1.3,
       "title_original": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "cross_check": 1
-    },
-    {
-      "title": "Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-07T16:25:06+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.303641+00:00",
-      "effective_weight": 1.65,
-      "title_original": "Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
       "cross_check": 1
     },
     {
@@ -179,44 +213,10 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.267017+00:00",
+      "collected_at": "2026-12-07T18:05:38.187161+00:00",
       "effective_weight": 1.3,
       "title_original": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
-      "cross_check": 3
-    },
-    {
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-07T13:08:46+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.267097+00:00",
-      "effective_weight": 1.3,
-      "title_original": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "cross_check": 3
-    },
-    {
-      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-      "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-07T11:38:28+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T17:05:41.267163+00:00",
-      "effective_weight": 1.3,
-      "title_original": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-      "cross_check": 1
+      "cross_check": 4
     }
   ]
 }
