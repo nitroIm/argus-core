@@ -1,18 +1,23 @@
 {
-  "generated_at": "2026-12-07T04:07:08.419075+00:00",
-  "total_news": 77,
-  "avg_sentiment": -0.661,
+  "generated_at": "2026-12-07T05:05:37.796781+00:00",
+  "total_news": 100,
+  "avg_sentiment": -0.722,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 5,
-  "bearish_count": 22,
-  "neutral_count": 50,
+  "bullish_count": 4,
+  "bearish_count": 36,
+  "neutral_count": 60,
   "fake_count": 0,
-  "cross_confirmed": 6,
+  "cross_confirmed": 26,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
       "bull": 2,
       "bear": 5
+    },
+    "Decrypt": {
+      "total": 23,
+      "bull": 0,
+      "bear": 13
     },
     "Bitcoin.com": {
       "total": 7,
@@ -27,11 +32,11 @@
     "CryptoPotato": {
       "total": 25,
       "bull": 1,
-      "bear": 9
+      "bear": 10
     },
     "Bitcoinist": {
       "total": 6,
-      "bull": 1,
+      "bull": 0,
       "bear": 4
     },
     "ForkLog": {
@@ -53,10 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:06.897154+00:00",
+      "collected_at": "2026-12-07T05:05:36.728997+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
-      "cross_check": 3
+      "cross_check": 4
     },
     {
       "title": "Binance announces post-quantum upgrade for blockchain security",
@@ -70,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:05:40.366718+00:00",
+      "collected_at": "2026-12-07T05:05:36.450336+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
@@ -87,27 +92,10 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:07.027953+00:00",
+      "collected_at": "2026-12-07T05:05:36.830000+00:00",
       "effective_weight": 0.5,
       "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
-      "url": "https://bitcoinist.com/bitcoin-vs-nvidia-2027/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-04T06:09:07+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-07T04:07:07.142453+00:00",
-      "effective_weight": 0.405,
-      "title_original": "Bitcoin vs Nvidia: Can BTC Win Back Investors in 2027?",
-      "cross_check": 1
+      "cross_check": 4
     },
     {
       "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -121,13 +109,47 @@
       "bear_weight": 2.5,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:05:40.367167+00:00",
+      "collected_at": "2026-12-07T05:05:36.450717+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin exchange inflows reach highest level since FTX collapse",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin Rebounds From $40K Lows: What’s Behind the Recovery?",
+      "url": "https://cryptopotato.com/bitcoin-rebounds-from-40k-lows-whats-behind-the-recovery/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-07T04:54:32+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T05:05:36.828750+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Rebounds From $40K Lows: What’s Behind the Recovery?",
+      "cross_check": 1
+    },
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-06T15:18:20+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T05:05:36.506300+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "url": "https://news.bitcoin.com/market-updates/bitcoin-price-roars-back-14-7-but-bears-refuse-to-surrender/",
@@ -140,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:06.776615+00:00",
+      "collected_at": "2026-12-07T05:05:36.650717+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "cross_check": 1
@@ -157,7 +179,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:06.897072+00:00",
+      "collected_at": "2026-12-07T05:05:36.728941+00:00",
       "effective_weight": 0.8,
       "title_original": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
       "cross_check": 2
@@ -174,44 +196,10 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:06.897366+00:00",
+      "collected_at": "2026-12-07T05:05:36.729174+00:00",
       "effective_weight": 0.8,
       "title_original": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
-      "cross_check": 1
-    },
-    {
-      "title": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
-      "url": "https://cryptopotato.com/nexo-responds-to-quantum-fears-with-new-bitcoin-bunker-mode/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-06T18:27:55+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:07.026632+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Nexo Responds to Quantum Fears With New Bitcoin ‘Bunker Mode’",
       "cross_check": 2
-    },
-    {
-      "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
-      "url": "https://cryptopotato.com/ethereum-price-analysis-can-eth-defend-1-4k-or-is-another-crash-imminent/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-06T08:10:18+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T04:07:07.026988+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
-      "cross_check": 1
     }
   ]
 }
