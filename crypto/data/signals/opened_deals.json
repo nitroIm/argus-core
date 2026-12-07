@@ -12,11 +12,11 @@
   "swing": {
     "type": "LONG",
     "entry": 46444.62,
-    "sl": 45470.96035714286,
+    "sl": 46537.50924,
     "tp1": 47093.726428571434,
     "tp2": 48067.38607142858,
-    "size_left_pct": 100.0,
-    "tp1_hit": false,
+    "size_left_pct": 50.0,
+    "tp1_hit": true,
     "open_time": "2026-12-06T16:16:41.835903+00:00",
     "active_signals": [
       "ml"
@@ -25,11 +25,11 @@
   "intraday": {
     "type": "LONG",
     "entry": 46528.63,
-    "sl": 45416.62107142857,
+    "sl": 46621.68726,
     "tp1": 47269.96928571429,
     "tp2": 48381.978214285715,
-    "size_left_pct": 100.0,
-    "tp1_hit": false,
+    "size_left_pct": 50.0,
+    "tp1_hit": true,
     "open_time": "2026-12-07T00:02:11.536822+00:00",
     "active_signals": [
       "macd",
