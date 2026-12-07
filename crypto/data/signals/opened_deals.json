@@ -22,5 +22,20 @@
       "ml"
     ]
   },
-  "intraday": {}
+  "intraday": {
+    "type": "LONG",
+    "entry": 46528.63,
+    "sl": 45416.62107142857,
+    "tp1": 47269.96928571429,
+    "tp2": 48381.978214285715,
+    "size_left_pct": 100,
+    "tp1_hit": false,
+    "open_time": "2026-12-07T00:02:11.536822+00:00",
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
+  }
 }
