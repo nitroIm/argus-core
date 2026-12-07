@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T05:05:37.796781+00:00",
-  "total_news": 100,
-  "avg_sentiment": -0.722,
+  "generated_at": "2026-12-07T06:05:37.494609+00:00",
+  "total_news": 101,
+  "avg_sentiment": -0.785,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 4,
-  "bearish_count": 36,
-  "neutral_count": 60,
+  "bullish_count": 3,
+  "bearish_count": 37,
+  "neutral_count": 61,
   "fake_count": 0,
-  "cross_confirmed": 26,
+  "cross_confirmed": 25,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -31,13 +31,13 @@
     },
     "CryptoPotato": {
       "total": 25,
-      "bull": 1,
+      "bull": 0,
       "bear": 10
     },
     "Bitcoinist": {
-      "total": 6,
+      "total": 7,
       "bull": 0,
-      "bear": 4
+      "bear": 5
     },
     "ForkLog": {
       "total": 9,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.728997+00:00",
+      "collected_at": "2026-12-07T06:05:36.350618+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
       "cross_check": 4
@@ -75,27 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.450336+00:00",
+      "collected_at": "2026-12-07T06:05:35.912209+00:00",
       "effective_weight": 0.65,
       "title_original": "Binance announces post-quantum upgrade for blockchain security",
       "cross_check": 1
-    },
-    {
-      "title": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-      "url": "https://cryptopotato.com/vitalik-buterin-says-ethereums-quantum-safe-upgrade-is-now-relatively-simple/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-04T19:44:21+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.830000+00:00",
-      "effective_weight": 0.5,
-      "title_original": "Vitalik Buterin Says Ethereum’s Quantum-Safe Upgrade Is Now Relatively Simple",
-      "cross_check": 4
     },
     {
       "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
@@ -109,13 +92,30 @@
       "bear_weight": 2.5,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.450717+00:00",
+      "collected_at": "2026-12-07T06:05:35.912585+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin exchange inflows reach highest level since FTX collapse",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
+      "url": "https://bitcoinist.com/tornado-cash-ethereum-security-warning/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-07T05:45:18+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 5.8,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-07T06:05:36.582958+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Tornado Cash Leads $27 Million in Net Outflows After Ethereum Warning",
+      "cross_check": 2
+    },
     {
       "title": "Bitcoin Rebounds From $40K Lows: What’s Behind the Recovery?",
       "url": "https://cryptopotato.com/bitcoin-rebounds-from-40k-lows-whats-behind-the-recovery/",
@@ -126,10 +126,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.828750+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-07T06:05:36.473156+00:00",
+      "effective_weight": 1.0,
       "title_original": "Bitcoin Rebounds From $40K Lows: What’s Behind the Recovery?",
       "cross_check": 1
     },
@@ -145,10 +145,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.506300+00:00",
+      "collected_at": "2026-12-07T06:05:36.003703+00:00",
       "effective_weight": 0.88,
       "title_original": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "cross_check": 1
+      "cross_check": 2
     },
     {
       "title": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
@@ -162,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.650717+00:00",
+      "collected_at": "2026-12-07T06:05:36.230205+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender",
       "cross_check": 1
@@ -179,26 +179,9 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.728941+00:00",
+      "collected_at": "2026-12-07T06:05:36.350562+00:00",
       "effective_weight": 0.8,
       "title_original": "Base’s quantum-security plan puts wallet signatures and Ethereum withdrawals on separate timelines",
-      "cross_check": 2
-    },
-    {
-      "title": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
-      "url": "https://cryptoslate.com/long-term-bitcoin-holders-accounted-for-nearly-a-third-of-saturdays-on-chain-losses/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-06T17:10:14+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T05:05:36.729174+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Long-term Bitcoin holders accounted for nearly a third of Saturday’s on-chain losses",
       "cross_check": 2
     }
   ]
