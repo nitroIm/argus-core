@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-07T15:05:46.518201+00:00",
+  "generated_at": "2026-12-07T16:05:42.154203+00:00",
   "total_news": 106,
-  "avg_sentiment": -0.606,
+  "avg_sentiment": -0.597,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 8,
   "bearish_count": 39,
@@ -30,7 +30,7 @@
       "bear": 4
     },
     "CryptoPotato": {
-      "total": 25,
+      "total": 24,
       "bull": 3,
       "bear": 6
     },
@@ -40,7 +40,7 @@
       "bear": 6
     },
     "ForkLog": {
-      "total": 12,
+      "total": 13,
       "bull": 1,
       "bear": 1
     }
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:46.453664+00:00",
+      "collected_at": "2026-12-07T16:05:42.070108+00:00",
       "effective_weight": 1.2,
       "title_original": "Биткоин отскочил почти на 17% от локального минимума после рекордной капитуляции",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:44.903979+00:00",
+      "collected_at": "2026-12-07T16:05:40.825578+00:00",
       "effective_weight": 1.0,
       "title_original": "Oil rises after five tanker attacks off the UAE as Bitcoin faces a Fed test",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:45.019912+00:00",
+      "collected_at": "2026-12-07T16:05:41.162865+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:45.020113+00:00",
+      "collected_at": "2026-12-07T16:05:41.163128+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
       "cross_check": 1
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:44.904262+00:00",
+      "collected_at": "2026-12-07T16:05:40.825951+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin miners confirmed a quantum-resistant test payment without a network upgrade",
       "cross_check": 4
     }
   ],
   "top_bearish": [
-    {
-      "title": "IOTA приостановила работу EVM после инцидента с переводами USDT на $300 000",
-      "url": "https://forklog.com/iota-priostanovila-rabotu-evm-posle-intsidenta-s-perevodami-usdt-na-300-000",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-07T14:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:46.453449+00:00",
-      "effective_weight": 1.8,
-      "title_original": "IOTA приостановила работу EVM после инцидента с переводами USDT на $300 000",
-      "cross_check": 1
-    },
     {
       "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
       "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:44.546877+00:00",
+      "collected_at": "2026-12-07T16:05:38.562071+00:00",
       "effective_weight": 1.3,
       "title_original": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
       "cross_check": 3
@@ -179,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:44.546980+00:00",
+      "collected_at": "2026-12-07T16:05:38.562157+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin’s AI security risks are harder to predict than quantum threats",
       "cross_check": 3
@@ -196,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:44.547067+00:00",
+      "collected_at": "2026-12-07T16:05:38.562228+00:00",
       "effective_weight": 1.3,
       "title_original": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
       "cross_check": 1
@@ -213,10 +196,27 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-07T15:05:44.547156+00:00",
+      "collected_at": "2026-12-07T16:05:38.562302+00:00",
       "effective_weight": 1.3,
       "title_original": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
       "cross_check": 2
+    },
+    {
+      "title": "IOTA приостановила работу EVM после инцидента с переводами USDT на $300 000",
+      "url": "https://forklog.com/iota-priostanovila-rabotu-evm-posle-intsidenta-s-perevodami-usdt-na-300-000",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-07T14:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-07T16:05:42.069838+00:00",
+      "effective_weight": 1.2,
+      "title_original": "IOTA приостановила работу EVM после инцидента с переводами USDT на $300 000",
+      "cross_check": 1
     }
   ]
 }
