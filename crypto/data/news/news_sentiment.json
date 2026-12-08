@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T02:08:32.621128+00:00",
+  "generated_at": "2026-12-08T03:05:41.378310+00:00",
   "total_news": 104,
-  "avg_sentiment": -0.552,
+  "avg_sentiment": -0.582,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 9,
-  "bearish_count": 41,
-  "neutral_count": 54,
+  "bearish_count": 42,
+  "neutral_count": 53,
   "fake_count": 0,
-  "cross_confirmed": 32,
+  "cross_confirmed": 29,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -27,7 +27,7 @@
     "CryptoSlate": {
       "total": 8,
       "bull": 0,
-      "bear": 3
+      "bear": 4
     },
     "CryptoPotato": {
       "total": 22,
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
-      "url": "https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-08T01:15:59+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:31.497652+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
-      "cross_check": 3
-    },
-    {
       "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -75,9 +58,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:30.787488+00:00",
+      "collected_at": "2026-12-08T03:05:39.603192+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "cross_check": 3
+    },
+    {
+      "title": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
+      "url": "https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-08T01:15:59+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T03:05:40.235022+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
       "cross_check": 3
     },
     {
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:32.577716+00:00",
+      "collected_at": "2026-12-08T03:05:41.302299+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин отскочил почти на 17% от локального минимума после рекордной капитуляции",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:31.497852+00:00",
+      "collected_at": "2026-12-08T03:05:40.235135+00:00",
       "effective_weight": 0.8,
       "title_original": "Important Ripple News and XRP Price Update: December 7",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:31.497892+00:00",
+      "collected_at": "2026-12-08T03:05:40.235188+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+      "url": "https://cryptoslate.com/who-actually-panicked-when-bitcoins-cryptography-came-under-threat/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-08T02:40:38+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T03:05:40.094537+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Who actually panicked when Bitcoin’s cryptography came under threat?",
+      "cross_check": 1
+    },
     {
       "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
       "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:30.787406+00:00",
+      "collected_at": "2026-12-08T03:05:39.603062+00:00",
       "effective_weight": 1.3,
       "title_original": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
       "cross_check": 4
@@ -162,27 +179,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:30.902542+00:00",
+      "collected_at": "2026-12-08T03:05:39.733081+00:00",
       "effective_weight": 1.1,
       "title_original": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
       "cross_check": 1
-    },
-    {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-07T20:33:41+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:30.902585+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "cross_check": 11
     },
     {
       "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
@@ -196,10 +196,10 @@
       "bear_weight": 2.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:30.787601+00:00",
+      "collected_at": "2026-12-08T03:05:39.603367+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "cross_check": 3
+      "cross_check": 2
     },
     {
       "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
@@ -213,10 +213,10 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T02:08:30.787636+00:00",
+      "collected_at": "2026-12-08T03:05:39.603421+00:00",
       "effective_weight": 1.04,
       "title_original": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "cross_check": 1
+      "cross_check": 2
     }
   ]
 }
