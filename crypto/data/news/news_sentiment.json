@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T01:05:40.805636+00:00",
-  "total_news": 105,
-  "avg_sentiment": -0.607,
+  "generated_at": "2026-12-08T02:08:32.621128+00:00",
+  "total_news": 104,
+  "avg_sentiment": -0.552,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 8,
+  "bullish_count": 9,
   "bearish_count": 41,
-  "neutral_count": 56,
+  "neutral_count": 54,
   "fake_count": 0,
-  "cross_confirmed": 31,
+  "cross_confirmed": 32,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
       "bull": 2,
-      "bear": 9
+      "bear": 10
     },
     "Decrypt": {
       "total": 22,
@@ -25,14 +25,14 @@
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 8,
       "bull": 0,
       "bear": 3
     },
     "CryptoPotato": {
       "total": 22,
-      "bull": 4,
-      "bear": 7
+      "bull": 5,
+      "bear": 6
     },
     "Bitcoinist": {
       "total": 8,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
+      "url": "https://cryptopotato.com/is-bitcoin-in-danger-from-quantum-breakthrough-coinbase-sets-the-record-straight/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-08T01:15:59+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T02:08:31.497652+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Is Bitcoin Really in Danger From Quantum Breakthrough? Coinbase Sets the Record Straight",
+      "cross_check": 3
+    },
+    {
       "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.043568+00:00",
+      "collected_at": "2026-12-08T02:08:30.787488+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "cross_check": 3
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:40.744397+00:00",
+      "collected_at": "2026-12-08T02:08:32.577716+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин отскочил почти на 17% от локального минимума после рекордной капитуляции",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.613595+00:00",
+      "collected_at": "2026-12-08T02:08:31.497852+00:00",
       "effective_weight": 0.8,
       "title_original": "Important Ripple News and XRP Price Update: December 7",
       "cross_check": 1
@@ -109,46 +126,29 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.613647+00:00",
+      "collected_at": "2026-12-08T02:08:31.497892+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Price Analysis: BTC Eyes $50K as Recovery Gains Momentum",
       "cross_check": 2
-    },
-    {
-      "title": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
-      "url": "https://cryptopotato.com/bitcoin-btc-nears-50k-this-meme-coin-soars-20-daily-market-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-07T10:28:04+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.613846+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin (BTC) Nears $50K, This Meme Coin Soars 20% Daily: Market Watch",
-      "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "XRP Ledger Clears Quantum-Resistant Tests as Price Recovers From 2-Year Low",
-      "url": "https://news.bitcoin.com/featured/xrp-ledger-clears-quantum-resistant-tests-but-xrps-rally-fizzles/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
       "lang": "en",
-      "pub_date": "2026-12-08T00:15:00+00:00",
+      "pub_date": "2026-12-08T00:57:41+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.5,
+      "bear_weight": 2.7,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.275334+00:00",
-      "effective_weight": 1.5,
-      "title_original": "XRP Ledger Clears Quantum-Resistant Tests as Price Recovers From 2-Year Low",
-      "cross_check": 1
+      "collected_at": "2026-12-08T02:08:30.787406+00:00",
+      "effective_weight": 1.3,
+      "title_original": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "cross_check": 4
     },
     {
       "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.120831+00:00",
+      "collected_at": "2026-12-08T02:08:30.902542+00:00",
       "effective_weight": 1.1,
       "title_original": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
       "cross_check": 1
@@ -179,27 +179,10 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.120891+00:00",
+      "collected_at": "2026-12-08T02:08:30.902585+00:00",
       "effective_weight": 1.1,
       "title_original": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "cross_check": 12
-    },
-    {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-07T19:33:43+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.120943+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "cross_check": 1
+      "cross_check": 11
     },
     {
       "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
@@ -213,10 +196,27 @@
       "bear_weight": 2.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T01:05:39.043848+00:00",
+      "collected_at": "2026-12-08T02:08:30.787601+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
       "cross_check": 3
+    },
+    {
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-07T16:52:29+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T02:08:30.787636+00:00",
+      "effective_weight": 1.04,
+      "title_original": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "cross_check": 1
     }
   ]
 }
