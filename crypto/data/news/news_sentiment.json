@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T15:05:50.066563+00:00",
-  "total_news": 104,
-  "avg_sentiment": -0.322,
+  "generated_at": "2026-12-08T16:05:38.919110+00:00",
+  "total_news": 106,
+  "avg_sentiment": -0.365,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 17,
-  "bearish_count": 38,
+  "bullish_count": 18,
+  "bearish_count": 39,
   "neutral_count": 49,
   "fake_count": 0,
-  "cross_confirmed": 26,
+  "cross_confirmed": 28,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
       "bull": 5,
-      "bear": 8
+      "bear": 9
     },
     "Decrypt": {
       "total": 22,
@@ -20,27 +20,27 @@
       "bear": 12
     },
     "Bitcoin.com": {
-      "total": 9,
+      "total": 10,
       "bull": 1,
       "bear": 1
     },
     "CryptoSlate": {
-      "total": 8,
+      "total": 9,
       "bull": 3,
-      "bear": 2
+      "bear": 3
     },
     "CryptoPotato": {
-      "total": 24,
+      "total": 25,
       "bull": 7,
       "bear": 10
     },
     "Bitcoinist": {
       "total": 8,
-      "bull": 0,
-      "bear": 3
+      "bull": 1,
+      "bear": 2
     },
     "ForkLog": {
-      "total": 8,
+      "total": 7,
       "bull": 0,
       "bear": 2
     }
@@ -58,9 +58,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069229+00:00",
+      "collected_at": "2026-12-08T16:05:37.631482+00:00",
       "effective_weight": 1.3,
       "title_original": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "cross_check": 1
+    },
+    {
+      "title": "UBS Crypto Push Could Bring More Wealth Into Spot Crypto ETFs",
+      "url": "https://bitcoinist.com/ubs-crypto-spot-etfs/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-08T15:27:44+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-08T16:05:38.092047+00:00",
+      "effective_weight": 1.215,
+      "title_original": "UBS Crypto Push Could Bring More Wealth Into Spot Crypto ETFs",
       "cross_check": 1
     },
     {
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069432+00:00",
+      "collected_at": "2026-12-08T16:05:37.631777+00:00",
       "effective_weight": 1.04,
       "title_original": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
       "cross_check": 2
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069597+00:00",
+      "collected_at": "2026-12-08T16:05:37.631984+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
       "cross_check": 1
@@ -109,30 +126,64 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069800+00:00",
+      "collected_at": "2026-12-08T16:05:37.632243+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "cross_check": 2
-    },
-    {
-      "title": "Empery Digital Sells All Bitcoin Holdings as AI Investment Takes Priority",
-      "url": "https://news.bitcoin.com/finance/empery-digital-sells-all-bitcoin-holdings-as-ai-investment-takes-priority/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-08T12:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.360245+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Empery Digital Sells All Bitcoin Holdings as AI Investment Takes Priority",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-08T15:29:27+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T16:05:37.631273+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "cross_check": 1
+    },
+    {
+      "title": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+      "url": "https://cryptoslate.com/coinbase-is-changing-how-wall-streets-bitcoin-is-stored-as-quantum-fears-accelerate/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-08T15:20:45+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T16:05:37.918689+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Coinbase is changing how Wall Street’s Bitcoin is stored as quantum fears accelerate",
+      "cross_check": 7
+    },
+    {
+      "title": "Top Cardano Predictions as ADA Plunges 27% in a Month",
+      "url": "https://cryptopotato.com/top-cardano-predictions-as-ada-plunges-27-in-a-month/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-08T15:25:35+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.3,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-08T16:05:38.013830+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Top Cardano Predictions as ADA Plunges 27% in a Month",
+      "cross_check": 1
+    },
     {
       "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
       "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069331+00:00",
+      "collected_at": "2026-12-08T16:05:37.631613+00:00",
       "effective_weight": 1.3,
       "title_original": "EU weighs KuCoin transaction ban in new Russia sanctions package",
       "cross_check": 2
@@ -162,61 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.174843+00:00",
+      "collected_at": "2026-12-08T16:05:37.677865+00:00",
       "effective_weight": 1.1,
       "title_original": "EU Proposes Ban on KuCoin in New Russia Sanctions Package: Report",
       "cross_check": 2
-    },
-    {
-      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-      "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-08T00:57:41+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069707+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-      "cross_check": 3
-    },
-    {
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-07T17:17:35+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069944+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "cross_check": 2
-    },
-    {
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-07T16:52:29+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-08T15:05:48.069989+00:00",
-      "effective_weight": 1.04,
-      "title_original": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "cross_check": 1
     }
   ]
 }
