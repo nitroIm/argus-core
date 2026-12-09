@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T20:05:43.624293+00:00",
-  "total_news": 107,
-  "avg_sentiment": -0.463,
+  "generated_at": "2026-12-09T21:05:42.340947+00:00",
+  "total_news": 105,
+  "avg_sentiment": -0.349,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 11,
-  "bearish_count": 32,
-  "neutral_count": 64,
+  "bearish_count": 31,
+  "neutral_count": 63,
   "fake_count": 0,
   "cross_confirmed": 21,
   "by_source": {
     "Cointelegraph": {
-      "total": 21,
-      "bull": 3,
+      "total": 20,
+      "bull": 2,
       "bear": 3
     },
     "Decrypt": {
       "total": 25,
-      "bull": 2,
-      "bear": 9
+      "bull": 3,
+      "bear": 8
     },
     "Bitcoin.com": {
-      "total": 10,
+      "total": 9,
       "bull": 1,
       "bear": 3
     },
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-09T20:46:04+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T21:05:40.823738+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "cross_check": 3
+    },
+    {
       "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
       "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
       "source": "Decrypt",
@@ -56,12 +73,12 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:41.763835+00:00",
-      "effective_weight": 1.65,
+      "collected_at": "2026-12-09T21:05:40.823956+00:00",
+      "effective_weight": 1.1,
       "title_original": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "cross_check": 3
+      "cross_check": 2
     },
     {
       "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:41.668163+00:00",
+      "collected_at": "2026-12-09T21:05:40.734202+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s race to PQAI: Will it upgrade in time?",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:41.668484+00:00",
+      "collected_at": "2026-12-09T21:05:40.734668+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "cross_check": 1
@@ -109,47 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:42.008038+00:00",
+      "collected_at": "2026-12-09T21:05:41.020913+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
       "cross_check": 4
-    },
-    {
-      "title": "Bitcoin (BTC) Reclaims $48K Ahead of FOMC Meeting, Ethena (ENA) Soars 15% Daily: Market Watch",
-      "url": "https://cryptopotato.com/bitcoin-btc-reclaims-48k-ahead-of-fomc-meeting-ethena-ena-soars-15-daily-market-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T10:27:42+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:42.191526+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin (BTC) Reclaims $48K Ahead of FOMC Meeting, Ethena (ENA) Soars 15% Daily: Market Watch",
-      "cross_check": 3
     }
   ],
   "top_bearish": [
-    {
-      "title": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T19:43:14+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:42.007679+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
-      "cross_check": 3
-    },
     {
       "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,27 +145,27 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:41.668318+00:00",
+      "collected_at": "2026-12-09T21:05:40.734439+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin Price Faces New Test as 81,500 BTC Flows to Binance in 3 Days",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-faces-test-81500-btc-flows-binance-3-days/",
+      "title": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-09T14:22:09+00:00",
+      "pub_date": "2026-12-09T19:43:14+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.0,
+      "bear_weight": 2.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:42.008120+00:00",
+      "collected_at": "2026-12-09T21:05:41.020615+00:00",
       "effective_weight": 1.0,
-      "title_original": "Bitcoin Price Faces New Test as 81,500 BTC Flows to Binance in 3 Days",
-      "cross_check": 1
+      "title_original": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
+      "cross_check": 3
     },
     {
       "title": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
@@ -196,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:42.089863+00:00",
+      "collected_at": "2026-12-09T21:05:41.140671+00:00",
       "effective_weight": 1.0,
       "title_original": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T20:05:42.089917+00:00",
+      "collected_at": "2026-12-09T21:05:41.140759+00:00",
       "effective_weight": 1.0,
       "title_original": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
+      "url": "https://cryptopotato.com/bitcoin-bottom-may-be-in-as-arthur-hayes-predicts-fed-liquidity-boost/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T17:15:07+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T21:05:41.287032+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
       "cross_check": 1
     }
   ]
