@@ -1,13 +1,6 @@
 # ============================================================
-# ARGUS - SIGNAL REPORT v8.8.0
+# ARGUS - SIGNAL REPORT v8.8.1 (Immutable Balance Fix)
 # Path: crypto/report/signal_bot_report.py
-#
-# ИЗМЕНЕНИЯ v8.8.0 (относительно v8.7.2):
-#   - Сообщения и графики теперь отправляются В ЛИЧКУ пользователю
-#     (секрет TELEGRAM_CHAT_ID), а не только в канал.
-#   - Канал сохранён как опция: если в workflow задать
-#     SEND_TO_CHANNEL=true, сообщения дублируются в TG_CHANNEL_ID.
-#   - Поддержка v9.5.1/9.5.2 (tp1/tp2) сохранена.
 # ============================================================
 
 import os, json, logging, requests, io
@@ -34,8 +27,8 @@ BOT_INFO = SIGNALS_DIR / "bot_info.json"
 
 DB_URL = (os.getenv("AIVEN_DB_URL") or "").strip()
 BOT_TOKEN = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
-CHAT_ID = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()          # ЛИЧКА — основной получатель
-CHANNEL_ID = (os.getenv("TG_CHANNEL_ID") or "").strip()           # канал — опционально
+CHAT_ID = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
+CHANNEL_ID = (os.getenv("TG_CHANNEL_ID") or "").strip()
 SEND_TO_CHANNEL = (os.getenv("SEND_TO_CHANNEL") or "").strip().lower() in ("1", "true", "yes")
 
 def load_json(path, default=None):
@@ -64,7 +57,6 @@ def send_tg_text(text, chat_id):
     return r.status_code == 200
 
 def send_to_all(image_bytes, caption):
-    """Личка — основной получатель. Канал — только если включён SEND_TO_CHANNEL."""
     sent = False
     if CHAT_ID:
         if image_bytes:
@@ -213,7 +205,7 @@ def draw_chart(event):
         return None
 
 def get_stats_text(mode):
-    info = load_json(BOT_INFO, {}).get(mode, {})
+    # ФИКС: Читаем ТОЛЬКО closed_deals.json, чтобы избежать сброса баланса из-за GitHub
     closed = [t for t in load_json(CLOSED_DEALS, []) if t.get("mode") == mode]
     
     total = len(closed)
@@ -224,8 +216,10 @@ def get_stats_text(mode):
     real_trades = wins + losses
     winrate = (wins / real_trades * 100) if real_trades > 0 else 0
     
-    balance = info.get("balance", 100.0)
-    total_pnl = balance - info.get("start_balance", 100.0)
+    # Высчитываем реальный баланс математически
+    initial_balance = 100.0
+    total_pnl = sum(t.get("pnl_usd", 0) for t in closed)
+    balance = initial_balance + total_pnl
     pnl_sign = "+" if total_pnl >= 0 else ""
     
     text = (f"────────────────────\n"
@@ -242,7 +236,7 @@ def get_stats_text(mode):
     return text
 
 def main():
-    log.info("STARTING SIGNAL REPORT v8.8.0 (personal DM)")
+    log.info("STARTING SIGNAL REPORT v8.8.1")
     if not CHAT_ID:
         log.error("TELEGRAM_CHAT_ID не задан — личка не настроена")
     queue = load_json(INFO_DEAL, [])
@@ -311,13 +305,13 @@ def main():
             entry_price_text = float(event.get("entry", 0))
             exit_price_text = float(event.get("exit", 0))
             
+            # Убрал дублирование баланса отсюда, так как он теперь точно считается в get_stats_text
             text = (f"🔴 <b>СДЕЛКА ЗАКРЫТА: {mode_name}</b>\n\n"
                     f"<b>Результат ({deal_type}): {status}</b>\n"
                     f"📥 <b>Вход:</b> {fmt(entry_price_text)}\n"
                     f"📤 <b>Выход:</b> {fmt(exit_price_text)}\n"
                     f"📊 <b>Причина:</b> {reason_text}\n"
-                    f"💰 <b>PnL:</b> {pnl_pct_str}% (${pnl_usd_str})\n"
-                    f"💼 <b>Баланс:</b> ${event.get('new_balance', 0):.2f}\n")
+                    f"💰 <b>PnL:</b> {pnl_pct_str}% (${pnl_usd_str})\n")
             text += "\n" + get_stats_text(event.get("mode", "swing"))
 
         chart = draw_chart(event)
