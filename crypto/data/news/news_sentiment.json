@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T05:05:38.939805+00:00",
-  "total_news": 99,
-  "avg_sentiment": -0.408,
+  "generated_at": "2026-12-09T06:05:41.006923+00:00",
+  "total_news": 98,
+  "avg_sentiment": -0.453,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 15,
-  "bearish_count": 32,
-  "neutral_count": 52,
+  "bullish_count": 14,
+  "bearish_count": 33,
+  "neutral_count": 51,
   "fake_count": 0,
-  "cross_confirmed": 28,
+  "cross_confirmed": 26,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
@@ -25,14 +25,14 @@
       "bear": 2
     },
     "CryptoSlate": {
-      "total": 6,
+      "total": 5,
       "bull": 0,
       "bear": 1
     },
     "CryptoPotato": {
       "total": 25,
-      "bull": 6,
-      "bear": 12
+      "bull": 5,
+      "bear": 13
     },
     "Bitcoinist": {
       "total": 8,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.047974+00:00",
+      "collected_at": "2026-12-09T06:05:39.261590+00:00",
       "effective_weight": 1.04,
       "title_original": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.048166+00:00",
+      "collected_at": "2026-12-09T06:05:39.261845+00:00",
       "effective_weight": 1.04,
       "title_original": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.333014+00:00",
+      "collected_at": "2026-12-09T06:05:39.544138+00:00",
       "effective_weight": 1.0,
       "title_original": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.048314+00:00",
+      "collected_at": "2026-12-09T06:05:39.262049+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.048497+00:00",
+      "collected_at": "2026-12-09T06:05:39.262297+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "cross_check": 1
@@ -134,38 +134,21 @@
   ],
   "top_bearish": [
     {
-      "title": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
-      "url": "https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/",
-      "source": "Bitcoin.com",
+      "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
+      "url": "https://cryptopotato.com/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-09T04:30:00+00:00",
+      "pub_date": "2026-12-09T05:15:20+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 0.8,
+      "bear_weight": 1.2,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.332959+00:00",
+      "collected_at": "2026-12-09T06:05:39.789956+00:00",
       "effective_weight": 1.5,
-      "title_original": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
-      "cross_check": 3
-    },
-    {
-      "title": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
-      "url": "https://bitcoinist.com/gamestop-bitcoin-sale/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-09T04:53:58+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.5,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-09T05:05:37.667144+00:00",
-      "effective_weight": 1.215,
-      "title_original": "GameStop Dumps $329 Million in Bitcoin, Selling Nearly 20% Below Cost",
-      "cross_check": 2
+      "title_original": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
+      "cross_check": 4
     },
     {
       "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
@@ -179,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.047882+00:00",
+      "collected_at": "2026-12-09T06:05:39.261467+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
       "cross_check": 1
@@ -196,9 +179,26 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:37.048069+00:00",
+      "collected_at": "2026-12-09T06:05:39.261715+00:00",
       "effective_weight": 1.04,
       "title_original": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+      "cross_check": 3
+    },
+    {
+      "title": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
+      "url": "https://news.bitcoin.com/featured/satoshi-coins-okx-ceo-slams-dormant-bitcoin-redistribution-plan/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T04:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T06:05:39.544066+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
       "cross_check": 3
     },
     {
@@ -213,10 +213,10 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T05:05:38.884762+00:00",
+      "collected_at": "2026-12-09T06:05:40.936547+00:00",
       "effective_weight": 0.96,
       "title_original": "Из Tornado Cash вывели более $42 млн после предупреждения Ethereum Foundation",
-      "cross_check": 3
+      "cross_check": 4
     }
   ]
 }
