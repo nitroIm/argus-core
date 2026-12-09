@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T21:05:42.340947+00:00",
-  "total_news": 105,
-  "avg_sentiment": -0.349,
+  "generated_at": "2026-12-09T22:05:41.502554+00:00",
+  "total_news": 104,
+  "avg_sentiment": -0.316,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 11,
-  "bearish_count": 31,
-  "neutral_count": 63,
+  "bullish_count": 12,
+  "bearish_count": 32,
+  "neutral_count": 60,
   "fake_count": 0,
-  "cross_confirmed": 21,
+  "cross_confirmed": 24,
   "by_source": {
     "Cointelegraph": {
-      "total": 20,
+      "total": 19,
       "bull": 2,
       "bear": 3
     },
@@ -21,13 +21,13 @@
     },
     "Bitcoin.com": {
       "total": 9,
-      "bull": 1,
+      "bull": 2,
       "bear": 3
     },
     "CryptoSlate": {
       "total": 8,
       "bull": 0,
-      "bear": 3
+      "bear": 4
     },
     "CryptoPotato": {
       "total": 28,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
+      "url": "https://news.bitcoin.com/technology/ethereum-foundation-enters-cryptographic-war-mode-with-2027-upgrade-target/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T21:55:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T22:05:40.207763+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
+      "cross_check": 3
+    },
+    {
       "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
       "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
       "source": "Decrypt",
@@ -56,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 2.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:40.823738+00:00",
-      "effective_weight": 1.65,
+      "collected_at": "2026-12-09T22:05:40.070690+00:00",
+      "effective_weight": 1.1,
       "title_original": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
       "cross_check": 3
     },
@@ -75,13 +92,13 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:40.823956+00:00",
+      "collected_at": "2026-12-09T22:05:40.070877+00:00",
       "effective_weight": 1.1,
       "title_original": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
       "cross_check": 2
     },
     {
-      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "title": "Bitcoin’s race to post quantum and post AI: Will it upgrade in time?",
       "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "source_weight": 1.3,
@@ -92,9 +109,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:40.734202+00:00",
+      "collected_at": "2026-12-09T22:05:40.003875+00:00",
       "effective_weight": 1.04,
-      "title_original": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "title_original": "Bitcoin’s race to post quantum and post AI: Will it upgrade in time?",
       "cross_check": 1
     },
     {
@@ -109,30 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:40.734668+00:00",
+      "collected_at": "2026-12-09T22:05:40.004241+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "cross_check": 1
-    },
-    {
-      "title": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
-      "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-pull-632m-first-back-back-gains-since-october/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T15:24:17+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:41.020913+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
-      "cross_check": 4
     }
   ],
   "top_bearish": [
+    {
+      "title": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
+      "url": "https://cryptoslate.com/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T21:30:01+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T22:05:40.321050+00:00",
+      "effective_weight": 1.5,
+      "title_original": "ICE wants crypto traders to use USDC for margin calls when banks are closed",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:40.734439+00:00",
+      "collected_at": "2026-12-09T22:05:40.004049+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "cross_check": 1
@@ -162,44 +179,10 @@
       "bear_weight": 2.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:41.020615+00:00",
+      "collected_at": "2026-12-09T22:05:40.207838+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M",
       "cross_check": 3
-    },
-    {
-      "title": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
-      "url": "https://cryptoslate.com/the-economist-asks-is-bitcoin-dead-for-real-this-time-as-btc-rebounds-22-from-its-weekend-low/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T15:35:58+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:41.140671+00:00",
-      "effective_weight": 1.0,
-      "title_original": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
-      "cross_check": 1
-    },
-    {
-      "title": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
-      "url": "https://cryptoslate.com/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T15:10:57+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:41.140759+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
-      "cross_check": 1
     },
     {
       "title": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
@@ -213,9 +196,26 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T21:05:41.287032+00:00",
+      "collected_at": "2026-12-09T22:05:40.435554+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
+      "cross_check": 1
+    },
+    {
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-09T13:23:41+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.3,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T22:05:40.071228+00:00",
+      "effective_weight": 0.88,
+      "title_original": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
       "cross_check": 1
     }
   ]
