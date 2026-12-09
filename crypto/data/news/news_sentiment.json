@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-09T08:05:38.809008+00:00",
-  "total_news": 98,
-  "avg_sentiment": -0.357,
+  "generated_at": "2026-12-09T09:05:39.068062+00:00",
+  "total_news": 99,
+  "avg_sentiment": -0.407,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 15,
-  "bearish_count": 31,
+  "bearish_count": 32,
   "neutral_count": 52,
   "fake_count": 0,
-  "cross_confirmed": 25,
+  "cross_confirmed": 27,
   "by_source": {
     "Cointelegraph": {
-      "total": 24,
-      "bull": 6,
-      "bear": 3
+      "total": 25,
+      "bull": 5,
+      "bear": 4
     },
     "Decrypt": {
       "total": 20,
@@ -20,22 +20,22 @@
       "bear": 10
     },
     "Bitcoin.com": {
-      "total": 9,
-      "bull": 1,
+      "total": 10,
+      "bull": 2,
       "bear": 1
     },
     "CryptoSlate": {
-      "total": 5,
+      "total": 6,
       "bull": 0,
-      "bear": 1
+      "bear": 2
     },
     "CryptoPotato": {
-      "total": 26,
+      "total": 25,
       "bull": 5,
-      "bear": 13
+      "bear": 12
     },
     "Bitcoinist": {
-      "total": 8,
+      "total": 7,
       "bull": 2,
       "bear": 2
     },
@@ -58,9 +58,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.167900+00:00",
+      "collected_at": "2026-12-09T09:05:37.017873+00:00",
       "effective_weight": 1.3,
       "title_original": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "cross_check": 1
+    },
+    {
+      "title": "XRP Price Logs Worst Q4 Ever at -47% as ETF Clients Pull $15.9M",
+      "url": "https://news.bitcoin.com/price-predictions/xrp-price-worst-q4-ever-47-etf-outflows-15-9m/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T09:00:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.2,
+      "collected_at": "2026-12-09T09:05:37.278979+00:00",
+      "effective_weight": 1.2,
+      "title_original": "XRP Price Logs Worst Q4 Ever at -47% as ETF Clients Pull $15.9M",
       "cross_check": 1
     },
     {
@@ -75,9 +92,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.168468+00:00",
+      "collected_at": "2026-12-09T09:05:37.018292+00:00",
       "effective_weight": 1.04,
       "title_original": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "cross_check": 1
+    },
+    {
+      "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
+      "url": "https://news.bitcoin.com/regulation-and-legal/us-finalizes-landmark-401-k-rule-easing-barriers-to-bitcoin-investments/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T02:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T09:05:37.279128+00:00",
+      "effective_weight": 0.8,
+      "title_original": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
       "cross_check": 1
     },
     {
@@ -90,49 +124,49 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.168659+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "cross_check": 3
-    },
-    {
-      "title": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
-      "url": "https://news.bitcoin.com/regulation-and-legal/us-finalizes-landmark-401-k-rule-easing-barriers-to-bitcoin-investments/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T02:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.413300+00:00",
-      "effective_weight": 1.0,
-      "title_original": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-08T04:57:35+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.168806+00:00",
+      "collected_at": "2026-12-09T09:05:37.018443+00:00",
       "effective_weight": 0.65,
-      "title_original": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-      "cross_check": 1
+      "title_original": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "cross_check": 3
     }
   ],
   "top_bearish": [
+    {
+      "title": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
+      "url": "https://cryptoslate.com/wall-street-is-buying-bitcoins-historic-crash-but-the-fed-could-ruin-the-rebound/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T08:50:47+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T09:05:37.396132+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
+      "cross_check": 3
+    },
+    {
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-09T08:20:00+00:00",
+      "sentiment": -0.586,
+      "bull_weight": 1.2,
+      "bear_weight": 4.6,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T09:05:37.017792+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "cross_check": 1
+    },
     {
       "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
       "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.168377+00:00",
+      "collected_at": "2026-12-09T09:05:37.018222+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
       "cross_check": 1
@@ -162,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.168563+00:00",
+      "collected_at": "2026-12-09T09:05:37.018369+00:00",
       "effective_weight": 1.04,
       "title_original": "EU weighs KuCoin transaction ban in new Russia sanctions package",
       "cross_check": 3
@@ -179,44 +213,10 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.413251+00:00",
+      "collected_at": "2026-12-09T09:05:37.279091+00:00",
       "effective_weight": 1.0,
       "title_original": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
       "cross_check": 3
-    },
-    {
-      "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
-      "url": "https://cryptopotato.com/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T05:15:20+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.625209+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
-      "cross_check": 4
-    },
-    {
-      "title": "Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-08T21:46:03+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T08:05:37.250498+00:00",
-      "effective_weight": 0.88,
-      "title_original": "Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "cross_check": 2
     }
   ]
 }
