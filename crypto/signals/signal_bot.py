@@ -1,5 +1,5 @@
 # ============================================================
-# ARGUS - SIGNAL BOT v9.7.1 (Regime Filters + Anti-Spam)
+# ARGUS - SIGNAL BOT v9.7.2 (Smart Regime Filters)
 # Path: crypto/signals/signal_bot.py
 # ============================================================
 
@@ -12,7 +12,7 @@ import numpy as np
 import xgboost as xgb
 from hmmlearn import hmm
 
-VERSION = "9.7.1"
+VERSION = "9.7.2"
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger("crypto.signal_bot")
 
@@ -34,7 +34,9 @@ SYMBOL = "BTCUSDT"
 TG_TOKEN = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
 TG_CHAT = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
 
-MIN_ADX = 20.0  # Порог ADX (ниже = флэт)
+# Пороги ADX (разные для режимов)
+MIN_ADX_INTRADAY = 15.0  # Мягче, чтобы Intraday торговал каждый день
+MIN_ADX_SWING = 20.0     # Строже, чтобы Swing не входил в боковик
 
 def get_conn():
     if not DB_URL: raise RuntimeError("AIVEN_DB_URL not set")
@@ -451,24 +453,30 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
             if now_utc.hour > ne_h or (now_utc.hour == ne_h and now_utc.minute >= ne_m): can_open = False
         except Exception: pass
 
-    # --- ФИЛЬТРЫ РЫНКА С АНТИ-СПАМОМ ---
+    # --- ФИЛЬТРЫ РЫНКА С УЧЕТОМ РЕЖИМА ---
     regime = get_market_regime(df_1h)
     
+    # Разные пороги ADX для разных режимов
+    min_adx_req = MIN_ADX_INTRADAY if mode == "intraday" else MIN_ADX_SWING
+    
+    # Позволяем войти, если сигнал просто огромный (модель уверена на все 100)
+    is_strong_signal = (score_long >= thresh_long + 1.0) or (score_short >= thresh_short + 1.0)
+    
     block_reason = ""
-    if can_open and adx < MIN_ADX:
-        block_reason = f"ADX слишком низкий ({adx:.1f} < {MIN_ADX}). Рынок вялый."
-    elif can_open and regime == 0:
-        block_reason = "HMM определил флэт. Ждем тренда."
+    if can_open and not is_strong_signal:
+        if adx < min_adx_req:
+            block_reason = f"ADX слишком низкий ({adx:.1f} < {min_adx_req}). Рынок вялый."
+        elif regime == 0:
+            block_reason = "HMM определил флэт. Ждем тренда."
 
     if block_reason:
-        # Проверяем, когда последний раз писали в лог об этом
         last_alert_key = f"last_blocked_alert_{mode}"
         last_alert = bot_info.get(last_alert_key)
         should_alert = True
         
         if last_alert:
             try:
-                if (now_utc - datetime.fromisoformat(last_alert)).total_seconds() < 14400: # 4 часа
+                if (now_utc - datetime.fromisoformat(last_alert)).total_seconds() < 14400:
                     should_alert = False
             except: pass
             
@@ -476,7 +484,7 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
             log.info(f"⏸ [{mode.upper()}] Сделка отменена: {block_reason}")
             bot_info[last_alert_key] = now_utc.isoformat()
             save_json(BOT_INFO, bot_info)
-        return # Выходим, сделку не открываем
+        return
 
     # Логируем только если реально дошли до проверки сигналов
     log.info(f"[{mode.upper()}] Price:{price:.1f} | LONG:{score_long:.2f} (Thr:{thresh_long:.2f}) | SHORT:{score_short:.2f} (Thr:{thresh_short:.2f}) | ADX:{adx:.1f} | Regime:{'Trend' if regime else 'Flat'}")
