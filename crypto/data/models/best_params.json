@@ -1,8 +1,8 @@
 {
   "trainer_version": "7.6.1",
-  "updated_at": "2026-12-07T17:12:01.086563+00:00",
-  "train_start": "2025-12-07",
-  "train_end": "2026-12-07",
+  "updated_at": "2026-12-09T16:11:56.327648+00:00",
+  "train_start": "2025-12-09",
+  "train_end": "2026-12-09",
   "intraday": {
     "long": {
       "params": {
@@ -255,25 +255,25 @@
     "intraday": {
       "long": {
         "model_base": {
-          "trades": 122,
-          "pnl": -10.17,
-          "winrate": 0.5164,
-          "max_dd": -10.82,
-          "score": -0.94
+          "trades": 120,
+          "pnl": -9.76,
+          "winrate": 0.525,
+          "max_dd": -10.14,
+          "score": -0.96
         },
         "model_catboost": {
-          "trades": 48,
-          "pnl": -3.53,
-          "winrate": 0.6875,
-          "max_dd": -5.07,
-          "score": -0.7
+          "trades": 52,
+          "pnl": -2.86,
+          "winrate": 0.7308,
+          "max_dd": -4.51,
+          "score": -0.64
         },
         "model_gru": {
-          "trades": 60,
-          "pnl": -5.03,
-          "winrate": 0.3333,
-          "max_dd": -6.49,
-          "score": -0.78
+          "trades": 58,
+          "pnl": -4.88,
+          "winrate": 0.3276,
+          "max_dd": -7.06,
+          "score": -0.69
         },
         "model_hybrid": {
           "trades": 0,
@@ -283,39 +283,39 @@
           "score": -99999.0
         },
         "model_lgbm": {
-          "trades": 71,
-          "pnl": -6.49,
-          "winrate": 0.5915,
-          "max_dd": -7.77,
-          "score": -0.84
+          "trades": 64,
+          "pnl": -6.84,
+          "winrate": 0.5469,
+          "max_dd": -8.2,
+          "score": -0.83
         },
         "model_lgbm_ranker": {
-          "trades": 79,
-          "pnl": -4.49,
-          "winrate": 0.443,
-          "max_dd": -6.08,
-          "score": -0.74
+          "trades": 90,
+          "pnl": -5.19,
+          "winrate": 0.4556,
+          "max_dd": -6.31,
+          "score": -0.82
         },
         "model_meta_labeling": {
-          "trades": 30,
-          "pnl": -2.42,
-          "winrate": 0.3333,
-          "max_dd": -3.52,
-          "score": -0.69
+          "trades": 31,
+          "pnl": -2.79,
+          "winrate": 0.3548,
+          "max_dd": -3.41,
+          "score": -0.82
         },
         "model_rf": {
-          "trades": 24,
-          "pnl": -3.68,
-          "winrate": 0.5,
-          "max_dd": -4.8,
-          "score": -0.77
+          "trades": 25,
+          "pnl": -4.41,
+          "winrate": 0.48,
+          "max_dd": -5.56,
+          "score": -0.79
         },
         "model_stacked_ensemble": {
-          "trades": 25,
-          "pnl": 0.81,
-          "winrate": 0.6,
-          "max_dd": -0.98,
-          "score": 0.82
+          "trades": 33,
+          "pnl": -1.35,
+          "winrate": 0.5758,
+          "max_dd": -2.59,
+          "score": -0.52
         },
         "model_tft": {
           "trades": 0,
@@ -325,34 +325,34 @@
           "score": -99999.0
         },
         "model_xgb": {
-          "trades": 48,
-          "pnl": -2.71,
-          "winrate": 0.5208,
-          "max_dd": -4.83,
-          "score": -0.56
+          "trades": 54,
+          "pnl": -3.06,
+          "winrate": 0.5741,
+          "max_dd": -5.21,
+          "score": -0.59
         }
       },
       "short": {
         "model_base": {
-          "trades": 76,
-          "pnl": -4.07,
-          "winrate": 0.6447,
-          "max_dd": -4.07,
-          "score": -1.0
+          "trades": 84,
+          "pnl": -3.43,
+          "winrate": 0.7024,
+          "max_dd": -3.38,
+          "score": -1.01
         },
         "model_catboost": {
-          "trades": 39,
-          "pnl": -2.13,
-          "winrate": 0.6667,
-          "max_dd": -2.95,
-          "score": -0.72
+          "trades": 47,
+          "pnl": -4.21,
+          "winrate": 0.6383,
+          "max_dd": -4.11,
+          "score": -1.02
         },
         "model_gru": {
-          "trades": 55,
-          "pnl": -2.75,
-          "winrate": 0.4727,
-          "max_dd": -2.59,
-          "score": -1.06
+          "trades": 57,
+          "pnl": -1.68,
+          "winrate": 0.4386,
+          "max_dd": -1.72,
+          "score": -0.98
         },
         "model_hybrid": {
           "trades": 0,
@@ -362,39 +362,39 @@
           "score": -99999.0
         },
         "model_lgbm": {
-          "trades": 70,
-          "pnl": -2.91,
-          "winrate": 0.6714,
-          "max_dd": -3.3,
-          "score": -0.88
+          "trades": 75,
+          "pnl": -2.37,
+          "winrate": 0.6933,
+          "max_dd": -3.02,
+          "score": -0.79
         },
         "model_lgbm_ranker": {
-          "trades": 89,
-          "pnl": 1.33,
-          "winrate": 0.3933,
-          "max_dd": -2.84,
-          "score": 0.47
+          "trades": 83,
+          "pnl": 1.35,
+          "winrate": 0.3976,
+          "max_dd": -2.34,
+          "score": 0.58
         },
         "model_meta_labeling": {
-          "trades": 41,
-          "pnl": 0.49,
-          "winrate": 0.3902,
-          "max_dd": -1.33,
-          "score": 0.37
+          "trades": 40,
+          "pnl": 1.16,
+          "winrate": 0.425,
+          "max_dd": -1.82,
+          "score": 0.64
         },
         "model_rf": {
-          "trades": 26,
-          "pnl": 0.66,
-          "winrate": 0.5385,
-          "max_dd": -1.23,
-          "score": 0.54
+          "trades": 32,
+          "pnl": -0.5,
+          "winrate": 0.5625,
+          "max_dd": -1.29,
+          "score": -0.39
         },
         "model_stacked_ensemble": {
-          "trades": 36,
-          "pnl": 1.8,
-          "winrate": 0.75,
-          "max_dd": -1.51,
-          "score": 1.2
+          "trades": 59,
+          "pnl": 2.11,
+          "winrate": 0.6949,
+          "max_dd": -1.33,
+          "score": 1.58
         },
         "model_tft": {
           "trades": 0,
@@ -404,36 +404,36 @@
           "score": -99999.0
         },
         "model_xgb": {
-          "trades": 52,
-          "pnl": -1.74,
-          "winrate": 0.6346,
-          "max_dd": -2.5,
-          "score": -0.69
+          "trades": 61,
+          "pnl": 0.19,
+          "winrate": 0.7213,
+          "max_dd": -1.68,
+          "score": 0.11
         }
       }
     },
     "swing": {
       "long": {
         "model_base": {
-          "trades": 37,
-          "pnl": -3.67,
-          "winrate": 0.2973,
+          "trades": 39,
+          "pnl": -2.56,
+          "winrate": 0.3333,
           "max_dd": -5.12,
-          "score": -0.72
+          "score": -0.5
         },
         "model_catboost": {
-          "trades": 11,
-          "pnl": -3.42,
-          "winrate": 0.2727,
-          "max_dd": -4.54,
-          "score": -0.75
+          "trades": 12,
+          "pnl": -2.87,
+          "winrate": 0.25,
+          "max_dd": -4.63,
+          "score": -0.62
         },
         "model_gru": {
-          "trades": 41,
-          "pnl": -8.16,
-          "winrate": 0.122,
-          "max_dd": -7.96,
-          "score": -1.02
+          "trades": 43,
+          "pnl": -5.36,
+          "winrate": 0.1395,
+          "max_dd": -7.91,
+          "score": -0.68
         },
         "model_hybrid": {
           "trades": 0,
@@ -444,38 +444,38 @@
         },
         "model_lgbm": {
           "trades": 21,
-          "pnl": -3.73,
-          "winrate": 0.381,
-          "max_dd": -4.5,
-          "score": -0.83
+          "pnl": -1.11,
+          "winrate": 0.4286,
+          "max_dd": -4.38,
+          "score": -0.25
         },
         "model_lgbm_ranker": {
-          "trades": 51,
-          "pnl": -5.21,
-          "winrate": 0.1961,
-          "max_dd": -5.88,
-          "score": -0.89
+          "trades": 55,
+          "pnl": -2.94,
+          "winrate": 0.2727,
+          "max_dd": -4.71,
+          "score": -0.62
         },
         "model_meta_labeling": {
-          "trades": 31,
-          "pnl": -3.89,
-          "winrate": 0.1935,
-          "max_dd": -3.94,
-          "score": -0.99
+          "trades": 34,
+          "pnl": -4.0,
+          "winrate": 0.2353,
+          "max_dd": -5.1,
+          "score": -0.78
         },
         "model_rf": {
-          "trades": 11,
-          "pnl": -4.84,
-          "winrate": 0.1818,
-          "max_dd": -5.18,
-          "score": -0.93
+          "trades": 15,
+          "pnl": -2.14,
+          "winrate": 0.4,
+          "max_dd": -4.91,
+          "score": -0.43
         },
         "model_stacked_ensemble": {
-          "trades": 16,
-          "pnl": -0.18,
-          "winrate": 0.625,
-          "max_dd": -1.06,
-          "score": -0.17
+          "trades": 19,
+          "pnl": -1.48,
+          "winrate": 0.5263,
+          "max_dd": -1.39,
+          "score": -1.06
         },
         "model_tft": {
           "trades": 0,
@@ -485,34 +485,34 @@
           "score": -99999.0
         },
         "model_xgb": {
-          "trades": 34,
-          "pnl": -2.15,
-          "winrate": 0.6176,
-          "max_dd": -2.8,
-          "score": -0.77
+          "trades": 33,
+          "pnl": -1.95,
+          "winrate": 0.5758,
+          "max_dd": -3.71,
+          "score": -0.53
         }
       },
       "short": {
         "model_base": {
-          "trades": 8,
-          "pnl": -0.15,
+          "trades": 14,
+          "pnl": -0.94,
           "winrate": 0.5,
-          "max_dd": -0.55,
-          "score": -0.27
+          "max_dd": -1.01,
+          "score": -0.93
         },
         "model_catboost": {
-          "trades": 24,
-          "pnl": 1.21,
-          "winrate": 0.5833,
-          "max_dd": -1.44,
-          "score": 0.84
+          "trades": 25,
+          "pnl": 1.78,
+          "winrate": 0.64,
+          "max_dd": -0.91,
+          "score": 1.96
         },
         "model_gru": {
-          "trades": 22,
-          "pnl": -1.81,
-          "winrate": 0.3182,
-          "max_dd": -2.15,
-          "score": -0.84
+          "trades": 34,
+          "pnl": -1.43,
+          "winrate": 0.3235,
+          "max_dd": -1.98,
+          "score": -0.73
         },
         "model_hybrid": {
           "trades": 0,
@@ -522,39 +522,39 @@
           "score": -99999.0
         },
         "model_lgbm": {
-          "trades": 39,
-          "pnl": 0.53,
-          "winrate": 0.4872,
-          "max_dd": -1.76,
-          "score": 0.3
+          "trades": 40,
+          "pnl": 0.79,
+          "winrate": 0.5,
+          "max_dd": -1.29,
+          "score": 0.61
         },
         "model_lgbm_ranker": {
-          "trades": 37,
-          "pnl": 3.8,
-          "winrate": 0.3514,
-          "max_dd": -2.02,
-          "score": 1.88
+          "trades": 38,
+          "pnl": 2.43,
+          "winrate": 0.2895,
+          "max_dd": -1.84,
+          "score": 1.32
         },
         "model_meta_labeling": {
-          "trades": 33,
-          "pnl": 1.1,
-          "winrate": 0.4545,
-          "max_dd": -1.18,
-          "score": 0.93
+          "trades": 40,
+          "pnl": 2.43,
+          "winrate": 0.475,
+          "max_dd": -1.7,
+          "score": 1.43
         },
         "model_rf": {
-          "trades": 20,
-          "pnl": 2.96,
-          "winrate": 0.65,
-          "max_dd": -1.18,
-          "score": 2.51
+          "trades": 23,
+          "pnl": 3.6,
+          "winrate": 0.6522,
+          "max_dd": -0.89,
+          "score": 4.03
         },
         "model_stacked_ensemble": {
-          "trades": 14,
-          "pnl": 0.98,
-          "winrate": 0.7143,
-          "max_dd": -1.25,
-          "score": 0.78
+          "trades": 27,
+          "pnl": 0.91,
+          "winrate": 0.7037,
+          "max_dd": -1.52,
+          "score": 0.6
         },
         "model_tft": {
           "trades": 0,
@@ -564,11 +564,11 @@
           "score": -99999.0
         },
         "model_xgb": {
-          "trades": 57,
-          "pnl": 1.46,
-          "winrate": 0.7018,
-          "max_dd": -1.08,
-          "score": 1.35
+          "trades": 61,
+          "pnl": 2.08,
+          "winrate": 0.7377,
+          "max_dd": -1.23,
+          "score": 1.69
         }
       }
     }
