@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T06:05:41.006923+00:00",
-  "total_news": 98,
-  "avg_sentiment": -0.453,
+  "generated_at": "2026-12-09T07:05:38.940508+00:00",
+  "total_news": 97,
+  "avg_sentiment": -0.382,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 14,
+  "bullish_count": 15,
   "bearish_count": 33,
-  "neutral_count": 51,
+  "neutral_count": 49,
   "fake_count": 0,
-  "cross_confirmed": 26,
+  "cross_confirmed": 24,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
-      "bull": 5,
+      "bull": 6,
       "bear": 3
     },
     "Decrypt": {
@@ -40,12 +40,29 @@
       "bear": 2
     },
     "ForkLog": {
-      "total": 7,
+      "total": 6,
       "bull": 0,
       "bear": 2
     }
   },
   "top_bullish": [
+    {
+      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-09T05:44:07+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T07:05:37.241462+00:00",
+      "effective_weight": 1.3,
+      "title_original": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "cross_check": 1
+    },
     {
       "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
       "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.261590+00:00",
+      "collected_at": "2026-12-09T07:05:37.242083+00:00",
       "effective_weight": 1.04,
       "title_original": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.261845+00:00",
+      "collected_at": "2026-12-09T07:05:37.242293+00:00",
       "effective_weight": 1.04,
       "title_original": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
       "cross_check": 3
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.544138+00:00",
+      "collected_at": "2026-12-09T07:05:37.470349+00:00",
       "effective_weight": 1.0,
       "title_original": "US Finalizes Landmark 401(k) Rule Easing Barriers to Bitcoin Investments",
       "cross_check": 1
@@ -109,47 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.262049+00:00",
+      "collected_at": "2026-12-09T07:05:37.242442+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-07T21:21:48+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.262297+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
-      "url": "https://cryptopotato.com/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T05:15:20+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.789956+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
-      "cross_check": 4
-    },
     {
       "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
       "url": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.261467+00:00",
+      "collected_at": "2026-12-09T07:05:37.241989+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
       "cross_check": 1
@@ -179,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.261715+00:00",
+      "collected_at": "2026-12-09T07:05:37.242197+00:00",
       "effective_weight": 1.04,
       "title_original": "EU weighs KuCoin transaction ban in new Russia sanctions package",
       "cross_check": 3
@@ -196,27 +179,44 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:39.544066+00:00",
+      "collected_at": "2026-12-09T07:05:37.470298+00:00",
       "effective_weight": 1.0,
       "title_original": "Satoshi Coins: OKX CEO Slams Dormant Bitcoin Redistribution Plan",
       "cross_check": 3
     },
     {
-      "title": "Из Tornado Cash вывели более $42 млн после предупреждения Ethereum Foundation",
-      "url": "https://forklog.com/iz-tornado-cash-vyveli-bolee-42-mln-posle-preduprezhdeniya-ethereum-foundation",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-08T06:30:00+00:00",
+      "title": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
+      "url": "https://cryptopotato.com/ethereums-bn254-warning-triggers-54m-exodus-from-tornado-cash/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T05:15:20+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T07:05:37.682050+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Ethereum’s BN254 Warning Triggers $54M Exodus From Tornado Cash",
+      "cross_check": 4
+    },
+    {
+      "title": "Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-08T21:46:03+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T06:05:40.936547+00:00",
-      "effective_weight": 0.96,
-      "title_original": "Из Tornado Cash вывели более $42 млн после предупреждения Ethereum Foundation",
-      "cross_check": 4
+      "collected_at": "2026-12-09T07:05:37.315196+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "cross_check": 2
     }
   ]
 }
