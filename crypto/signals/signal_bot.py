@@ -1,5 +1,5 @@
 # ============================================================
-# ARGUS - SIGNAL BOT v9.6.1 (Sequence Support)
+# ARGUS - SIGNAL BOT v9.7.1 (Regime Filters + Anti-Spam)
 # Path: crypto/signals/signal_bot.py
 # ============================================================
 
@@ -10,8 +10,9 @@ import psycopg
 import pandas as pd
 import numpy as np
 import xgboost as xgb
+from hmmlearn import hmm
 
-VERSION = "9.6.1"
+VERSION = "9.7.1"
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger("crypto.signal_bot")
 
@@ -32,6 +33,8 @@ DB_URL = (os.getenv("AIVEN_DB_URL") or "").strip()
 SYMBOL = "BTCUSDT"
 TG_TOKEN = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
 TG_CHAT = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
+
+MIN_ADX = 20.0  # Порог ADX (ниже = флэт)
 
 def get_conn():
     if not DB_URL: raise RuntimeError("AIVEN_DB_URL not set")
@@ -93,6 +96,9 @@ def ensure_bot_info(bot_info):
 
 def calculate_indicators(df_1h):
     close = df_1h['close']
+    high = df_1h['high']
+    low = df_1h['low']
+    
     df_1h['rsi'] = 100 - 100 / (1 + close.diff().where(close.diff() > 0, 0).rolling(14).mean() / (-close.diff().where(close.diff() < 0, 0)).rolling(14).mean())
     df_1h['rsi_7'] = 100 - 100 / (1 + close.diff().where(close.diff() > 0, 0).rolling(7).mean() / (-close.diff().where(close.diff() < 0, 0)).rolling(7).mean())
     df_1h['rsi_21'] = 100 - 100 / (1 + close.diff().where(close.diff() > 0, 0).rolling(21).mean() / (-close.diff().where(close.diff() < 0, 0)).rolling(21).mean())
@@ -102,37 +108,69 @@ def calculate_indicators(df_1h):
     macd = close.ewm(span=12).mean() - close.ewm(span=26).mean()
     df_1h['macd_hist'] = macd - macd.ewm(span=9).mean()
     df_1h['vol_sma'] = df_1h['volume'].rolling(20).mean()
-    df_1h['atr_7'] = (df_1h['high'] - df_1h['low']).rolling(7).mean()
-    df_1h['atr_14'] = (df_1h['high'] - df_1h['low']).rolling(14).mean()
-    df_1h['atr_50'] = (df_1h['high'] - df_1h['low']).rolling(50).mean()
-    df_1h['atr_100'] = (df_1h['high'] - df_1h['low']).rolling(100).mean()
+    df_1h['atr_7'] = (high - low).rolling(7).mean()
+    df_1h['atr_14'] = (high - low).rolling(14).mean()
+    df_1h['atr_50'] = (high - low).rolling(50).mean()
+    df_1h['atr_100'] = (high - low).rolling(100).mean()
     df_1h['buy_ratio'] = df_1h['taker_buy_volume'] / df_1h['volume'].replace(0, 1)
     df_1h['avg_trade_size'] = df_1h['volume'] / df_1h['count'].replace(0, 1)
     df_1h['price_change_1h'] = close.pct_change(1)
     df_1h['price_change_4h'] = close.pct_change(4)
     df_1h['price_change_24h'] = close.pct_change(24)
     df_1h['atr14_pct'] = df_1h['atr_14'] / df_1h['close']
+
+    # ADX
+    up = high.diff()
+    down = -low.diff()
+    plus_dm = np.where((up > down) & (up > 0), up, 0.0)
+    minus_dm = np.where((down > up) & (down > 0), down, 0.0)
+    tr = pd.concat([high - low, (high - close.shift()).abs(), (low - close.shift()).abs()], axis=1).max(axis=1)
+    
+    atr_14 = tr.rolling(14).mean()
+    plus_di = 100 * (pd.Series(plus_dm, index=high.index).rolling(14).mean() / atr_14)
+    minus_di = 100 * (pd.Series(minus_dm, index=high.index).rolling(14).mean() / atr_14)
+    dx = (abs(plus_di - minus_di) / (plus_di + minus_di)) * 100
+    df_1h['adx'] = dx.rolling(14).mean()
+
     return df_1h.dropna()
 
+def get_market_regime(df_1h):
+    try:
+        data = df_1h.tail(200).copy()
+        features = pd.DataFrame({
+            'returns': data['close'].pct_change(),
+            'volatility': data['close'].pct_change().rolling(5).std()
+        }).dropna()
+        
+        if len(features) < 50: return 1
+
+        means = features.mean()
+        stds = features.std()
+        X = (features - means) / stds
+
+        model = hmm.GaussianHMM(n_components=2, covariance_type="diag", n_iter=100, random_state=42)
+        model.fit(X.values)
+        states = model.predict(X.values)
+        
+        state_vars = [features['returns'][states == s].var() for s in [0, 1]]
+        trend_state = int(np.argmax(state_vars))
+        return 1 if states[-1] == trend_state else 0
+    except Exception as e:
+        return 1
+
 def get_adaptive_threshold(df_1h, base_thresh, adap):
-    if not adap.get("enabled", False):
-        return base_thresh
+    if not adap.get("enabled", False): return base_thresh
     lookback = int(adap.get("atr_lookback", 200))
-    if len(df_1h) < lookback or 'atr14_pct' not in df_1h.columns:
-        return base_thresh
+    if len(df_1h) < lookback or 'atr14_pct' not in df_1h.columns: return base_thresh
     atr_series = df_1h['atr14_pct'].tail(lookback)
     current_atr = atr_series.iloc[-1]
-    if pd.isna(current_atr):
-        return base_thresh
+    if pd.isna(current_atr): return base_thresh
     pct_low = atr_series.quantile(0.25)
     pct_high = atr_series.quantile(0.75)
     
-    if current_atr <= pct_low:
-        factor = float(adap.get("low_vol_multiplier", 0.75))
-    elif current_atr >= pct_high:
-        factor = float(adap.get("high_vol_multiplier", 1.3))
-    else:
-        factor = 1.0
+    if current_atr <= pct_low: factor = float(adap.get("low_vol_multiplier", 0.75))
+    elif current_atr >= pct_high: factor = float(adap.get("high_vol_multiplier", 1.3))
+    else: factor = 1.0
     
     adjusted = base_thresh * factor
     adjusted = max(float(adap.get("min_threshold", 1.5)), min(float(adap.get("max_threshold", 6.5)), adjusted))
@@ -215,7 +253,6 @@ def get_features_for_ml(df_1h, feature_cols, seq_len=1):
     cols = [c for c in feature_cols if c in df.columns]
     if not cols: return None
     
-    # Возвращаем либо 1 шаг, либо последовательность
     if seq_len > 1:
         if len(df) < seq_len: return None
         return df[cols].iloc[-seq_len:].values
@@ -244,7 +281,6 @@ def predict_ml(node, df_1h):
     if model is None: return None
     
     try:
-        # Определяем, нужна ли последовательность
         raw_mt = node["params"].get("model_type", "")
         is_seq = raw_mt in ["tft", "hybrid_gru_xgb", "gru"]
         seq_len = 48 if is_seq else 1
@@ -252,13 +288,10 @@ def predict_ml(node, df_1h):
         X = get_features_for_ml(df_1h, feat, seq_len)
         if X is None or len(X) == 0: return None
         
-        if is_seq:
-            X = X.reshape(1, seq_len, -1)
+        if is_seq: X = X.reshape(1, seq_len, -1)
             
-        if mt == "xgb": 
-            return float(model.predict(xgb.DMatrix(X))[0])
-        else: 
-            return float(model.predict(X)[0])
+        if mt == "xgb": return float(model.predict(xgb.DMatrix(X))[0])
+        else: return float(model.predict(X)[0])
     except Exception as e:
         log.error(f"Predict error: {e}")
         return None
@@ -380,6 +413,7 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
     ema = float(df_1h.iloc[-1]['ema_50'])
     vol_sma = float(df_1h.iloc[-1]['vol_sma'])
     cur_vol = float(df_1h.iloc[-1]['volume'])
+    adx = float(df_1h.iloc[-1]['adx']) if 'adx' in df_1h.columns else 0
     w = cfg.get("weights", {})
 
     score_long, active_long = 0.0, []
@@ -417,7 +451,35 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
             if now_utc.hour > ne_h or (now_utc.hour == ne_h and now_utc.minute >= ne_m): can_open = False
         except Exception: pass
 
-    log.info(f"[{mode.upper()}] Price:{price:.1f} | LONG:{score_long:.2f} (Thr:{thresh_long:.2f}) | SHORT:{score_short:.2f} (Thr:{thresh_short:.2f})")
+    # --- ФИЛЬТРЫ РЫНКА С АНТИ-СПАМОМ ---
+    regime = get_market_regime(df_1h)
+    
+    block_reason = ""
+    if can_open and adx < MIN_ADX:
+        block_reason = f"ADX слишком низкий ({adx:.1f} < {MIN_ADX}). Рынок вялый."
+    elif can_open and regime == 0:
+        block_reason = "HMM определил флэт. Ждем тренда."
+
+    if block_reason:
+        # Проверяем, когда последний раз писали в лог об этом
+        last_alert_key = f"last_blocked_alert_{mode}"
+        last_alert = bot_info.get(last_alert_key)
+        should_alert = True
+        
+        if last_alert:
+            try:
+                if (now_utc - datetime.fromisoformat(last_alert)).total_seconds() < 14400: # 4 часа
+                    should_alert = False
+            except: pass
+            
+        if should_alert:
+            log.info(f"⏸ [{mode.upper()}] Сделка отменена: {block_reason}")
+            bot_info[last_alert_key] = now_utc.isoformat()
+            save_json(BOT_INFO, bot_info)
+        return # Выходим, сделку не открываем
+
+    # Логируем только если реально дошли до проверки сигналов
+    log.info(f"[{mode.upper()}] Price:{price:.1f} | LONG:{score_long:.2f} (Thr:{thresh_long:.2f}) | SHORT:{score_short:.2f} (Thr:{thresh_short:.2f}) | ADX:{adx:.1f} | Regime:{'Trend' if regime else 'Flat'}")
 
     if can_open and score_long >= thresh_long and score_long > score_short:
         sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.5) / price * 100))
