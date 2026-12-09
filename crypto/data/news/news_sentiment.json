@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-09T18:05:48.921096+00:00",
+  "generated_at": "2026-12-09T19:05:42.474434+00:00",
   "total_news": 108,
-  "avg_sentiment": -0.443,
+  "avg_sentiment": -0.421,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 13,
-  "bearish_count": 33,
-  "neutral_count": 62,
+  "bearish_count": 32,
+  "neutral_count": 63,
   "fake_count": 0,
-  "cross_confirmed": 25,
+  "cross_confirmed": 19,
   "by_source": {
     "Cointelegraph": {
-      "total": 23,
+      "total": 22,
       "bull": 3,
-      "bear": 4
+      "bear": 3
     },
     "Decrypt": {
-      "total": 24,
+      "total": 25,
       "bull": 2,
       "bear": 10
     },
@@ -25,12 +25,12 @@
       "bear": 2
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 8,
       "bull": 0,
       "bear": 3
     },
     "CryptoPotato": {
-      "total": 27,
+      "total": 28,
       "bull": 4,
       "bear": 13
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.391829+00:00",
+      "collected_at": "2026-12-09T19:05:40.733589+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin’s race to PQAI: Will it upgrade in time?",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.392113+00:00",
+      "collected_at": "2026-12-09T19:05:40.733953+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.546694+00:00",
+      "collected_at": "2026-12-09T19:05:41.020027+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin ETFs Pull in $632M in First Back-to-Back Gains Since October",
       "cross_check": 4
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.2,
-      "collected_at": "2026-12-09T18:05:47.419899+00:00",
+      "collected_at": "2026-12-09T19:05:40.825756+00:00",
       "effective_weight": 0.88,
       "title_original": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
       "cross_check": 1
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-09T18:05:48.060226+00:00",
+      "collected_at": "2026-12-09T19:05:41.541916+00:00",
       "effective_weight": 0.81,
       "title_original": "Abu Dhabi Lists Its First Bitcoin and Ethereum ETFs Worth $6.7 Billion",
       "cross_check": 2
     }
   ],
   "top_bearish": [
-    {
-      "title": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
-      "url": "https://cryptopotato.com/bitcoin-bottom-may-be-in-as-arthur-hayes-predicts-fed-liquidity-boost/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T17:15:07+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.929246+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Bottom May Be In as Arthur Hayes Predicts Fed Liquidity Boost",
-      "cross_check": 2
-    },
     {
       "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
       "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
@@ -162,26 +145,9 @@
       "bear_weight": 3.3,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.419946+00:00",
+      "collected_at": "2026-12-09T19:05:40.825818+00:00",
       "effective_weight": 1.1,
       "title_original": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-      "cross_check": 1
-    },
-    {
-      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
-      "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-09T12:06:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.420027+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
       "cross_check": 1
     },
     {
@@ -196,10 +162,10 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.391966+00:00",
+      "collected_at": "2026-12-09T19:05:40.733763+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Bitcoin Price Faces New Test as 81,500 BTC Flows to Binance in 3 Days",
@@ -213,9 +179,43 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-09T18:05:47.546739+00:00",
+      "collected_at": "2026-12-09T19:05:41.020087+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Faces New Test as 81,500 BTC Flows to Binance in 3 Days",
+      "cross_check": 1
+    },
+    {
+      "title": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
+      "url": "https://cryptoslate.com/the-economist-asks-is-bitcoin-dead-for-real-this-time-as-btc-rebounds-22-from-its-weekend-low/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T15:35:58+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T19:05:41.215082+00:00",
+      "effective_weight": 1.0,
+      "title_original": "The Economist asks is “Bitcoin dead for real this time?” as BTC rebounds 22% from its weekend low",
+      "cross_check": 1
+    },
+    {
+      "title": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
+      "url": "https://cryptoslate.com/crypto-hacker-returns-100-eth-after-user-pleads-for-lost-life-savings/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-09T15:10:57+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-09T19:05:41.215167+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Crypto hacker returns 100 ETH after user pleads for lost life savings",
       "cross_check": 1
     }
   ]
