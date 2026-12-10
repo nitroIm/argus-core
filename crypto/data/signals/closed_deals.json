@@ -3637,5 +3637,20 @@
       "volume",
       "rsi_low"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 48103.1,
+    "exit": 48199.3062,
+    "pnl_pct": 0.0,
+    "pnl_usd": 0.0,
+    "reason": "TRAILING_STOP",
+    "mode": "intraday",
+    "close_time": "2026-12-10T15:02:25.867882+00:00",
+    "balance_after": 93.64,
+    "active_signals": [
+      "volume",
+      "rsi_low"
+    ]
   }
 ]
