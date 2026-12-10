@@ -3536,5 +3536,20 @@
       "volume",
       "rsi_high"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 49757.04,
+    "exit": 48875.58857142857,
+    "pnl_pct": -1.97,
+    "pnl_usd": -1.9,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2026-12-10T02:02:18.071233+00:00",
+    "balance_after": 94.26,
+    "active_signals": [
+      "ema",
+      "rsi_mid"
+    ]
   }
 ]
