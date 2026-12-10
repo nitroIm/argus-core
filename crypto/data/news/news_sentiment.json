@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T13:05:40.905613+00:00",
-  "total_news": 96,
-  "avg_sentiment": -0.41,
+  "generated_at": "2026-12-10T14:05:42.468002+00:00",
+  "total_news": 97,
+  "avg_sentiment": -0.276,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 10,
-  "bearish_count": 29,
-  "neutral_count": 57,
+  "bullish_count": 12,
+  "bearish_count": 26,
+  "neutral_count": 59,
   "fake_count": 0,
-  "cross_confirmed": 9,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 16,
@@ -15,19 +15,19 @@
       "bear": 4
     },
     "Decrypt": {
-      "total": 23,
+      "total": 24,
       "bull": 3,
       "bear": 6
     },
     "Bitcoin.com": {
       "total": 6,
-      "bull": 1,
-      "bear": 2
+      "bull": 2,
+      "bear": 1
     },
     "CryptoSlate": {
-      "total": 8,
-      "bull": 0,
-      "bear": 4
+      "total": 9,
+      "bull": 1,
+      "bear": 3
     },
     "CryptoPotato": {
       "total": 27,
@@ -35,9 +35,9 @@
       "bear": 10
     },
     "Bitcoinist": {
-      "total": 6,
+      "total": 5,
       "bull": 1,
-      "bear": 1
+      "bear": 0
     },
     "ForkLog": {
       "total": 10,
@@ -46,6 +46,40 @@
     }
   },
   "top_bullish": [
+    {
+      "title": "NEAR Offers One-Click Quantum Defense, Fast-Tracks 2027 Upgrade",
+      "url": "https://news.bitcoin.com/blockchain/near-offers-one-click-quantum-defense-fast-tracks-2027-upgrade/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-10T13:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T14:05:40.985013+00:00",
+      "effective_weight": 1.5,
+      "title_original": "NEAR Offers One-Click Quantum Defense, Fast-Tracks 2027 Upgrade",
+      "cross_check": 2
+    },
+    {
+      "title": "Can you spend Bitcoin you bought on margin? The CFTC is asking",
+      "url": "https://cryptoslate.com/can-you-spend-bitcoin-you-bought-on-margin-the-cftc-is-asking/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-10T13:30:55+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T14:05:41.118258+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Can you spend Bitcoin you bought on margin? The CFTC is asking",
+      "cross_check": 1
+    },
     {
       "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
       "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,27 +92,10 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.277586+00:00",
+      "collected_at": "2026-12-10T14:05:40.660630+00:00",
       "effective_weight": 1.3,
       "title_original": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
       "cross_check": 2
-    },
-    {
-      "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-09T13:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.277940+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "cross_check": 1
     },
     {
       "title": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.787626+00:00",
+      "collected_at": "2026-12-10T14:05:41.281111+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
       "cross_check": 1
@@ -109,30 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.357725+00:00",
+      "collected_at": "2026-12-10T14:05:40.788073+00:00",
       "effective_weight": 0.88,
       "title_original": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "cross_check": 2
-    },
-    {
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-09T19:10:07+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.357852+00:00",
-      "effective_weight": 0.88,
-      "title_original": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "cross_check": 2
+      "cross_check": 4
     }
   ],
   "top_bearish": [
+    {
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-10T14:02:20+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T14:05:40.787934+00:00",
+      "effective_weight": 1.65,
+      "title_original": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
       "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.277527+00:00",
+      "collected_at": "2026-12-10T14:05:40.660550+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:40.864699+00:00",
+      "collected_at": "2026-12-10T14:05:42.399197+00:00",
       "effective_weight": 1.2,
       "title_original": "Хакер взломал портал Cardano-организации Intersect",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:40.864818+00:00",
+      "collected_at": "2026-12-10T14:05:42.399393+00:00",
       "effective_weight": 1.2,
       "title_original": "Избыточные резервы Tether сократились на фоне падения крипторынка",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.277742+00:00",
+      "collected_at": "2026-12-10T14:05:40.660801+00:00",
       "effective_weight": 1.04,
       "title_original": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
       "cross_check": 2
-    },
-    {
-      "title": "Ripple (XRP) Price Predictions for this Week (December 10th)",
-      "url": "https://cryptopotato.com/ripple-xrp-price-predictions-for-this-week-december-10th/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-10T09:46:20+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T13:05:39.787561+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ripple (XRP) Price Predictions for this Week (December 10th)",
-      "cross_check": 1
     }
   ]
 }
