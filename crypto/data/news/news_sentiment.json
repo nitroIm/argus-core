@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T08:06:03.114800+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.395,
+  "generated_at": "2026-12-10T09:05:40.381753+00:00",
+  "total_news": 105,
+  "avg_sentiment": -0.331,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 10,
+  "bullish_count": 11,
   "bearish_count": 30,
-  "neutral_count": 66,
+  "neutral_count": 64,
   "fake_count": 0,
   "cross_confirmed": 12,
   "by_source": {
@@ -31,7 +31,7 @@
     },
     "CryptoPotato": {
       "total": 28,
-      "bull": 2,
+      "bull": 3,
       "bear": 9
     },
     "Bitcoinist": {
@@ -40,12 +40,29 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 10,
+      "total": 9,
       "bull": 0,
       "bear": 0
     }
   },
   "top_bullish": [
+    {
+      "title": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
+      "url": "https://cryptopotato.com/bitcoin-whales-accumulate-ahead-of-the-us-cpi-report-do-they-know-something-we-dont/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-10T08:35:01+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T09:05:39.270891+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Whales Accumulate Ahead of the US CPI Report: Do They Know Something We Don’t?",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
       "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,26 +75,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:05:38.134251+00:00",
+      "collected_at": "2026-12-10T09:05:38.789637+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "cross_check": 1
-    },
-    {
-      "title": "New Senate Bill Seeks to Limit Institutional Influence Over Bitcoin Hard Forks",
-      "url": "https://news.bitcoin.com/regulation-and-legal/new-senate-bill-seeks-to-limit-institutional-influence-over-bitcoin-hard-forks/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-10T03:00:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:01.984760+00:00",
-      "effective_weight": 1.0,
-      "title_original": "New Senate Bill Seeks to Limit Institutional Influence Over Bitcoin Hard Forks",
       "cross_check": 1
     },
     {
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:01.829977+00:00",
+      "collected_at": "2026-12-10T09:05:38.873200+00:00",
       "effective_weight": 0.88,
       "title_original": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
       "cross_check": 3
@@ -109,27 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:01.830210+00:00",
+      "collected_at": "2026-12-10T09:05:38.873357+00:00",
       "effective_weight": 0.88,
       "title_original": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
       "cross_check": 2
     },
     {
-      "title": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
-      "url": "https://news.bitcoin.com/technology/ethereum-foundation-enters-cryptographic-war-mode-with-2027-upgrade-target/",
+      "title": "New Senate Bill Seeks to Limit Institutional Influence Over Bitcoin Hard Forks",
+      "url": "https://news.bitcoin.com/regulation-and-legal/new-senate-bill-seeks-to-limit-institutional-influence-over-bitcoin-hard-forks/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-09T21:55:00+00:00",
+      "pub_date": "2026-12-10T03:00:00+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:01.985074+00:00",
+      "collected_at": "2026-12-10T09:05:39.068758+00:00",
       "effective_weight": 0.8,
-      "title_original": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
-      "cross_check": 3
+      "title_original": "New Senate Bill Seeks to Limit Institutional Influence Over Bitcoin Hard Forks",
+      "cross_check": 1
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:05:38.133944+00:00",
+      "collected_at": "2026-12-10T09:05:38.789377+00:00",
       "effective_weight": 1.04,
       "title_original": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
       "cross_check": 2
@@ -162,7 +162,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:05:38.134379+00:00",
+      "collected_at": "2026-12-10T09:05:38.789742+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s realized price fell for a month before crash to $40.8K",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:02.072737+00:00",
+      "collected_at": "2026-12-10T09:05:39.186821+00:00",
       "effective_weight": 1.0,
       "title_original": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 3.3,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:01.830666+00:00",
+      "collected_at": "2026-12-10T09:05:38.873654+00:00",
       "effective_weight": 0.88,
       "title_original": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T08:06:01.830817+00:00",
+      "collected_at": "2026-12-10T09:05:38.873754+00:00",
       "effective_weight": 0.88,
       "title_original": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
       "cross_check": 1
