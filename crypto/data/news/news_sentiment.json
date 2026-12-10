@@ -1,18 +1,23 @@
 {
-  "generated_at": "2026-12-10T07:07:07.491673+00:00",
-  "total_news": 81,
-  "avg_sentiment": -0.432,
+  "generated_at": "2026-12-10T08:06:03.114800+00:00",
+  "total_news": 106,
+  "avg_sentiment": -0.395,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 7,
-  "bearish_count": 23,
-  "neutral_count": 51,
+  "bullish_count": 10,
+  "bearish_count": 30,
+  "neutral_count": 66,
   "fake_count": 0,
-  "cross_confirmed": 4,
+  "cross_confirmed": 12,
   "by_source": {
     "Cointelegraph": {
       "total": 19,
       "bull": 2,
       "bear": 3
+    },
+    "Decrypt": {
+      "total": 25,
+      "bull": 3,
+      "bear": 8
     },
     "Bitcoin.com": {
       "total": 9,
@@ -27,7 +32,7 @@
     "CryptoPotato": {
       "total": 28,
       "bull": 2,
-      "bear": 10
+      "bear": 9
     },
     "Bitcoinist": {
       "total": 6,
@@ -53,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:05:39.621248+00:00",
+      "collected_at": "2026-12-10T08:05:38.134251+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
       "cross_check": 1
@@ -70,10 +75,44 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:07:06.026859+00:00",
+      "collected_at": "2026-12-10T08:06:01.984760+00:00",
       "effective_weight": 1.0,
       "title_original": "New Senate Bill Seeks to Limit Institutional Influence Over Bitcoin Hard Forks",
       "cross_check": 1
+    },
+    {
+      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-09T20:46:04+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T08:06:01.829977+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+      "cross_check": 3
+    },
+    {
+      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-09T19:10:07+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T08:06:01.830210+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+      "cross_check": 2
     },
     {
       "title": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
@@ -87,44 +126,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:07:06.027110+00:00",
+      "collected_at": "2026-12-10T08:06:01.985074+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
-      "cross_check": 2
-    },
-    {
-      "title": "Bitcoin (BTC) Reclaims $48K Ahead of FOMC Meeting, Ethena (ENA) Soars 15% Daily: Market Watch",
-      "url": "https://cryptopotato.com/bitcoin-btc-reclaims-48k-ahead-of-fomc-meeting-ethena-ena-soars-15-daily-market-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-09T10:27:42+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:07:06.275744+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin (BTC) Reclaims $48K Ahead of FOMC Meeting, Ethena (ENA) Soars 15% Daily: Market Watch",
-      "cross_check": 2
-    },
-    {
-      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-09T05:44:07+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:05:39.621549+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-      "cross_check": 1
+      "cross_check": 3
     }
   ],
   "top_bearish": [
@@ -140,10 +145,10 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:05:39.620945+00:00",
+      "collected_at": "2026-12-10T08:05:38.133944+00:00",
       "effective_weight": 1.04,
       "title_original": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "cross_check": 1
+      "cross_check": 2
     },
     {
       "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
@@ -157,26 +162,9 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:05:39.621374+00:00",
+      "collected_at": "2026-12-10T08:05:38.134379+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "cross_check": 1
-    },
-    {
-      "title": "Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme",
-      "url": "https://news.bitcoin.com/regulation-and-legal/crypto-and-binary-fraud-kingpin-faces-20-years-in-prison-over-62-million-scam/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-10T01:55:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:07:06.026925+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Crypto and Options Fraud Kingpin Faces 20 Years in Prison Over $62 Million Scheme",
       "cross_check": 1
     },
     {
@@ -191,26 +179,43 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:07:06.150920+00:00",
+      "collected_at": "2026-12-10T08:06:02.072737+00:00",
       "effective_weight": 1.0,
       "title_original": "Fluid’s $29.6 million USDC vault had just one cent available for instant withdrawals",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases",
-      "url": "https://cryptoslate.com/bitcoin-held-at-us-brokers-could-get-stronger-legal-protections-in-bankruptcy-cases/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "source": "Decrypt",
+      "source_weight": 1.1,
       "lang": "en",
-      "pub_date": "2026-12-10T01:10:08+00:00",
+      "pub_date": "2026-12-09T13:23:41+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 1.0,
+      "bear_weight": 3.3,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-10T07:07:06.151053+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin held at US brokers could get stronger legal protections in bankruptcy cases",
+      "collected_at": "2026-12-10T08:06:01.830666+00:00",
+      "effective_weight": 0.88,
+      "title_original": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "cross_check": 1
+    },
+    {
+      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+      "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-09T12:06:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-10T08:06:01.830817+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
       "cross_check": 1
     }
   ]
