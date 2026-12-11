@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T12:05:37.833877+00:00",
-  "total_news": 100,
-  "avg_sentiment": -0.496,
+  "generated_at": "2026-12-11T13:05:40.236519+00:00",
+  "total_news": 98,
+  "avg_sentiment": -0.35,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 10,
-  "bearish_count": 26,
-  "neutral_count": 64,
+  "bullish_count": 11,
+  "bearish_count": 24,
+  "neutral_count": 63,
   "fake_count": 0,
-  "cross_confirmed": 10,
+  "cross_confirmed": 8,
   "by_source": {
     "Cointelegraph": {
       "total": 21,
@@ -15,7 +15,7 @@
       "bear": 6
     },
     "Decrypt": {
-      "total": 22,
+      "total": 21,
       "bull": 3,
       "bear": 7
     },
@@ -36,16 +36,50 @@
     },
     "Bitcoinist": {
       "total": 8,
-      "bull": 1,
-      "bear": 2
+      "bull": 2,
+      "bear": 1
     },
     "ForkLog": {
-      "total": 12,
+      "total": 11,
       "bull": 1,
-      "bear": 3
+      "bear": 2
     }
   },
   "top_bullish": [
+    {
+      "title": "Bitcoin Is Breaking All the Wrong Records: Bottom Signal or More Pain Ahead?",
+      "url": "https://cryptopotato.com/bitcoin-is-breaking-all-the-wrong-records-bottom-signal-or-more-pain-ahead/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-11T12:51:24+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-11T13:05:39.316669+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Is Breaking All the Wrong Records: Bottom Signal or More Pain Ahead?",
+      "cross_check": 2
+    },
+    {
+      "title": "Bitcoin ETFs Recover 18% of Their 95,000 BTC Holdings Decline",
+      "url": "https://bitcoinist.com/bitcoin-etfs-17000-btc-recovery/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-11T12:40:15+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-11T13:05:39.414269+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Bitcoin ETFs Recover 18% of Their 95,000 BTC Holdings Decline",
+      "cross_check": 1
+    },
     {
       "title": "Goldman Sachs отказался от запуска доходного биткоин-ETF",
       "url": "https://forklog.com/goldman-sachs-otkazalsya-ot-zapuska-dohodnogo-bitkoin-etf",
@@ -58,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:37.778446+00:00",
+      "collected_at": "2026-12-11T13:05:40.170391+00:00",
       "effective_weight": 1.2,
       "title_original": "Goldman Sachs отказался от запуска доходного биткоин-ETF",
       "cross_check": 1
@@ -75,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.415175+00:00",
+      "collected_at": "2026-12-11T13:05:38.825080+00:00",
       "effective_weight": 1.04,
       "title_original": "Ledger users urged to update devices over Bitcoin Taproot flaw",
       "cross_check": 3
@@ -92,64 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.415232+00:00",
+      "collected_at": "2026-12-11T13:05:38.825183+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "cross_check": 4
-    },
-    {
-      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-      "url": "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-10T11:11:15+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.415735+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
-      "cross_check": 1
-    },
-    {
-      "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-09T20:46:04+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.468366+00:00",
-      "effective_weight": 0.55,
-      "title_original": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
-      "cross_check": 2
+      "cross_check": 3
     }
   ],
   "top_bearish": [
-    {
-      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-11T11:35:15+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.8,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.467998+00:00",
-      "effective_weight": 1.65,
-      "title_original": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "cross_check": 1
-    },
     {
       "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
       "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.414930+00:00",
+      "collected_at": "2026-12-11T13:05:38.824596+00:00",
       "effective_weight": 1.3,
       "title_original": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
       "cross_check": 1
@@ -179,7 +162,7 @@
       "bear_weight": 4.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:36.415030+00:00",
+      "collected_at": "2026-12-11T13:05:38.824786+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin extends losses as AI financing fears hit Asian stocks",
       "cross_check": 1
@@ -196,26 +179,43 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:37.778503+00:00",
+      "collected_at": "2026-12-11T13:05:40.170446+00:00",
       "effective_weight": 1.2,
       "title_original": "Объем ликвидаций биткоин-лонгов за квартал достиг почти $10 млрд",
       "cross_check": 1
     },
     {
-      "title": "Хакеры взломали Nestle и потребовали $80 млн в биткоине или Monero",
-      "url": "https://forklog.com/news/hakery-vzlomali-nestle-i-potrebovali-80-mln-v-bitkoine-ili-monero",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-11T07:03:21+00:00",
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-11T11:35:15+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
+      "bear_weight": 1.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-11T12:05:37.778557+00:00",
-      "effective_weight": 1.2,
-      "title_original": "Хакеры взломали Nestle и потребовали $80 млн в биткоине или Monero",
+      "collected_at": "2026-12-11T13:05:38.902156+00:00",
+      "effective_weight": 1.1,
+      "title_original": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "cross_check": 1
+    },
+    {
+      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+      "url": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-10T17:30:39+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-11T13:05:38.825649+00:00",
+      "effective_weight": 1.04,
+      "title_original": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
       "cross_check": 1
     }
   ]
