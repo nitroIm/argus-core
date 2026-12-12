@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T08:05:37.956354+00:00",
+  "generated_at": "2026-12-12T09:05:37.306109+00:00",
   "total_news": 100,
-  "avg_sentiment": -0.143,
+  "avg_sentiment": -0.129,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 17,
-  "bearish_count": 24,
-  "neutral_count": 59,
+  "bullish_count": 18,
+  "bearish_count": 25,
+  "neutral_count": 57,
   "fake_count": 0,
   "cross_confirmed": 10,
   "by_source": {
@@ -26,13 +26,13 @@
     },
     "CryptoSlate": {
       "total": 8,
-      "bull": 3,
+      "bull": 4,
       "bear": 0
     },
     "CryptoPotato": {
       "total": 24,
       "bull": 4,
-      "bear": 7
+      "bear": 8
     },
     "Bitcoinist": {
       "total": 8,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
+      "url": "https://cryptoslate.com/bitcoin-99000-btc-exchange-inflows-etf-outflows-buyers/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T08:30:52+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-12T09:05:36.201781+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
+      "cross_check": 1
+    },
+    {
       "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,27 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.737128+00:00",
+      "collected_at": "2026-12-12T09:05:35.784583+00:00",
       "effective_weight": 1.04,
       "title_original": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "cross_check": 2
-    },
-    {
-      "title": "Goldman Sachs отказался от запуска доходного биткоин-ETF",
-      "url": "https://forklog.com/goldman-sachs-otkazalsya-ot-zapuska-dohodnogo-bitkoin-etf",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-11T08:40:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:37.909457+00:00",
-      "effective_weight": 0.96,
-      "title_original": "Goldman Sachs отказался от запуска доходного биткоин-ETF",
-      "cross_check": 1
     },
     {
       "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.976072+00:00",
+      "collected_at": "2026-12-12T09:05:36.201916+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP borrowing costs could rise even if demand for new loans stops growing",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.976157+00:00",
+      "collected_at": "2026-12-12T09:05:36.202021+00:00",
       "effective_weight": 0.8,
       "title_original": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.976237+00:00",
+      "collected_at": "2026-12-12T09:05:36.202102+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin ETFs were built to track its price but could end up shaping its future",
       "cross_check": 1
@@ -134,20 +134,20 @@
   ],
   "top_bearish": [
     {
-      "title": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
-      "url": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
+      "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
+      "url": "https://cryptopotato.com/retail-is-buying-the-bitcoin-crash-but-the-ftx-bottom-saw-three-times-the-rush/",
       "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-12T07:15:55+00:00",
+      "pub_date": "2026-12-12T08:36:20+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
+      "bear_weight": 2.0,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:37.046914+00:00",
+      "collected_at": "2026-12-12T09:05:36.275115+00:00",
       "effective_weight": 1.5,
-      "title_original": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
+      "title_original": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
       "cross_check": 1
     },
     {
@@ -162,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.737040+00:00",
+      "collected_at": "2026-12-12T09:05:35.784496+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmaker moves to block CFTC’s prediction market framework",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.737244+00:00",
+      "collected_at": "2026-12-12T09:05:35.784699+00:00",
       "effective_weight": 1.04,
       "title_original": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
       "cross_check": 1
@@ -196,27 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.912380+00:00",
+      "collected_at": "2026-12-12T09:05:36.077090+00:00",
       "effective_weight": 1.0,
       "title_original": "Coinbase Scores Major Legal Victory as Washington Judge Rejects $4M Staking Fine",
       "cross_check": 3
     },
     {
-      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "source": "Decrypt",
-      "source_weight": 1.1,
+      "title": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
+      "url": "https://cryptopotato.com/what-would-happen-to-bitcoin-if-satoshis-1-million-btc-were-stolen-and-dumped/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-11T11:35:15+00:00",
+      "pub_date": "2026-12-12T07:15:55+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.8,
-      "freshness": 0.8,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T08:05:36.777399+00:00",
-      "effective_weight": 0.88,
-      "title_original": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "cross_check": 2
+      "collected_at": "2026-12-12T09:05:36.275171+00:00",
+      "effective_weight": 1.0,
+      "title_original": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
+      "cross_check": 1
     }
   ]
 }
