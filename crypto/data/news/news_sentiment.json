@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T10:05:36.431560+00:00",
+  "generated_at": "2026-12-12T11:05:43.546546+00:00",
   "total_news": 99,
-  "avg_sentiment": -0.15,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
+  "avg_sentiment": -0.158,
+  "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 19,
   "bearish_count": 26,
   "neutral_count": 54,
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
-      "url": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T09:21:13+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.494606+00:00",
-      "effective_weight": 1.5,
-      "title_original": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
-      "cross_check": 2
-    },
-    {
       "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.135564+00:00",
+      "collected_at": "2026-12-12T11:05:42.198315+00:00",
       "effective_weight": 1.04,
       "title_original": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "cross_check": 1
@@ -92,10 +75,27 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.400476+00:00",
+      "collected_at": "2026-12-12T11:05:42.503432+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin holders sent 99,000 BTC to exchanges as ETFs bled billions, so who was buying?",
       "cross_check": 1
+    },
+    {
+      "title": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
+      "url": "https://cryptopotato.com/confirmed-liar-musk-and-winklevoss-fire-back-after-bill-gates-claims-ai-can-crack-bitcoin/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T09:21:13+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-12T11:05:42.600500+00:00",
+      "effective_weight": 1.0,
+      "title_original": "“Confirmed Liar”: Musk and Winklevoss Fire Back After Bill Gates Claims AI Can Crack Bitcoin",
+      "cross_check": 2
     },
     {
       "title": "XRP borrowing costs could rise even if demand for new loans stops growing",
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.400691+00:00",
+      "collected_at": "2026-12-12T11:05:42.503605+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP borrowing costs could rise even if demand for new loans stops growing",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.400827+00:00",
+      "collected_at": "2026-12-12T11:05:42.503715+00:00",
       "effective_weight": 0.8,
       "title_original": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
       "cross_check": 1
@@ -143,10 +143,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 2.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.135264+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-12T11:05:42.198095+00:00",
+      "effective_weight": 1.3,
       "title_original": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "cross_check": 1
     },
@@ -162,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.135424+00:00",
+      "collected_at": "2026-12-12T11:05:42.198215+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmaker moves to block CFTC’s prediction market framework",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.318276+00:00",
+      "collected_at": "2026-12-12T11:05:42.408776+00:00",
       "effective_weight": 1.0,
       "title_original": "Coinbase Scores Major Legal Victory as Washington Judge Rejects $4M Staking Fine",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.494686+00:00",
+      "collected_at": "2026-12-12T11:05:42.600561+00:00",
       "effective_weight": 1.0,
       "title_original": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T10:05:35.494769+00:00",
+      "collected_at": "2026-12-12T11:05:42.600623+00:00",
       "effective_weight": 1.0,
       "title_original": "What Would Happen to Bitcoin If Satoshi’s 1 Million BTC Were Stolen and Dumped?",
       "cross_check": 1
