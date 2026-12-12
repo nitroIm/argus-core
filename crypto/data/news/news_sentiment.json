@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T05:05:35.945262+00:00",
+  "generated_at": "2026-12-12T06:05:37.359621+00:00",
   "total_news": 101,
-  "avg_sentiment": -0.103,
+  "avg_sentiment": -0.149,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 18,
+  "bullish_count": 17,
   "bearish_count": 24,
-  "neutral_count": 59,
+  "neutral_count": 60,
   "fake_count": 0,
   "cross_confirmed": 8,
   "by_source": {
@@ -21,7 +21,7 @@
     },
     "Bitcoin.com": {
       "total": 8,
-      "bull": 2,
+      "bull": 1,
       "bear": 3
     },
     "CryptoSlate": {
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.676196+00:00",
+      "collected_at": "2026-12-12T06:05:35.332741+00:00",
       "effective_weight": 1.04,
       "title_original": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.954200+00:00",
+      "collected_at": "2026-12-12T06:05:35.700546+00:00",
       "effective_weight": 1.0,
       "title_original": "XRP borrowing costs could rise even if demand for new loans stops growing",
       "cross_check": 1
@@ -92,26 +92,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:35.889665+00:00",
+      "collected_at": "2026-12-12T06:05:37.317219+00:00",
       "effective_weight": 0.96,
       "title_original": "Goldman Sachs отказался от запуска доходного биткоин-ETF",
-      "cross_check": 1
-    },
-    {
-      "title": "No Investment Fund Has Beaten Holding Bitcoin in 13 Years, Says OKX CEO",
-      "url": "https://news.bitcoin.com/opinion-and-analysis/no-investment-fund-beaten-holding-bitcoin-13-years-okx-ceo/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-11T16:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.871268+00:00",
-      "effective_weight": 0.8,
-      "title_original": "No Investment Fund Has Beaten Holding Bitcoin in 13 Years, Says OKX CEO",
       "cross_check": 1
     },
     {
@@ -126,9 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.954306+00:00",
+      "collected_at": "2026-12-12T06:05:35.700636+00:00",
       "effective_weight": 0.8,
       "title_original": "90 million Americans could gain a new route to Bitcoin through their retirement savings",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin ETFs were built to track its price but could end up shaping its future",
+      "url": "https://cryptoslate.com/bitcoin-etfs-were-built-to-track-its-price-but-could-end-up-shaping-its-future/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-11T17:00:01+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-12T06:05:35.700710+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin ETFs were built to track its price but could end up shaping its future",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.676084+00:00",
+      "collected_at": "2026-12-12T06:05:35.332657+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmaker moves to block CFTC’s prediction market framework",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.676343+00:00",
+      "collected_at": "2026-12-12T06:05:35.332852+00:00",
       "effective_weight": 1.04,
       "title_original": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 4.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.676447+00:00",
+      "collected_at": "2026-12-12T06:05:35.332931+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin extends losses as AI financing fears hit Asian stocks",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:34.870946+00:00",
+      "collected_at": "2026-12-12T06:05:35.597442+00:00",
       "effective_weight": 1.0,
       "title_original": "Baltimore Sues Bitcoin ATM Operators Bitstop and Express BTM Over Alleged Scam Profits",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T05:05:35.889714+00:00",
+      "collected_at": "2026-12-12T06:05:37.317258+00:00",
       "effective_weight": 0.96,
       "title_original": "Объем ликвидаций биткоин-лонгов за квартал достиг почти $10 млрд",
       "cross_check": 1
