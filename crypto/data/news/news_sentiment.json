@@ -1,18 +1,23 @@
 {
-  "generated_at": "2026-12-12T18:07:05.789914+00:00",
-  "total_news": 82,
-  "avg_sentiment": -0.09,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 18,
-  "bearish_count": 23,
-  "neutral_count": 41,
+  "generated_at": "2026-12-12T19:05:44.370408+00:00",
+  "total_news": 102,
+  "avg_sentiment": -0.157,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 20,
+  "bearish_count": 28,
+  "neutral_count": 54,
   "fake_count": 0,
-  "cross_confirmed": 7,
+  "cross_confirmed": 9,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
       "bull": 3,
       "bear": 7
+    },
+    "Decrypt": {
+      "total": 20,
+      "bull": 3,
+      "bear": 5
     },
     "Bitcoin.com": {
       "total": 8,
@@ -20,12 +25,12 @@
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 10,
-      "bull": 5,
+      "total": 9,
+      "bull": 4,
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 23,
+      "total": 24,
       "bull": 6,
       "bear": 7
     },
@@ -42,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
-      "url": "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T17:29:47+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:04.669111+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
-      "cross_check": 2
-    },
-    {
       "title": "Доходность биткоин-майнинга упала до рекордного минимума",
       "url": "https://forklog.com/dohodnost-bitkoin-majninga-upala-do-rekordnogo-minimuma",
       "source": "ForkLog",
@@ -70,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:05.751866+00:00",
+      "collected_at": "2026-12-12T19:05:44.317152+00:00",
       "effective_weight": 1.2,
       "title_original": "Доходность биткоин-майнинга упала до рекордного минимума",
       "cross_check": 1
@@ -87,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:04.545913+00:00",
+      "collected_at": "2026-12-12T19:05:43.030817+00:00",
       "effective_weight": 1.0,
       "title_original": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
       "cross_check": 1
@@ -104,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:04.545965+00:00",
+      "collected_at": "2026-12-12T19:05:43.030862+00:00",
       "effective_weight": 1.0,
       "title_original": "EchoTrade Completed 200 Token Launches in 2026: Numbers and Growth Report",
       "cross_check": 1
@@ -121,10 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:04.546021+00:00",
+      "collected_at": "2026-12-12T19:05:43.030915+00:00",
       "effective_weight": 1.0,
       "title_original": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
       "cross_check": 1
+    },
+    {
+      "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
+      "url": "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T17:29:47+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-12T19:05:43.130360+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
+      "cross_check": 2
     }
   ],
   "top_bearish": [
@@ -140,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:05:38.045681+00:00",
+      "collected_at": "2026-12-12T19:05:42.698567+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "cross_check": 1
@@ -157,7 +162,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:05:38.045751+00:00",
+      "collected_at": "2026-12-12T19:05:42.698625+00:00",
       "effective_weight": 1.04,
       "title_original": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "cross_check": 1
@@ -174,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:05:38.045806+00:00",
+      "collected_at": "2026-12-12T19:05:42.698686+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmaker moves to block CFTC’s prediction market framework",
       "cross_check": 1
@@ -191,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:04.435755+00:00",
+      "collected_at": "2026-12-12T19:05:42.963164+00:00",
       "effective_weight": 1.0,
       "title_original": "Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit",
       "cross_check": 1
@@ -208,7 +213,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T18:07:04.435915+00:00",
+      "collected_at": "2026-12-12T19:05:42.963306+00:00",
       "effective_weight": 0.8,
       "title_original": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
       "cross_check": 1
