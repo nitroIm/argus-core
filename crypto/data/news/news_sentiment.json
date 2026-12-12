@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T20:05:36.731452+00:00",
+  "generated_at": "2026-12-12T21:05:42.688179+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.115,
+  "avg_sentiment": -0.107,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 21,
+  "bullish_count": 22,
   "bearish_count": 28,
-  "neutral_count": 53,
+  "neutral_count": 52,
   "fake_count": 0,
-  "cross_confirmed": 9,
+  "cross_confirmed": 6,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -26,7 +26,7 @@
     },
     "CryptoSlate": {
       "total": 9,
-      "bull": 4,
+      "bull": 5,
       "bear": 2
     },
     "CryptoPotato": {
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+      "url": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T20:10:50+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-12T21:05:41.629988+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+      "cross_check": 1
+    },
+    {
       "title": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
       "url": "https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/",
       "source": "Bitcoin.com",
@@ -56,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.623598+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-12T21:05:41.557991+00:00",
+      "effective_weight": 1.0,
       "title_original": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
       "cross_check": 1
     },
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.705860+00:00",
+      "collected_at": "2026-12-12T21:05:41.630120+00:00",
       "effective_weight": 1.0,
       "title_original": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
       "cross_check": 1
@@ -92,26 +109,9 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.705930+00:00",
+      "collected_at": "2026-12-12T21:05:41.630181+00:00",
       "effective_weight": 1.0,
       "title_original": "EchoTrade Completed 200 Token Launches in 2026: Numbers and Growth Report",
-      "cross_check": 1
-    },
-    {
-      "title": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
-      "url": "https://cryptoslate.com/two-bitcoin-lightning-updates-fix-flaws-that-could-put-pending-payments-at-risk-of-theft/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T14:30:29+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 0.8,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.706005+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Two Bitcoin Lightning updates fix flaws that could put pending payments at risk of theft",
       "cross_check": 1
     },
     {
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.789262+00:00",
+      "collected_at": "2026-12-12T21:05:41.743191+00:00",
       "effective_weight": 1.0,
       "title_original": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
+      "url": "https://news.bitcoin.com/mining/bitcoins-mining-difficulty-drops-7-18-as-miners-fight-for-survival/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T20:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-12T21:05:41.557924+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
+      "cross_check": 1
+    },
     {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.326779+00:00",
+      "collected_at": "2026-12-12T21:05:41.303360+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.326870+00:00",
+      "collected_at": "2026-12-12T21:05:41.303437+00:00",
       "effective_weight": 1.04,
       "title_original": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.326943+00:00",
+      "collected_at": "2026-12-12T21:05:41.303498+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmaker moves to block CFTC’s prediction market framework",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.623741+00:00",
+      "collected_at": "2026-12-12T21:05:41.558108+00:00",
       "effective_weight": 1.0,
       "title_original": "Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit",
-      "cross_check": 1
-    },
-    {
-      "title": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
-      "url": "https://news.bitcoin.com/crypto-news/trump-media-150-btc-binance-deposit-wallet-down-39-percent/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T12:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.7,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-12T20:05:35.623945+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Trump Media Sends Another 150 BTC to Binance as Its Wallet Shrinks by 39%",
       "cross_check": 1
     }
   ]
