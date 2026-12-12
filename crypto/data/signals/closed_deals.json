@@ -3752,5 +3752,19 @@
       "ema",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 46810.06,
+    "exit": 47231.139285714286,
+    "pnl_pct": 0.7,
+    "pnl_usd": 0.35,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "swing",
+    "close_time": "2026-12-12T00:46:53.127523+00:00",
+    "balance_after": 101.08,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
