@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T03:05:33.725382+00:00",
+  "generated_at": "2026-12-13T04:05:47.883551+00:00",
   "total_news": 103,
-  "avg_sentiment": -0.107,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 23,
-  "bearish_count": 28,
-  "neutral_count": 52,
+  "avg_sentiment": -0.164,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 22,
+  "bearish_count": 30,
+  "neutral_count": 51,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 13,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -36,8 +36,8 @@
     },
     "Bitcoinist": {
       "total": 8,
-      "bull": 2,
-      "bear": 4
+      "bull": 1,
+      "bear": 6
     },
     "ForkLog": {
       "total": 11,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.731282+00:00",
+      "collected_at": "2026-12-13T04:05:46.670662+00:00",
       "effective_weight": 1.0,
       "title_original": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:33.684902+00:00",
+      "collected_at": "2026-12-13T04:05:47.829007+00:00",
       "effective_weight": 0.96,
       "title_original": "Доходность биткоин-майнинга упала до рекордного минимума",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.655819+00:00",
+      "collected_at": "2026-12-13T04:05:46.621262+00:00",
       "effective_weight": 0.8,
       "title_original": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.731434+00:00",
+      "collected_at": "2026-12-13T04:05:46.670820+00:00",
       "effective_weight": 0.8,
       "title_original": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.731512+00:00",
+      "collected_at": "2026-12-13T04:05:46.670907+00:00",
       "effective_weight": 0.8,
       "title_original": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
       "cross_check": 1
@@ -134,20 +134,37 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
-      "url": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
+      "title": "Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?",
+      "url": "https://bitcoinist.com/bitcoin-long-liquidations-q4-2026/",
       "source": "Bitcoinist",
       "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-13T02:25:52+00:00",
+      "pub_date": "2026-12-13T03:58:13+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-13T04:05:46.791127+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Bitcoin Long Liquidations Near $10 Billion. How Much Worse Can It Get?",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
+      "url": "https://bitcoinist.com/bitcoin-spot-demand-500000-btc-price-recovery/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-13T03:37:13+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
       "freshness": 1.5,
       "fake_score": 0.1,
-      "collected_at": "2026-12-13T03:05:32.933070+00:00",
+      "collected_at": "2026-12-13T04:05:46.791175+00:00",
       "effective_weight": 1.215,
-      "title_original": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
+      "title_original": "Bitcoin Spot Demand Hits 500,000 BTC. Why Is Price Still Below $50K?",
       "cross_check": 3
     },
     {
@@ -162,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.406353+00:00",
+      "collected_at": "2026-12-13T04:05:46.475928+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "cross_check": 1
@@ -179,44 +196,27 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.406405+00:00",
+      "collected_at": "2026-12-13T04:05:46.475985+00:00",
       "effective_weight": 1.04,
       "title_original": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "cross_check": 1
     },
     {
-      "title": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
-      "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T21:10:11+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-13T03:05:32.731386+00:00",
-      "effective_weight": 1.0,
-      "title_original": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
-      "cross_check": 3
-    },
-    {
-      "title": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
-      "url": "https://bitcoinist.com/bitcoin-short-liquidations-binance/",
+      "title": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
+      "url": "https://bitcoinist.com/bitcoin-leverage-ratio-binance-four-year-low/",
       "source": "Bitcoinist",
       "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-13T01:48:42+00:00",
+      "pub_date": "2026-12-13T02:25:52+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
+      "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-13T03:05:32.933113+00:00",
+      "collected_at": "2026-12-13T04:05:46.791220+00:00",
       "effective_weight": 0.81,
-      "title_original": "Bitcoin Bears Take a Hit: Nearly 8,000 BTC in Shorts Liquidated on Binance",
-      "cross_check": 1
+      "title_original": "Bitcoin Leverage Ratio on Binance Hits 4 Year Low: Is the Worst Over?",
+      "cross_check": 3
     }
   ]
 }
