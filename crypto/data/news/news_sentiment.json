@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T12:05:38.224385+00:00",
-  "total_news": 105,
-  "avg_sentiment": -0.101,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 23,
-  "bearish_count": 29,
-  "neutral_count": 53,
+  "generated_at": "2026-12-13T13:05:38.687912+00:00",
+  "total_news": 104,
+  "avg_sentiment": -0.173,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 22,
+  "bearish_count": 30,
+  "neutral_count": 52,
   "fake_count": 0,
   "cross_confirmed": 8,
   "by_source": {
     "Cointelegraph": {
-      "total": 21,
+      "total": 20,
       "bull": 3,
       "bear": 8
     },
@@ -21,8 +21,8 @@
     },
     "Bitcoin.com": {
       "total": 9,
-      "bull": 2,
-      "bear": 1
+      "bull": 1,
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 9,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:37.350459+00:00",
+      "collected_at": "2026-12-13T13:05:37.338228+00:00",
       "effective_weight": 1.0,
       "title_original": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:38.162322+00:00",
+      "collected_at": "2026-12-13T13:05:38.628706+00:00",
       "effective_weight": 0.96,
       "title_original": "Доходность биткоин-майнинга упала до рекордного минимума",
       "cross_check": 1
@@ -92,26 +92,9 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-13T12:05:37.431363+00:00",
+      "collected_at": "2026-12-13T13:05:37.415953+00:00",
       "effective_weight": 0.81,
       "title_original": "Crypto Security Experts Fight Back Against Anthropic’s AI Restrictions",
-      "cross_check": 1
-    },
-    {
-      "title": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
-      "url": "https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T19:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:37.151291+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
       "cross_check": 1
     },
     {
@@ -126,13 +109,47 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:37.234398+00:00",
+      "collected_at": "2026-12-13T13:05:37.242921+00:00",
       "effective_weight": 0.8,
       "title_original": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
+      "cross_check": 1
+    },
+    {
+      "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+      "url": "https://cryptoslate.com/hype-hashdex-franklin-crypto-etf/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T20:10:50+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-13T13:05:37.243096+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitwise CEO Predicts RWA Tokenization Will Flip in Late 2027",
+      "url": "https://news.bitcoin.com/crypto-news/bitwise-ceo-predicts-rwa-tokenization-will-flip-in-late-2027/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-13T12:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-13T13:05:37.156780+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitwise CEO Predicts RWA Tokenization Will Flip in Late 2027",
+      "cross_check": 1
+    },
     {
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:36.847047+00:00",
+      "collected_at": "2026-12-13T13:05:36.892672+00:00",
       "effective_weight": 1.3,
       "title_original": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:38.162178+00:00",
+      "collected_at": "2026-12-13T13:05:38.628553+00:00",
       "effective_weight": 1.2,
       "title_original": "Биткоин-разработчик предупредил о риске взлома приватных ключей уже в 2027 году",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:37.151239+00:00",
+      "collected_at": "2026-12-13T13:05:37.157200+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
       "cross_check": 2
@@ -196,27 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:37.234515+00:00",
+      "collected_at": "2026-12-13T13:05:37.243036+00:00",
       "effective_weight": 0.8,
       "title_original": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
       "cross_check": 2
-    },
-    {
-      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-12T12:02:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-13T12:05:36.847166+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-      "cross_check": 1
     }
   ]
 }
