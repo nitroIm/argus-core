@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T00:05:35.744211+00:00",
-  "total_news": 102,
-  "avg_sentiment": -0.063,
+  "generated_at": "2026-12-13T01:05:53.756189+00:00",
+  "total_news": 103,
+  "avg_sentiment": -0.078,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 23,
   "bearish_count": 27,
-  "neutral_count": 52,
+  "neutral_count": 53,
   "fake_count": 0,
   "cross_confirmed": 9,
   "by_source": {
@@ -20,7 +20,7 @@
       "bear": 5
     },
     "Bitcoin.com": {
-      "total": 8,
+      "total": 9,
       "bull": 2,
       "bear": 3
     },
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-      "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-12T23:10:21+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.749450+00:00",
-      "effective_weight": 1.5,
-      "title_original": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
-      "cross_check": 1
-    },
-    {
       "title": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
       "url": "https://news.bitcoin.com/crypto-news/muneeb-ali-warns-scientists-wont-share-crypto-flaws-with-btc/",
       "source": "Bitcoin.com",
@@ -75,9 +58,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.682038+00:00",
+      "collected_at": "2026-12-13T01:05:52.429056+00:00",
       "effective_weight": 1.0,
       "title_original": "Muneeb Ali Warns Scientists Won’t Share Crypto Flaws With BTC",
+      "cross_check": 1
+    },
+    {
+      "title": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
+      "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T23:10:21+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-13T01:05:52.469160+00:00",
+      "effective_weight": 1.0,
+      "title_original": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
       "cross_check": 1
     },
     {
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.749600+00:00",
+      "collected_at": "2026-12-13T01:05:52.469320+00:00",
       "effective_weight": 1.0,
       "title_original": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:35.700848+00:00",
+      "collected_at": "2026-12-13T01:05:53.701824+00:00",
       "effective_weight": 0.96,
       "title_original": "Доходность биткоин-майнинга упала до рекордного минимума",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.749693+00:00",
+      "collected_at": "2026-12-13T01:05:52.469411+00:00",
       "effective_weight": 0.8,
       "title_original": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
       "cross_check": 1
@@ -145,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.397482+00:00",
+      "collected_at": "2026-12-13T01:05:52.225981+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.397536+00:00",
+      "collected_at": "2026-12-13T01:05:52.226039+00:00",
       "effective_weight": 1.04,
       "title_original": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.681994+00:00",
+      "collected_at": "2026-12-13T01:05:52.429009+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Mining Difficulty Drops 7.18% as Miners Fight for Survival",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.749551+00:00",
+      "collected_at": "2026-12-13T01:05:52.469267+00:00",
       "effective_weight": 1.0,
       "title_original": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
       "cross_check": 3
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T00:05:34.682119+00:00",
+      "collected_at": "2026-12-13T01:05:52.429149+00:00",
       "effective_weight": 0.8,
       "title_original": "Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit",
       "cross_check": 1
