@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T14:05:44.956762+00:00",
-  "total_news": 104,
-  "avg_sentiment": -0.123,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 22,
-  "bearish_count": 29,
+  "generated_at": "2026-12-13T15:05:43.388282+00:00",
+  "total_news": 101,
+  "avg_sentiment": -0.185,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 20,
+  "bearish_count": 28,
   "neutral_count": 53,
   "fake_count": 0,
   "cross_confirmed": 8,
@@ -17,20 +17,20 @@
     "Decrypt": {
       "total": 20,
       "bull": 3,
-      "bear": 5
+      "bear": 4
     },
     "Bitcoin.com": {
       "total": 8,
-      "bull": 1,
+      "bull": 0,
       "bear": 1
     },
     "CryptoSlate": {
-      "total": 9,
-      "bull": 4,
+      "total": 8,
+      "bull": 3,
       "bear": 1
     },
     "CryptoPotato": {
-      "total": 26,
+      "total": 25,
       "bull": 7,
       "bear": 6
     },
@@ -40,46 +40,12 @@
       "bear": 5
     },
     "ForkLog": {
-      "total": 13,
+      "total": 12,
       "bull": 2,
       "bear": 3
     }
   },
   "top_bullish": [
-    {
-      "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
-      "url": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-13T08:09:41+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:44.014244+00:00",
-      "effective_weight": 1.0,
-      "title_original": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
-      "cross_check": 1
-    },
-    {
-      "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
-      "url": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-13T13:15:39+00:00",
-      "sentiment": 0.615,
-      "bull_weight": 4.2,
-      "bear_weight": 1.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.920229+00:00",
-      "effective_weight": 1.5,
-      "title_original": "How a Bitcoin ETF can record an inflow without a new market purchase",
-      "cross_check": 1
-    },
     {
       "title": "Crypto Security Experts Fight Back Against Anthropic’s AI Restrictions",
       "url": "https://bitcoinist.com/anthropic-cryptography-research-restrictions/",
@@ -92,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-13T14:05:44.114573+00:00",
+      "collected_at": "2026-12-13T15:05:42.490619+00:00",
       "effective_weight": 0.81,
       "title_original": "Crypto Security Experts Fight Back Against Anthropic’s AI Restrictions",
       "cross_check": 1
@@ -109,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.920466+00:00",
+      "collected_at": "2026-12-13T15:05:42.396710+00:00",
       "effective_weight": 0.8,
       "title_original": "US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 million",
       "cross_check": 1
@@ -126,10 +92,44 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.920671+00:00",
+      "collected_at": "2026-12-13T15:05:42.396859+00:00",
       "effective_weight": 0.8,
       "title_original": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
       "cross_check": 1
+    },
+    {
+      "title": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
+      "url": "https://cryptopotato.com/short-only-whale-adds-to-52-9m-bitcoin-short-is-btcs-price-in-trouble-again/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-13T08:09:41+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-13T15:05:42.439904+00:00",
+      "effective_weight": 0.8,
+      "title_original": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
+      "cross_check": 1
+    },
+    {
+      "title": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
+      "url": "https://cryptopotato.com/altseason-signal-hits-2-year-high-but-bitcoin-still-outperforms-most-majors/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-12T17:29:47+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-13T15:05:42.440033+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Altseason Signal Hits 2-Year High, but Bitcoin Still Outperforms Most Majors",
+      "cross_check": 3
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 2.7,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:44.879334+00:00",
+      "collected_at": "2026-12-13T15:05:43.334126+00:00",
       "effective_weight": 1.2,
       "title_original": "Биткоин-разработчик предупредил о риске взлома приватных ключей уже в 2027 году",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.495812+00:00",
+      "collected_at": "2026-12-13T15:05:42.109932+00:00",
       "effective_weight": 1.04,
       "title_original": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.829309+00:00",
+      "collected_at": "2026-12-13T15:05:42.255475+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitwise CEO Predicts RWA Tokenization Will Flip in Late 2027",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.920601+00:00",
+      "collected_at": "2026-12-13T15:05:42.396808+00:00",
       "effective_weight": 0.8,
       "title_original": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 0.8,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-13T14:05:43.495951+00:00",
+      "collected_at": "2026-12-13T15:05:42.109982+00:00",
       "effective_weight": 0.65,
       "title_original": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "cross_check": 1
