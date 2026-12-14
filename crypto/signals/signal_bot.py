@@ -1,5 +1,5 @@
 # ============================================================
-# ARGUS - SIGNAL BOT v9.7.3 (15m TP/SL Check)
+# ARGUS - SIGNAL BOT v9.7.4 (Let Profits Run)
 # Path: crypto/signals/signal_bot.py
 # ============================================================
 
@@ -12,7 +12,7 @@ import numpy as np
 import xgboost as xgb
 from hmmlearn import hmm
 
-VERSION = "9.7.3"
+VERSION = "9.7.4"
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger("crypto.signal_bot")
 
@@ -334,20 +334,19 @@ def process_mode(mode, deals, bot_info, models, df_1h, df_15m, config):
         tp2 = float(deal.get('tp2', 0))
         size_left = float(deal.get('size_left_pct', 100))
         tp1_hit = bool(deal.get('tp1_hit', False))
+        tp2_hit = bool(deal.get('tp2_hit', False))
         deal_open_time = datetime.fromisoformat(deal["open_time"])
 
-        # Проверка по 15m свечам (точнее, чем 1h)
         df_to_check = df_15m[df_15m['open_time'] >= deal_open_time - timedelta(minutes=15)].copy()
         used_15m = True
         if df_to_check.empty:
-            # fallback на 1h, если 15m не хватило
             df_to_check = df_1h[df_1h['open_time'] >= deal_open_time - timedelta(hours=1)].copy()
             used_15m = False
         if df_to_check.empty:
             return
 
         max_price, min_price = entry, entry
-        trail_mult = float(rm.get("trail_atr_mult", 2.0))
+        trail_mult = float(rm.get("trail_atr_mult", 3.0))
         current_price = float(df_to_check.iloc[-1]['close'])
         log.info(f"🔄 [{mode.upper()}] {deal_type} | SL:{sl:.1f} TP1:{tp1:.1f} TP2:{tp2:.1f} | Price:{current_price:.1f} | Left:{size_left}% | Check:{'15m' if used_15m else '1h'}")
 
@@ -369,13 +368,16 @@ def process_mode(mode, deals, bot_info, models, df_1h, df_15m, config):
                 _close_deal(mode, deal, bot_info, exit_price, reason, size_left, fee_pct, now_utc, deals)
                 return
 
-            if (deal_type == "LONG" and c_high >= tp2) or (deal_type == "SHORT" and c_low <= tp2):
-                _close_deal(mode, deal, bot_info, tp2, "TAKE_PROFIT_2", size_left, fee_pct, now_utc, deals)
-                return
+            # TP2 НЕ закрывает сделку. Просто фиксируем факт достижения в лог.
+            if not tp2_hit and ((deal_type == "LONG" and c_high >= tp2) or (deal_type == "SHORT" and c_low <= tp2)):
+                tp2_hit = True
+                deal['tp2_hit'] = True
+                log.info(f"🎯 [{mode.upper()}] TP2 достигнут ({tp2:.1f}). НЕ закрываем — продолжаем трейлинг!")
+                save_json(OPENED_DEALS, deals)
 
             if not tp1_hit and ((deal_type == "LONG" and c_high >= tp1) or (deal_type == "SHORT" and c_low <= tp1)):
                 tp1_hit = True
-                close_pct = float(rm.get("partial_exit_pct", 50))
+                close_pct = float(rm.get("partial_exit_pct", 30))
                 _close_deal(mode, deal, bot_info, tp1, "TAKE_PROFIT_1", close_pct, fee_pct, now_utc, deals)
                 if mode in deals and "entry" in deals[mode]:
                     deals[mode]['tp1_hit'] = True
@@ -385,7 +387,7 @@ def process_mode(mode, deals, bot_info, models, df_1h, df_15m, config):
                     deal = deals[mode]
                     sl = deal['sl']
                     size_left = deal['size_left_pct']
-                log.info(f"💰 [{mode.upper()}] TP1 HIT! Closed {close_pct}%. SL moved to BE.")
+                log.info(f"💰 [{mode.upper()}] TP1 HIT! Closed {close_pct}%. SL moved to BE. Остаток {size_left}% идёт в трейлинг.")
 
             if tp1_hit and c_atr > 0:
                 if deal_type == "LONG":
@@ -409,7 +411,7 @@ def process_mode(mode, deals, bot_info, models, df_1h, df_15m, config):
             if price_range < flat_thresh:
                 _close_deal(mode, deal, bot_info, current_price, "TIME_EXIT_FLAT", size_left, fee_pct, now_utc, deals)
                 return
-        deal['sl'] = sl; deal['size_left_pct'] = size_left
+        deal['sl'] = sl; deal['size_left_pct'] = size_left; deal['tp2_hit'] = tp2_hit
         save_json(BOT_INFO, bot_info); save_json(OPENED_DEALS, deals)
         return
 
@@ -494,18 +496,18 @@ def process_mode(mode, deals, bot_info, models, df_1h, df_15m, config):
         sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.0) / price * 100))
         tp1_pct = max(rm.get("min_tp1_pct",0.8), min(rm.get("max_tp1_pct",2.5), atr * rm.get("atr_mult_tp1",1.5) / price * 100))
         tp2_pct = max(rm.get("min_tp2_pct",2.0), min(rm.get("max_tp2_pct",8.0), atr * rm.get("atr_mult_tp2",2.5) / price * 100))
-        deal = {"type":"LONG","entry":price,"sl":price*(1-sl_pct/100),"tp1":price*(1+tp1_pct/100),"tp2":price*(1+tp2_pct/100),"size_left_pct":100,"tp1_hit":False,"open_time":now_utc.isoformat(),"active_signals":active_long}
+        deal = {"type":"LONG","entry":price,"sl":price*(1-sl_pct/100),"tp1":price*(1+tp1_pct/100),"tp2":price*(1+tp2_pct/100),"size_left_pct":100,"tp1_hit":False,"tp2_hit":False,"open_time":now_utc.isoformat(),"active_signals":active_long}
         deals[mode] = deal
         append_event({"type":"ENTRY","mode":mode,"deal_type":"LONG","entry":price,"tp1":deal["tp1"],"tp2":deal["tp2"],"sl":deal["sl"]})
-        log.info(f"🚀 [{mode.upper()}] LONG! SL:{sl_pct:.2f}% TP1:{tp1_pct:.2f}% TP2:{tp2_pct:.2f}%")
+        log.info(f"🚀 [{mode.upper()}] LONG! SL:{sl_pct:.2f}% TP1:{tp1_pct:.2f}% TP2:{tp2_pct:.2f}% (TP2 не закрывает, идём в трейлинг)")
     elif can_open and score_short >= thresh_short and score_short > score_long:
         sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.0) / price * 100))
         tp1_pct = max(rm.get("min_tp1_pct",0.8), min(rm.get("max_tp1_pct",2.5), atr * rm.get("atr_mult_tp1",1.5) / price * 100))
         tp2_pct = max(rm.get("min_tp2_pct",2.0), min(rm.get("max_tp2_pct",8.0), atr * rm.get("atr_mult_tp2",2.5) / price * 100))
-        deal = {"type":"SHORT","entry":price,"sl":price*(1+sl_pct/100),"tp1":price*(1-tp1_pct/100),"tp2":price*(1-tp2_pct/100),"size_left_pct":100,"tp1_hit":False,"open_time":now_utc.isoformat(),"active_signals":active_short}
+        deal = {"type":"SHORT","entry":price,"sl":price*(1+sl_pct/100),"tp1":price*(1-tp1_pct/100),"tp2":price*(1-tp2_pct/100),"size_left_pct":100,"tp1_hit":False,"tp2_hit":False,"open_time":now_utc.isoformat(),"active_signals":active_short}
         deals[mode] = deal
         append_event({"type":"ENTRY","mode":mode,"deal_type":"SHORT","entry":price,"tp1":deal["tp1"],"tp2":deal["tp2"],"sl":deal["sl"]})
-        log.info(f"🩸 [{mode.upper()}] SHORT! SL:{sl_pct:.2f}% TP1:{tp1_pct:.2f}% TP2:{tp2_pct:.2f}%")
+        log.info(f"🩸 [{mode.upper()}] SHORT! SL:{sl_pct:.2f}% TP1:{tp1_pct:.2f}% TP2:{tp2_pct:.2f}% (TP2 не закрывает, идём в трейлинг)")
 
     bot_info[mode]["last_check_ts"] = now_utc.isoformat()
     save_json(BOT_INFO, bot_info)
@@ -522,7 +524,6 @@ def main():
     try:
         conn = get_conn()
         with conn.cursor() as cur:
-            # Увеличили лимит до 1000, чтобы хватало на Swing (до 168ч) в 15m свечах
             cur.execute("SELECT open_time, open, high, low, close, volume, taker_buy_volume, count FROM candles WHERE symbol=%s AND timeframe='15m' AND market_type='spot' ORDER BY open_time DESC LIMIT 1000", (SYMBOL,))
             rows = list(reversed(cur.fetchall()))
         conn.close()
@@ -532,7 +533,6 @@ def main():
     if not check_data_freshness(df, config, bot_info):
         return log.warning("Stale data. Bot paused.")
 
-    # ATR для 15m (нужен для трейлинга)
     df['atr_14'] = (df['high'] - df['low']).rolling(14).mean()
 
     df_1h = df.set_index('open_time').resample('1h').agg({'open':'first','high':'max','low':'min','close':'last','volume':'sum','taker_buy_volume':'sum','count':'sum'}).dropna().reset_index()
