@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T04:05:39.189187+00:00",
+  "generated_at": "2026-12-14T05:05:34.019980+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.207,
+  "avg_sentiment": -0.219,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 19,
   "bearish_count": 28,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.221801+00:00",
+      "collected_at": "2026-12-14T05:05:32.738118+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.740900+00:00",
+      "collected_at": "2026-12-14T05:05:32.976659+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:38.067929+00:00",
+      "collected_at": "2026-12-14T05:05:33.169827+00:00",
       "effective_weight": 0.8,
       "title_original": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:38.068365+00:00",
+      "collected_at": "2026-12-14T05:05:33.170167+00:00",
       "effective_weight": 0.8,
       "title_original": "‘Short-Only’ Whale Adds to $52.9M Bitcoin Short: Is BTC’s Price in Trouble Again?",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.222220+00:00",
+      "collected_at": "2026-12-14T05:05:32.738457+00:00",
       "effective_weight": 0.65,
       "title_original": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "$672M in ‘Lost’ Bitcoin Moves in 3 Days, Chainalysis Data Shows",
+      "url": "https://news.bitcoin.com/featured/672m-in-lost-bitcoin-moves-in-3-days-chainalysis-data-shows/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-14T04:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-14T05:05:32.976466+00:00",
+      "effective_weight": 1.5,
+      "title_original": "$672M in ‘Lost’ Bitcoin Moves in 3 Days, Chainalysis Data Shows",
+      "cross_check": 2
+    },
     {
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,27 +162,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.221974+00:00",
+      "collected_at": "2026-12-14T05:05:32.738247+00:00",
       "effective_weight": 1.04,
       "title_original": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
       "cross_check": 2
-    },
-    {
-      "title": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves",
-      "url": "https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-13T22:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.740855+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves",
-      "cross_check": 1
     },
     {
       "title": "Биткоин-разработчик предупредил о риске взлома приватных ключей уже в 2027 году",
@@ -179,9 +179,26 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:39.138864+00:00",
+      "collected_at": "2026-12-14T05:05:33.977203+00:00",
       "effective_weight": 0.96,
       "title_original": "Биткоин-разработчик предупредил о риске взлома приватных ключей уже в 2027 году",
+      "cross_check": 1
+    },
+    {
+      "title": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves",
+      "url": "https://news.bitcoin.com/security/ledger-bug-fallout-deepens-as-bitcoin-thefts-mount-and-37m-in-kas-moves/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-13T22:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-14T05:05:32.976619+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Ledger Bug Fallout Deepens as Bitcoin Thefts Mount and $37M in KAS Moves",
       "cross_check": 1
     },
     {
@@ -196,26 +213,9 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.741052+00:00",
+      "collected_at": "2026-12-14T05:05:32.976770+00:00",
       "effective_weight": 0.8,
       "title_original": "Dots Don’t Panic: Saylor Signals More Bitcoin Buying Despite $23B Loss",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitwise CEO Predicts RWA Tokenization Will Flip in Late 2027",
-      "url": "https://news.bitcoin.com/crypto-news/bitwise-ceo-predicts-rwa-tokenization-will-flip-in-late-2027/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-13T12:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-14T04:05:37.741129+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitwise CEO Predicts RWA Tokenization Will Flip in Late 2027",
       "cross_check": 1
     }
   ]
