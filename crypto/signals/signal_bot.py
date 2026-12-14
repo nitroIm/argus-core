@@ -1,5 +1,5 @@
 # ============================================================
-# ARGUS - SIGNAL BOT v9.7.2 (Smart Regime Filters)
+# ARGUS - SIGNAL BOT v9.7.3 (15m TP/SL Check)
 # Path: crypto/signals/signal_bot.py
 # ============================================================
 
@@ -12,7 +12,7 @@ import numpy as np
 import xgboost as xgb
 from hmmlearn import hmm
 
-VERSION = "9.7.2"
+VERSION = "9.7.3"
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 log = logging.getLogger("crypto.signal_bot")
 
@@ -34,9 +34,8 @@ SYMBOL = "BTCUSDT"
 TG_TOKEN = (os.getenv("TELEGRAM_BOT_TOKEN") or os.getenv("BOT_TOKEN") or "").strip()
 TG_CHAT = (os.getenv("TELEGRAM_CHAT_ID") or "").strip()
 
-# Пороги ADX (разные для режимов)
-MIN_ADX_INTRADAY = 15.0  # Мягче, чтобы Intraday торговал каждый день
-MIN_ADX_SWING = 20.0     # Строже, чтобы Swing не входил в боковик
+MIN_ADX_INTRADAY = 15.0
+MIN_ADX_SWING = 20.0
 
 def get_conn():
     if not DB_URL: raise RuntimeError("AIVEN_DB_URL not set")
@@ -121,7 +120,6 @@ def calculate_indicators(df_1h):
     df_1h['price_change_24h'] = close.pct_change(24)
     df_1h['atr14_pct'] = df_1h['atr_14'] / df_1h['close']
 
-    # ADX
     up = high.diff()
     down = -low.diff()
     plus_dm = np.where((up > down) & (up > 0), up, 0.0)
@@ -157,7 +155,7 @@ def get_market_regime(df_1h):
         state_vars = [features['returns'][states == s].var() for s in [0, 1]]
         trend_state = int(np.argmax(state_vars))
         return 1 if states[-1] == trend_state else 0
-    except Exception as e:
+    except Exception:
         return 1
 
 def get_adaptive_threshold(df_1h, base_thresh, adap):
@@ -320,7 +318,7 @@ def _close_deal(mode, deal, bot_info, exit_price, reason, close_pct, fee_pct, no
         deals.pop(mode, None)
         save_json(OPENED_DEALS, deals)
 
-def process_mode(mode, deals, bot_info, models, df_1h, config):
+def process_mode(mode, deals, bot_info, models, df_1h, df_15m, config):
     cfg = config.get(mode, {})
     rm = config.get("risk_management", {})
     adap = config.get("adaptive_threshold", {})
@@ -337,16 +335,27 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
         size_left = float(deal.get('size_left_pct', 100))
         tp1_hit = bool(deal.get('tp1_hit', False))
         deal_open_time = datetime.fromisoformat(deal["open_time"])
-        df_to_check = df_1h[df_1h['open_time'] >= deal_open_time - timedelta(hours=1)]
+
+        # Проверка по 15m свечам (точнее, чем 1h)
+        df_to_check = df_15m[df_15m['open_time'] >= deal_open_time - timedelta(minutes=15)].copy()
+        used_15m = True
+        if df_to_check.empty:
+            # fallback на 1h, если 15m не хватило
+            df_to_check = df_1h[df_1h['open_time'] >= deal_open_time - timedelta(hours=1)].copy()
+            used_15m = False
+        if df_to_check.empty:
+            return
+
         max_price, min_price = entry, entry
         trail_mult = float(rm.get("trail_atr_mult", 2.0))
-        log.info(f"🔄 [{mode.upper()}] {deal_type} | SL:{sl:.1f} TP1:{tp1:.1f} TP2:{tp2:.1f} | Price:{df_1h.iloc[-1]['close']:.1f} | Left:{size_left}%")
+        current_price = float(df_to_check.iloc[-1]['close'])
+        log.info(f"🔄 [{mode.upper()}] {deal_type} | SL:{sl:.1f} TP1:{tp1:.1f} TP2:{tp2:.1f} | Price:{current_price:.1f} | Left:{size_left}% | Check:{'15m' if used_15m else '1h'}")
 
         c_atr = 0.0
         for _, row in df_to_check.iterrows():
             c_high, c_low = float(row['high']), float(row['low'])
-            c_atr = float(row['atr_14']) if pd.notna(row['atr_14']) else 0.0
-            
+            c_atr = float(row['atr_14']) if 'atr_14' in row and pd.notna(row['atr_14']) else 0.0
+
             if deal_type == "LONG":
                 if c_high > max_price: max_price = c_high
                 if c_low < min_price: min_price = c_low
@@ -391,14 +400,14 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
         time_held = (now_utc - deal_open_time).total_seconds() / 3600.0
         close_h = cfg.get("close_hour_utc")
         if mode == "intraday" and close_h is not None and now_utc.hour >= close_h:
-            _close_deal(mode, deal, bot_info, float(df_1h.iloc[-1]['close']), "TIME_EXIT_DAY", size_left, fee_pct, now_utc, deals)
+            _close_deal(mode, deal, bot_info, current_price, "TIME_EXIT_DAY", size_left, fee_pct, now_utc, deals)
             return
         max_hold = float(cfg.get("time_exit_h", 168))
         if mode == "swing" and time_held >= max_hold:
             flat_thresh = entry * (rm.get("swing_flat_atr_mult", 2.0) * c_atr / entry) if c_atr > 0 else 0.02
             price_range = max_price - min_price
             if price_range < flat_thresh:
-                _close_deal(mode, deal, bot_info, float(df_1h.iloc[-1]['close']), "TIME_EXIT_FLAT", size_left, fee_pct, now_utc, deals)
+                _close_deal(mode, deal, bot_info, current_price, "TIME_EXIT_FLAT", size_left, fee_pct, now_utc, deals)
                 return
         deal['sl'] = sl; deal['size_left_pct'] = size_left
         save_json(BOT_INFO, bot_info); save_json(OPENED_DEALS, deals)
@@ -453,13 +462,8 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
             if now_utc.hour > ne_h or (now_utc.hour == ne_h and now_utc.minute >= ne_m): can_open = False
         except Exception: pass
 
-    # --- ФИЛЬТРЫ РЫНКА С УЧЕТОМ РЕЖИМА ---
     regime = get_market_regime(df_1h)
-    
-    # Разные пороги ADX для разных режимов
     min_adx_req = MIN_ADX_INTRADAY if mode == "intraday" else MIN_ADX_SWING
-    
-    # Позволяем войти, если сигнал просто огромный (модель уверена на все 100)
     is_strong_signal = (score_long >= thresh_long + 1.0) or (score_short >= thresh_short + 1.0)
     
     block_reason = ""
@@ -473,33 +477,30 @@ def process_mode(mode, deals, bot_info, models, df_1h, config):
         last_alert_key = f"last_blocked_alert_{mode}"
         last_alert = bot_info.get(last_alert_key)
         should_alert = True
-        
         if last_alert:
             try:
                 if (now_utc - datetime.fromisoformat(last_alert)).total_seconds() < 14400:
                     should_alert = False
             except: pass
-            
         if should_alert:
             log.info(f"⏸ [{mode.upper()}] Сделка отменена: {block_reason}")
             bot_info[last_alert_key] = now_utc.isoformat()
             save_json(BOT_INFO, bot_info)
         return
 
-    # Логируем только если реально дошли до проверки сигналов
     log.info(f"[{mode.upper()}] Price:{price:.1f} | LONG:{score_long:.2f} (Thr:{thresh_long:.2f}) | SHORT:{score_short:.2f} (Thr:{thresh_short:.2f}) | ADX:{adx:.1f} | Regime:{'Trend' if regime else 'Flat'}")
 
     if can_open and score_long >= thresh_long and score_long > score_short:
-        sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.5) / price * 100))
-        tp1_pct = max(rm.get("min_tp1_pct",0.8), min(rm.get("max_tp1_pct",2.0), atr * rm.get("atr_mult_tp1",1.0) / price * 100))
+        sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.0) / price * 100))
+        tp1_pct = max(rm.get("min_tp1_pct",0.8), min(rm.get("max_tp1_pct",2.5), atr * rm.get("atr_mult_tp1",1.5) / price * 100))
         tp2_pct = max(rm.get("min_tp2_pct",2.0), min(rm.get("max_tp2_pct",8.0), atr * rm.get("atr_mult_tp2",2.5) / price * 100))
         deal = {"type":"LONG","entry":price,"sl":price*(1-sl_pct/100),"tp1":price*(1+tp1_pct/100),"tp2":price*(1+tp2_pct/100),"size_left_pct":100,"tp1_hit":False,"open_time":now_utc.isoformat(),"active_signals":active_long}
         deals[mode] = deal
         append_event({"type":"ENTRY","mode":mode,"deal_type":"LONG","entry":price,"tp1":deal["tp1"],"tp2":deal["tp2"],"sl":deal["sl"]})
         log.info(f"🚀 [{mode.upper()}] LONG! SL:{sl_pct:.2f}% TP1:{tp1_pct:.2f}% TP2:{tp2_pct:.2f}%")
     elif can_open and score_short >= thresh_short and score_short > score_long:
-        sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.5) / price * 100))
-        tp1_pct = max(rm.get("min_tp1_pct",0.8), min(rm.get("max_tp1_pct",2.0), atr * rm.get("atr_mult_tp1",1.0) / price * 100))
+        sl_pct = max(rm.get("min_sl_pct",0.5), min(rm.get("max_sl_pct",3.0), atr * rm.get("atr_mult_sl",1.0) / price * 100))
+        tp1_pct = max(rm.get("min_tp1_pct",0.8), min(rm.get("max_tp1_pct",2.5), atr * rm.get("atr_mult_tp1",1.5) / price * 100))
         tp2_pct = max(rm.get("min_tp2_pct",2.0), min(rm.get("max_tp2_pct",8.0), atr * rm.get("atr_mult_tp2",2.5) / price * 100))
         deal = {"type":"SHORT","entry":price,"sl":price*(1+sl_pct/100),"tp1":price*(1-tp1_pct/100),"tp2":price*(1-tp2_pct/100),"size_left_pct":100,"tp1_hit":False,"open_time":now_utc.isoformat(),"active_signals":active_short}
         deals[mode] = deal
@@ -521,7 +522,8 @@ def main():
     try:
         conn = get_conn()
         with conn.cursor() as cur:
-            cur.execute("SELECT open_time, open, high, low, close, volume, taker_buy_volume, count FROM candles WHERE symbol=%s AND timeframe='15m' AND market_type='spot' ORDER BY open_time DESC LIMIT 500", (SYMBOL,))
+            # Увеличили лимит до 1000, чтобы хватало на Swing (до 168ч) в 15m свечах
+            cur.execute("SELECT open_time, open, high, low, close, volume, taker_buy_volume, count FROM candles WHERE symbol=%s AND timeframe='15m' AND market_type='spot' ORDER BY open_time DESC LIMIT 1000", (SYMBOL,))
             rows = list(reversed(cur.fetchall()))
         conn.close()
     except Exception as e: return log.error(f"DB error: {e}")
@@ -529,10 +531,14 @@ def main():
     df['open_time'] = pd.to_datetime(df['open_time'], utc=True)
     if not check_data_freshness(df, config, bot_info):
         return log.warning("Stale data. Bot paused.")
+
+    # ATR для 15m (нужен для трейлинга)
+    df['atr_14'] = (df['high'] - df['low']).rolling(14).mean()
+
     df_1h = df.set_index('open_time').resample('1h').agg({'open':'first','high':'max','low':'min','close':'last','volume':'sum','taker_buy_volume':'sum','count':'sum'}).dropna().reset_index()
     df_1h = calculate_indicators(df_1h.set_index('open_time')).reset_index()
-    process_mode("intraday", deals, bot_info, models, df_1h, config)
-    process_mode("swing", deals, bot_info, models, df_1h, config)
+    process_mode("intraday", deals, bot_info, models, df_1h, df, config)
+    process_mode("swing", deals, bot_info, models, df_1h, df, config)
     save_json(OPENED_DEALS, deals); save_json(BOT_INFO, bot_info)
 
 if __name__ == "__main__":
