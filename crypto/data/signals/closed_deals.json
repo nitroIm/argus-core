@@ -3930,5 +3930,22 @@
       "macd",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 48400.05,
+    "exit": 48001.114285714284,
+    "pnl_pct": -1.02,
+    "pnl_usd": -0.91,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2026-12-14T18:16:45.352040+00:00",
+    "balance_after": 87.47,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
