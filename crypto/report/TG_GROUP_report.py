@@ -1,16 +1,19 @@
 # ============================================================
-# ARGUS - TELEGRAM GROUP REPORT (BREAKEVEN STATS) v1.2
+# ARGUS - TELEGRAM GROUP REPORT (BREAKEVEN STATS) v1.3
 # Path: crypto/report/TG_GROUP_report.py
 #
-# ИЗМЕНЕНИЯ v1.2:
-#   - Баланс и график считаются ТОЛЬКО через накопление pnl_usd
-#     от стартовых $100 на режим (без balance_after / bot_info balance).
-#   - Устранён скачок графика при сбросе bot_info.json.
+# ИЗМЕНЕНИЯ v1.3:
+#   - Убран артефакт "горизонтальной зелёной полосы" на графике:
+#     * убрана искусственная точка start_date;
+#     * сделки сортируются по времени;
+#     * нулевые (безубыточные) сделки не тянут линию;
+#     * при разрыве >48ч линия разрывается (NaN).
 # ============================================================
 
 import os, json, logging, requests, io
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
+import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -68,55 +71,51 @@ def generate_chart(deals, bot_info):
     valid_deals = [d for d in deals if "close_time" in d and "mode" in d]
     valid_deals.sort(key=lambda x: x["close_time"])
 
-    # Дата старта: из bot_info, иначе из самой ранней сделки
-    start_date = None
-    for mode in ["intraday", "swing"]:
-        s_at = bot_info.get(mode, {}).get("started_at")
-        if s_at:
-            try:
-                dt = datetime.fromisoformat(s_at)
-                if start_date is None or dt < start_date: start_date = dt
-            except Exception: pass
-    if start_date is None and valid_deals:
-        t = _deal_ts(valid_deals[0])
-        if t: start_date = t
+    for mode, color, label in [("intraday", '#00d2ff', 'INTRADAY'), ("swing", '#00ff87', 'SWING')]:
+        mode_deals = [d for d in valid_deals if d.get("mode") == mode]
+        if not mode_deals:
+            continue
 
-    intraday_dates, intraday_balances = [], []
-    swing_dates, swing_balances = [], []
+        dates = []
+        balances = []
+        bal = INIT_BAL
+        prev_dt = None
 
-    if start_date:
-        intraday_dates.append(start_date)
-        intraday_balances.append(INIT_BAL)
-        swing_dates.append(start_date)
-        swing_balances.append(INIT_BAL)
+        for d in mode_deals:
+            dt = _deal_ts(d)
+            if dt is None:
+                continue
+            pnl = float(d.get("pnl_usd", 0) or 0)
+            bal += pnl
 
-    bal_intra = INIT_BAL
-    bal_swing = INIT_BAL
+            # Пропускаем нулевые сделки, чтобы не рисовать плоскую полосу на 100$
+            if abs(pnl) < 1e-9:
+                continue
 
-    for d in valid_deals:
-        dt = _deal_ts(d)
-        if dt is None: continue
-        pnl = float(d.get("pnl_usd", 0) or 0)
-        mode = d.get("mode")
-        if mode == "intraday":
-            bal_intra += pnl
-            intraday_dates.append(dt)
-            intraday_balances.append(round(bal_intra, 2))
-        elif mode == "swing":
-            bal_swing += pnl
-            swing_dates.append(dt)
-            swing_balances.append(round(bal_swing, 2))
+            # Если разрыв > 48 часов — разрываем линию (NaN)
+            if prev_dt is not None and (dt - prev_dt).total_seconds() > 48 * 3600:
+                dates.append(prev_dt + timedelta(seconds=1))
+                balances.append(np.nan)
+                dates.append(dt - timedelta(seconds=1))
+                balances.append(np.nan)
 
-    if intraday_dates:
-        ax.plot(intraday_dates, intraday_balances, color='#00d2ff', linewidth=2, marker='o', markersize=4, label='INTRADAY')
-    if swing_dates:
-        ax.plot(swing_dates, swing_balances, color='#00ff87', linewidth=2, marker='o', markersize=4, label='SWING')
+            dates.append(dt)
+            balances.append(round(bal, 2))
+            prev_dt = dt
+
+        if dates:
+            # Начальная точка за 1 секунду до первой ненулевой сделки на уровне 100$
+            first_dt = dates[0]
+            if isinstance(first_dt, datetime):
+                dates.insert(0, first_dt - timedelta(seconds=1))
+                balances.insert(0, INIT_BAL)
+            ax.plot(dates, balances, color=color, linewidth=2, marker='o', markersize=4, label=label)
 
     ax.set_title("Динамика баланса", fontsize=14, pad=15)
     ax.set_ylabel("Баланс ($)")
     ax.legend(facecolor='#1e1e1e', edgecolor='gray', labelcolor='white')
 
-    if intraday_dates or swing_dates:
+    if ax.lines:
         ax.xaxis.set_major_formatter(mdates.DateFormatter('%d.%m %H:%M'))
         fig.autofmt_xdate()
 
@@ -128,7 +127,7 @@ def generate_chart(deals, bot_info):
     return buf.getvalue()
 
 def main():
-    log.info("STARTING REPORT GENERATION v1.2")
+    log.info("STARTING REPORT GENERATION v1.3")
 
     bot_info = load_json(BOT_INFO, {})
     deals = load_json(CLOSED_DEALS, [])
