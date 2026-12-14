@@ -1,6 +1,6 @@
 {
   "trainer_version": "7.6.1",
-  "updated_at": "2026-12-14T04:11:51.212439+00:00",
+  "updated_at": "2026-12-14T08:11:51.843080+00:00",
   "train_start": "2025-12-13",
   "train_end": "2026-12-13",
   "intraday": {
@@ -269,11 +269,11 @@
           "score": -0.93
         },
         "model_gru": {
-          "trades": 65,
-          "pnl": -4.56,
-          "winrate": 0.4,
-          "max_dd": -7.14,
-          "score": -0.64
+          "trades": 57,
+          "pnl": -8.03,
+          "winrate": 0.2807,
+          "max_dd": -9.12,
+          "score": -0.88
         },
         "model_hybrid": {
           "trades": 0,
@@ -348,11 +348,11 @@
           "score": -0.93
         },
         "model_gru": {
-          "trades": 69,
-          "pnl": -1.78,
-          "winrate": 0.6087,
-          "max_dd": -2.7,
-          "score": -0.66
+          "trades": 73,
+          "pnl": -2.3,
+          "winrate": 0.5616,
+          "max_dd": -2.76,
+          "score": -0.83
         },
         "model_hybrid": {
           "trades": 0,
@@ -429,11 +429,11 @@
           "score": -0.47
         },
         "model_gru": {
-          "trades": 40,
-          "pnl": -7.23,
-          "winrate": 0.075,
-          "max_dd": -9.03,
-          "score": -0.8
+          "trades": 44,
+          "pnl": -9.06,
+          "winrate": 0.1136,
+          "max_dd": -10.58,
+          "score": -0.86
         },
         "model_hybrid": {
           "trades": 0,
@@ -508,11 +508,11 @@
           "score": 0.39
         },
         "model_gru": {
-          "trades": 21,
-          "pnl": -0.81,
-          "winrate": 0.381,
-          "max_dd": -1.4,
-          "score": -0.58
+          "trades": 30,
+          "pnl": -2.32,
+          "winrate": 0.2333,
+          "max_dd": -3.03,
+          "score": -0.77
         },
         "model_hybrid": {
           "trades": 0,
