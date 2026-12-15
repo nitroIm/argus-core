@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T07:05:36.549298+00:00",
-  "total_news": 94,
-  "avg_sentiment": -0.123,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 17,
-  "bearish_count": 24,
-  "neutral_count": 53,
+  "generated_at": "2026-12-15T08:05:40.486978+00:00",
+  "total_news": 92,
+  "avg_sentiment": -0.226,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 16,
+  "bearish_count": 25,
+  "neutral_count": 51,
   "fake_count": 0,
   "cross_confirmed": 9,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
       "bull": 3,
-      "bear": 9
+      "bear": 10
     },
     "Decrypt": {
       "total": 18,
@@ -21,13 +21,13 @@
     },
     "Bitcoin.com": {
       "total": 10,
-      "bull": 5,
-      "bear": 1
+      "bull": 4,
+      "bear": 2
     },
     "CryptoSlate": {
-      "total": 6,
+      "total": 5,
       "bull": 1,
-      "bear": 2
+      "bear": 1
     },
     "CryptoPotato": {
       "total": 24,
@@ -40,29 +40,12 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 7,
+      "total": 6,
       "bull": 1,
       "bear": 0
     }
   },
   "top_bullish": [
-    {
-      "title": "Kevin O’Leary Warns Ethereum Won’t Become the Global Standard",
-      "url": "https://news.bitcoin.com/finance/kevin-oleary-warns-ethereum-wont-become-the-global-standard/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-15T06:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.408038+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Kevin O’Leary Warns Ethereum Won’t Become the Global Standard",
-      "cross_check": 1
-    },
     {
       "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
       "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,9 +58,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.178536+00:00",
+      "collected_at": "2026-12-15T08:05:38.740426+00:00",
       "effective_weight": 1.04,
       "title_original": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "cross_check": 1
+    },
+    {
+      "title": "Kevin O’Leary Warns Ethereum Won’t Become the Global Standard",
+      "url": "https://news.bitcoin.com/finance/kevin-oleary-warns-ethereum-wont-become-the-global-standard/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-15T06:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-15T08:05:39.127282+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Kevin O’Leary Warns Ethereum Won’t Become the Global Standard",
       "cross_check": 1
     },
     {
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.408219+00:00",
+      "collected_at": "2026-12-15T08:05:39.127586+00:00",
       "effective_weight": 1.0,
       "title_original": "Robert Kiyosaki Still Favors Crypto, Awaits New Facts Before Buying Again",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:36.510526+00:00",
+      "collected_at": "2026-12-15T08:05:40.427158+00:00",
       "effective_weight": 0.96,
       "title_original": "Аналитики зафиксировали рекордное за год движение 634 BTC из физической серии Casascius",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.239218+00:00",
+      "collected_at": "2026-12-15T08:05:38.920544+00:00",
       "effective_weight": 0.88,
       "title_original": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
       "cross_check": 6
@@ -134,20 +134,37 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Price Tanks Toward $44K as Liquidations Top $660M",
-      "url": "https://cryptopotato.com/bitcoin-price-tanks-toward-44k-as-liquidations-top-660m/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
       "lang": "en",
-      "pub_date": "2026-12-15T06:10:22+00:00",
+      "pub_date": "2026-12-15T07:49:13+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
+      "bear_weight": 3.5,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.587398+00:00",
+      "collected_at": "2026-12-15T08:05:38.739834+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "cross_check": 2
+    },
+    {
+      "title": "Bitcoin Price Sinks Below $44K as $145M in Bets Vanish Within Minutes",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-sinks-below-45k-as-145m-wipeout-puts-40-832-low-in-play/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-15T07:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-15T08:05:39.127189+00:00",
       "effective_weight": 1.5,
-      "title_original": "Bitcoin Price Tanks Toward $44K as Liquidations Top $660M",
+      "title_original": "Bitcoin Price Sinks Below $44K as $145M in Bets Vanish Within Minutes",
       "cross_check": 1
     },
     {
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.178227+00:00",
+      "collected_at": "2026-12-15T08:05:38.739995+00:00",
       "effective_weight": 1.3,
       "title_original": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
       "cross_check": 1
@@ -177,10 +194,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 0.8,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.178275+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-15T08:05:38.740059+00:00",
+      "effective_weight": 1.04,
       "title_original": "US states sue to block CFTC’s new prediction market rule",
       "cross_check": 2
     },
@@ -196,27 +213,10 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.178402+00:00",
+      "collected_at": "2026-12-15T08:05:38.740242+00:00",
       "effective_weight": 1.04,
       "title_original": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
       "cross_check": 1
-    },
-    {
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-14T13:22:54+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-15T07:05:35.178497+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "cross_check": 2
     }
   ]
 }
