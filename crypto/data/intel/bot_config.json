@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:11:41.990869+00:00",
+  "updated_at": "2026-12-15T02:11:44.229572+00:00",
   "force_reset_old": false,
   "global": {
     "fee_pct": 0.001,
@@ -65,10 +65,10 @@
     "threshold_long": 1.5,
     "threshold_short": 1.5,
     "weights": {
-      "macd": 1.297,
-      "ema": 0.879,
+      "macd": 1.293,
+      "ema": 0.874,
       "volume": 0.182,
-      "rsi_low": 3.277,
+      "rsi_low": 3.286,
       "rsi_mid": 0.182,
       "rsi_high": 0.182
     },
