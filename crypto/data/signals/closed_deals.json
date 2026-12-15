@@ -4052,5 +4052,21 @@
       "macd",
       "ema"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 44918.3,
+    "exit": 45408.54142857143,
+    "pnl_pct": -1.29,
+    "pnl_usd": -1.11,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2026-12-15T11:02:10.426706+00:00",
+    "balance_after": 84.8,
+    "active_signals": [
+      "macd",
+      "ema",
+      "rsi_mid"
+    ]
   }
 ]
