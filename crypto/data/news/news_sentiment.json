@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T15:05:46.124796+00:00",
-  "total_news": 99,
-  "avg_sentiment": -0.28,
+  "generated_at": "2026-12-15T16:05:45.031185+00:00",
+  "total_news": 100,
+  "avg_sentiment": -0.271,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 14,
-  "bearish_count": 24,
-  "neutral_count": 61,
+  "bearish_count": 22,
+  "neutral_count": 64,
   "fake_count": 0,
-  "cross_confirmed": 9,
+  "cross_confirmed": 12,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -17,7 +17,7 @@
     "Decrypt": {
       "total": 21,
       "bull": 1,
-      "bear": 4
+      "bear": 3
     },
     "Bitcoin.com": {
       "total": 9,
@@ -32,7 +32,7 @@
     "CryptoPotato": {
       "total": 25,
       "bull": 4,
-      "bear": 8
+      "bear": 7
     },
     "Bitcoinist": {
       "total": 7,
@@ -40,29 +40,12 @@
       "bear": 2
     },
     "ForkLog": {
-      "total": 9,
+      "total": 10,
       "bull": 1,
       "bear": 0
     }
   },
   "top_bullish": [
-    {
-      "title": "Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP",
-      "url": "https://cryptopotato.com/two-xrp-launches-in-five-days-uphold-rolls-out-in-app-defi-yield-using-flares-fxrp/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-15T14:30:32+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.2,
-      "collected_at": "2026-12-15T15:05:45.078648+00:00",
-      "effective_weight": 1.2,
-      "title_original": "Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP",
-      "cross_check": 1
-    },
     {
       "title": "Trump Media Sends 600 BTC to Binance as Nuclear Deal Wins 98.8% Vote",
       "url": "https://news.bitcoin.com/featured/trump-media-600-btc-binance-tae-fusion-merger-vote/",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.772854+00:00",
+      "collected_at": "2026-12-15T16:05:42.930869+00:00",
       "effective_weight": 1.0,
       "title_original": "Trump Media Sends 600 BTC to Binance as Nuclear Deal Wins 98.8% Vote",
       "cross_check": 1
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:45.078741+00:00",
+      "collected_at": "2026-12-15T16:05:43.776933+00:00",
       "effective_weight": 1.0,
       "title_original": "Important Ripple News and XRP Price Update: December 15",
       "cross_check": 1
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:46.070709+00:00",
+      "collected_at": "2026-12-15T16:05:44.957401+00:00",
       "effective_weight": 0.96,
       "title_original": "Solana-биржа Velocity объявила о закрытии менее чем через три месяца после перезапуска",
       "cross_check": 1
@@ -126,9 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.773061+00:00",
+      "collected_at": "2026-12-15T16:05:42.931151+00:00",
       "effective_weight": 0.8,
       "title_original": "Kevin O’Leary Warns Ethereum Won’t Become the Global Standard",
+      "cross_check": 1
+    },
+    {
+      "title": "Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP",
+      "url": "https://cryptopotato.com/two-xrp-launches-in-five-days-uphold-rolls-out-in-app-defi-yield-using-flares-fxrp/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-15T14:30:32+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.2,
+      "collected_at": "2026-12-15T16:05:43.776816+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Two XRP Launches in Five Days: Uphold Rolls Out In-App DeFi Yield Using Flare’s FXRP",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.631991+00:00",
+      "collected_at": "2026-12-15T16:05:42.789835+00:00",
       "effective_weight": 1.1,
       "title_original": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
       "cross_check": 3
@@ -162,7 +162,7 @@
       "bear_weight": 3.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.570166+00:00",
+      "collected_at": "2026-12-15T16:05:42.724021+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.570239+00:00",
+      "collected_at": "2026-12-15T16:05:42.724179+00:00",
       "effective_weight": 1.04,
       "title_original": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
       "cross_check": 2
@@ -196,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.570302+00:00",
+      "collected_at": "2026-12-15T16:05:42.724325+00:00",
       "effective_weight": 1.04,
       "title_original": "US states sue to block CFTC’s new prediction market rule",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-15T15:05:44.570458+00:00",
+      "collected_at": "2026-12-15T16:05:42.724741+00:00",
       "effective_weight": 1.04,
       "title_original": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
       "cross_check": 1
