@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T04:05:35.765406+00:00",
+  "generated_at": "2026-12-16T05:05:38.870363+00:00",
   "total_news": 105,
-  "avg_sentiment": -0.216,
+  "avg_sentiment": -0.17,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 17,
-  "bearish_count": 27,
-  "neutral_count": 61,
+  "bearish_count": 26,
+  "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 5,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
-      "bull": 5,
+      "bull": 4,
       "bear": 7
     },
     "Decrypt": {
@@ -21,8 +21,8 @@
     },
     "Bitcoin.com": {
       "total": 10,
-      "bull": 2,
-      "bear": 5
+      "bull": 3,
+      "bear": 4
     },
     "CryptoSlate": {
       "total": 7,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says",
+      "url": "https://news.bitcoin.com/security/bitcoin-security-scare-calls-for-two-step-upgrade-samson-mow-says/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T04:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T05:05:37.243614+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says",
+      "cross_check": 1
+    },
+    {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.249826+00:00",
+      "collected_at": "2026-12-16T05:05:36.842225+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "cross_check": 2
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.249866+00:00",
+      "collected_at": "2026-12-16T05:05:36.842273+00:00",
       "effective_weight": 1.04,
       "title_original": "WisdomTree secures SEC relief for tokenized ETF shares",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.249911+00:00",
+      "collected_at": "2026-12-16T05:05:36.842324+00:00",
       "effective_weight": 1.04,
       "title_original": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "cross_check": 1
@@ -109,47 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.250083+00:00",
+      "collected_at": "2026-12-16T05:05:36.842528+00:00",
       "effective_weight": 1.04,
       "title_original": "Google Cloud shuts down blockchain node services amid institutional push",
-      "cross_check": 1
-    },
-    {
-      "title": "Iran’s Parliament Approves Seizure of Illegally Mined Cryptocurrency",
-      "url": "https://news.bitcoin.com/mining/irans-parliament-approves-seizure-illegally-mined-cryptocurrency/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-16T01:20:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.543724+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Iran’s Parliament Approves Seizure of Illegally Mined Cryptocurrency",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-16T03:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.543603+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
-      "cross_check": 1
-    },
     {
       "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.249952+00:00",
+      "collected_at": "2026-12-16T05:05:36.842374+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "cross_check": 1
@@ -179,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.250041+00:00",
+      "collected_at": "2026-12-16T05:05:36.842479+00:00",
       "effective_weight": 1.04,
       "title_original": "US producer prices fall less than expected as Bitcoin slides to $44K",
       "cross_check": 1
@@ -196,7 +179,7 @@
       "bear_weight": 3.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.250331+00:00",
+      "collected_at": "2026-12-16T05:05:36.842767+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "cross_check": 2
@@ -213,10 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T04:05:34.250383+00:00",
+      "collected_at": "2026-12-16T05:05:36.842823+00:00",
       "effective_weight": 1.04,
       "title_original": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
       "cross_check": 2
+    },
+    {
+      "title": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T03:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T05:05:37.243670+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
+      "cross_check": 1
     }
   ]
 }
