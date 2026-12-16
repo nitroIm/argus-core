@@ -24,10 +24,10 @@ jobs:
       - name: Generate top_alt
         env:
           CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
-        run: python report/top_alt_report.py
+        run: python crypto/report/top_alt_report.py
 
       - name: Upload PNG artifact
         uses: actions/upload-artifact@v4
         with:
           name: top_alt_png
-          path: report/top_alt.png
+          path: crypto/report/top_alt.png
