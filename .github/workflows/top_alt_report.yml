@@ -1,0 +1,33 @@
+name: Top Alt Report
+
+on:
+  workflow_dispatch:
+
+jobs:
+  top-alt:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests==2.32.3 matplotlib==3.8.4
+
+      - name: Generate top_alt
+        env:
+          CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
+        run: python report/top_alt_report.py
+
+      - name: Upload PNG artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: top_alt_png
+          path: report/top_alt.png
