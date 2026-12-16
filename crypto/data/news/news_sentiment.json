@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T06:05:37.833329+00:00",
-  "total_news": 105,
-  "avg_sentiment": -0.209,
+  "generated_at": "2026-12-16T07:05:37.616506+00:00",
+  "total_news": 103,
+  "avg_sentiment": -0.181,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 16,
-  "bearish_count": 28,
-  "neutral_count": 61,
+  "bearish_count": 27,
+  "neutral_count": 60,
   "fake_count": 0,
   "cross_confirmed": 5,
   "by_source": {
@@ -20,9 +20,9 @@
       "bear": 2
     },
     "Bitcoin.com": {
-      "total": 10,
+      "total": 9,
       "bull": 3,
-      "bear": 5
+      "bear": 4
     },
     "CryptoSlate": {
       "total": 7,
@@ -40,7 +40,7 @@
       "bear": 3
     },
     "ForkLog": {
-      "total": 11,
+      "total": 10,
       "bull": 1,
       "bear": 0
     }
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.530743+00:00",
+      "collected_at": "2026-12-16T07:05:36.228133+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.530791+00:00",
+      "collected_at": "2026-12-16T07:05:36.228199+00:00",
       "effective_weight": 1.04,
       "title_original": "WisdomTree secures SEC relief for tokenized ETF shares",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.530843+00:00",
+      "collected_at": "2026-12-16T07:05:36.228287+00:00",
       "effective_weight": 1.04,
       "title_original": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.531050+00:00",
+      "collected_at": "2026-12-16T07:05:36.228569+00:00",
       "effective_weight": 1.04,
       "title_original": "Google Cloud shuts down blockchain node services amid institutional push",
       "cross_check": 1
@@ -126,47 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.775570+00:00",
+      "collected_at": "2026-12-16T07:05:36.492930+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Security Scare Calls for Two-Step Upgrade, Samson Mow Says",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Bitcoin Lows From $170 to $15,500 Back Scaramucci’s Case for Holding",
-      "url": "https://news.bitcoin.com/featured/bitcoin-lows-from-170-to-15-500-back-scaramuccis-case-for-holding/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-16T05:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.775514+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Lows From $170 to $15,500 Back Scaramucci’s Case for Holding",
-      "cross_check": 1
-    },
-    {
-      "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
-      "url": "https://bitcoinist.com/peter-schiff-bitcoin-price-25000/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-16T05:18:19+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.8,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-16T06:05:37.027642+00:00",
-      "effective_weight": 1.215,
-      "title_original": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
-      "cross_check": 2
-    },
     {
       "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -179,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.530893+00:00",
+      "collected_at": "2026-12-16T07:05:36.228357+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "cross_check": 1
@@ -196,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.531000+00:00",
+      "collected_at": "2026-12-16T07:05:36.228501+00:00",
       "effective_weight": 1.04,
       "title_original": "US producer prices fall less than expected as Bitcoin slides to $44K",
       "cross_check": 1
@@ -213,10 +179,44 @@
       "bear_weight": 3.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T06:05:36.531283+00:00",
+      "collected_at": "2026-12-16T07:05:36.228882+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "cross_check": 2
+    },
+    {
+      "title": "Bitcoin Lows From $170 to $15,500 Back Scaramucci’s Case for Holding",
+      "url": "https://news.bitcoin.com/featured/bitcoin-lows-from-170-to-15-500-back-scaramuccis-case-for-holding/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T05:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T07:05:36.492856+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Lows From $170 to $15,500 Back Scaramucci’s Case for Holding",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-retests-its-crash-low-with-40k-key-to-a-double-bottom-bitrue/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T03:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T07:05:36.492998+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Retests Its Crash Low With $40K Key to a Double Bottom: Bitrue",
+      "cross_check": 1
     }
   ]
 }
