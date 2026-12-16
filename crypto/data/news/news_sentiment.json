@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T10:05:39.040803+00:00",
-  "total_news": 101,
-  "avg_sentiment": -0.176,
+  "generated_at": "2026-12-16T11:05:41.284523+00:00",
+  "total_news": 75,
+  "avg_sentiment": -0.203,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 17,
-  "bearish_count": 28,
-  "neutral_count": 56,
+  "bullish_count": 11,
+  "bearish_count": 19,
+  "neutral_count": 45,
   "fake_count": 0,
-  "cross_confirmed": 5,
+  "cross_confirmed": 1,
   "by_source": {
     "Cointelegraph": {
       "total": 21,
       "bull": 4,
-      "bear": 6
+      "bear": 5
     },
     "Decrypt": {
       "total": 22,
@@ -29,15 +29,10 @@
       "bull": 1,
       "bear": 3
     },
-    "CryptoPotato": {
-      "total": 27,
-      "bull": 6,
-      "bear": 9
-    },
     "Bitcoinist": {
-      "total": 7,
+      "total": 8,
       "bull": 1,
-      "bear": 4
+      "bear": 5
     },
     "ForkLog": {
       "total": 9,
@@ -46,23 +41,6 @@
     }
   },
   "top_bullish": [
-    {
-      "title": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch",
-      "url": "https://cryptopotato.com/trump-jumps-13-daily-after-trump-xi-meeting-btc-fights-for-44k-market-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-16T09:09:21+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.2,
-      "collected_at": "2026-12-16T10:05:38.152663+00:00",
-      "effective_weight": 1.2,
-      "title_original": "TRUMP Jumps 13% Daily After Trump-Xi Meeting, BTC Fights for $44K: Market Watch",
-      "cross_check": 1
-    },
     {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,10 +53,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:37.845168+00:00",
+      "collected_at": "2026-12-16T11:05:40.042374+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "cross_check": 3
+      "cross_check": 2
     },
     {
       "title": "WisdomTree secures SEC relief for tokenized ETF shares",
@@ -92,7 +70,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:37.845237+00:00",
+      "collected_at": "2026-12-16T11:05:40.042420+00:00",
       "effective_weight": 1.04,
       "title_original": "WisdomTree secures SEC relief for tokenized ETF shares",
       "cross_check": 1
@@ -109,7 +87,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:37.845311+00:00",
+      "collected_at": "2026-12-16T11:05:40.042480+00:00",
       "effective_weight": 1.04,
       "title_original": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "cross_check": 1
@@ -126,45 +104,45 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:37.845603+00:00",
+      "collected_at": "2026-12-16T11:05:40.042675+00:00",
       "effective_weight": 1.04,
       "title_original": "Google Cloud shuts down blockchain node services amid institutional push",
+      "cross_check": 1
+    },
+    {
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-15T19:16:03+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T11:05:40.096651+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
       "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Below $30,000 Could Mean a ‘Path to Zero,’ Cryptoquant CEO Says",
-      "url": "https://news.bitcoin.com/price-predictions/bitcoin-below-30-000-could-mean-a-path-to-zero-cryptoquant-ceo-says/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
+      "title": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
+      "url": "https://bitcoinist.com/ethereum-whale-liquidation/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-16T09:30:00+00:00",
+      "pub_date": "2026-12-16T11:00:18+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.0,
+      "bear_weight": 1.2,
       "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:38.017932+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Below $30,000 Could Mean a ‘Path to Zero,’ Cryptoquant CEO Says",
-      "cross_check": 2
-    },
-    {
-      "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-      "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-16T10:00:09+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 2.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:38.081865+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
+      "fake_score": 0.1,
+      "collected_at": "2026-12-16T11:05:40.500769+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
       "cross_check": 1
     },
     {
@@ -179,7 +157,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:38.965513+00:00",
+      "collected_at": "2026-12-16T11:05:41.246649+00:00",
       "effective_weight": 1.2,
       "title_original": "Разработчики Ethereum предупредили о рисках перехода на постквантовые кошельки",
       "cross_check": 1
@@ -196,7 +174,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:37.845389+00:00",
+      "collected_at": "2026-12-16T11:05:40.042531+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "cross_check": 1
@@ -213,10 +191,27 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T10:05:37.845521+00:00",
+      "collected_at": "2026-12-16T11:05:40.042627+00:00",
       "effective_weight": 1.04,
       "title_original": "US producer prices fall less than expected as Bitcoin slides to $44K",
       "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Below $30,000 Could Mean a ‘Path to Zero,’ Cryptoquant CEO Says",
+      "url": "https://news.bitcoin.com/price-predictions/bitcoin-below-30-000-could-mean-a-path-to-zero-cryptoquant-ceo-says/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T09:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T11:05:40.267557+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Below $30,000 Could Mean a ‘Path to Zero,’ Cryptoquant CEO Says",
+      "cross_check": 2
     }
   ]
 }
