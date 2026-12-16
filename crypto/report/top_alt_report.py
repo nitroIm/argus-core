@@ -3,11 +3,16 @@
 5 зелёных шариков сверху (рост) + 5 красных снизу (падение).
 Внутри шарика: тикер, изменение за 24ч, цена.
 
-После генерации PNG отправляет картинку в стену группы ВК (без текста).
+После генерации PNG конвертируется в JPEG и отправляется в стену группы ВК
+(только вложение, без текста). Используется рабочая схема загрузки из
+evening_news_report.py.
 """
 
+import io
 import logging
 import os
+import random
+import string
 import sys
 import time
 from datetime import datetime, timezone
@@ -20,6 +25,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Circle
+from PIL import Image
 
 # ---------- пути ----------
 REPORT_DIR = Path(__file__).resolve().parent
@@ -30,9 +36,6 @@ LOG_PATH = REPORT_DIR / "top_alt.log"
 
 # ---------- настройки ----------
 CMC_URL = "https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest"
-VK_API_URL = "https://api.vk.com/method/"
-VK_API_VERSION = "5.199"
-
 TOP_LIMIT = 100
 TOP_N = 5
 
@@ -50,6 +53,15 @@ RED = "#ef5350"
 RED_EDGE = "#b83b36"
 RED_HIGHLIGHT = "#ff8a80"
 
+HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/120.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json",
+}
+
 # Убираем только стейблкоины/фиат и обёртки/стейкинг.
 # BTC и ETH остаются в общем Топ-100.
 EXCLUDE_SYMBOLS = {
@@ -64,7 +76,6 @@ EXCLUDE_SYMBOLS = {
 
 # ---------- окружение ----------
 def load_dotenv() -> None:
-    """Опциональная подгрузка .env для локального запуска."""
     candidates = [
         PROJECT_ROOT / ".env",
         REPORT_DIR / ".env",
@@ -265,7 +276,6 @@ def render_top_movers(
         pct: str,
         price: str,
     ) -> None:
-        # Основной шар
         ax.add_patch(
             Circle(
                 (x, y), radius,
@@ -273,7 +283,6 @@ def render_top_movers(
                 linewidth=2.5, alpha=0.96, zorder=2,
             )
         )
-        # Блик
         ax.add_patch(
             Circle(
                 (x - radius * 0.30, y + radius * 0.32),
@@ -283,7 +292,6 @@ def render_top_movers(
             )
         )
 
-        # Тикер
         ax.text(
             x, y + radius * 0.38, sym,
             color=TEXT_COLOR,
@@ -291,7 +299,6 @@ def render_top_movers(
             fontweight="bold",
             ha="center", va="center", zorder=3,
         )
-        # Процент
         ax.text(
             x, y + radius * 0.02, pct,
             color=TEXT_COLOR,
@@ -299,7 +306,6 @@ def render_top_movers(
             fontweight="bold",
             ha="center", va="center", zorder=3,
         )
-        # Цена
         ax.text(
             x, y - radius * 0.36, price,
             color="#e6edf3",
@@ -349,92 +355,153 @@ def render_top_movers(
     return out_path
 
 
-# ---------- VK ----------
-def send_to_vk(
-    image_path: Path,
-    token: str,
-    group_id: str,
-    api_version: str = VK_API_VERSION,
-) -> dict:
-    group_id_int = int(str(group_id).strip())
+# ---------- VK (схема из evening_news_report.py) ----------
+def prepare_jpeg_buf(image_path: Path) -> io.BytesIO:
+    """Конвертирует PNG в JPEG (RGB, ширина до 1080), как в evening_news_report."""
+    img = Image.open(image_path).convert("RGB")
+    max_width = 1080
+    if img.width > max_width:
+        ratio = max_width / img.width
+        new_size = (max_width, int(img.height * ratio))
+        img = img.resize(new_size, Image.Resampling.LANCZOS)
 
-    # 1) Получаем сервер загрузки
-    r = requests.get(
-        f"{VK_API_URL}photos.getWallUploadServer",
-        params={
-            "group_id": group_id_int,
-            "access_token": token,
-            "v": api_version,
+    out_buf = io.BytesIO()
+    img.save(out_buf, format="JPEG", quality=85)
+    out_buf.seek(0)
+    return out_buf
+
+
+def upload_photo_to_vk(photo_buf: io.BytesIO) -> Optional[str]:
+    vk_token = (os.getenv("VK_TOKEN") or "").strip()
+    vk_group_id = (os.getenv("VK_GROUP_ID") or "").strip()
+
+    logging.info(">>> VK UPLOAD START")
+    if not vk_token or not vk_group_id:
+        logging.error(">>> VK ERROR: Empty VK_TOKEN or VK_GROUP_ID")
+        return None
+
+    gid = vk_group_id.replace("-", "")
+    img_data = photo_buf.getvalue()
+    logging.info(">>> VK: Image size = %d bytes", len(img_data))
+
+    attempts = [
+        {"ua": HEADERS["User-Agent"], "v": "5.199"},
+        {"ua": HEADERS["User-Agent"], "v": "5.131"},
+        {
+            "ua": (
+                "VKAndroidApp/7.14-14800 (Android 13; SDK 33; arm64-v8a; "
+                "Google Pixel 7; ru; 1080x2400)"
+            ),
+            "v": "5.199",
         },
-        timeout=REQUEST_TIMEOUT,
-    )
-    r.raise_for_status()
-    payload = r.json()
-    if "error" in payload:
-        raise RuntimeError(f"VK getWallUploadServer error: {payload['error']}")
+    ]
 
-    upload_url = payload["response"]["upload_url"]
+    for attempt_idx, cfg in enumerate(attempts, 1):
+        try:
+            logging.info(
+                ">>> VK: Attempt %d/%d (v=%s, UA=%s...)",
+                attempt_idx, len(attempts), cfg["v"], cfg["ua"][:30],
+            )
 
-    # 2) Загружаем файл
-    with image_path.open("rb") as f:
-        up_resp = requests.post(
-            upload_url,
-            files={"photo": f},
-            timeout=REQUEST_TIMEOUT * 2,
-        )
-    up_resp.raise_for_status()
-    up_json = up_resp.json()
+            url = "https://api.vk.com/method/photos.getWallUploadServer"
+            r = requests.post(
+                url,
+                data={"group_id": gid, "access_token": vk_token, "v": cfg["v"]},
+                headers=HEADERS,
+                timeout=20,
+            )
 
-    if not up_json.get("photo") or up_json["photo"] in ("[]", "null"):
-        raise RuntimeError(f"VK upload failed: {up_json}")
+            if r.status_code != 200:
+                logging.error("HTTP %s: %s", r.status_code, r.text[:100])
+                continue
+            r_data = r.json()
+            if "error" in r_data:
+                logging.error("API ERROR: %s", r_data["error"])
+                continue
 
-    # 3) Сохраняем фото на стене
-    save = requests.get(
-        f"{VK_API_URL}photos.saveWallPhoto",
-        params={
-            "group_id": group_id_int,
-            "photo": up_json["photo"],
-            "server": up_json["server"],
-            "hash": up_json["hash"],
-            "access_token": token,
-            "v": api_version,
-        },
-        timeout=REQUEST_TIMEOUT,
-    )
-    save.raise_for_status()
-    save_json = save.json()
-    if "error" in save_json:
-        raise RuntimeError(f"VK saveWallPhoto error: {save_json['error']}")
+            upload_url = r_data["response"]["upload_url"]
+            fname = "".join(
+                random.choices(string.ascii_lowercase + string.digits, k=8)
+            ) + ".jpg"
 
-    saved = save_json["response"][0]
-    owner_id = saved["owner_id"]
-    photo_id = saved["id"]
+            logging.info(">>> VK: Uploading file as %s...", fname)
+            upload_headers = {"User-Agent": cfg["ua"], "Accept": "*/*"}
+            r = requests.post(
+                upload_url,
+                files={"photo": (fname, img_data, "image/jpeg")},
+                headers=upload_headers,
+                timeout=30,
+            )
 
-    # 4) Публикуем пост в группу (только фото, без текста)
-    post = requests.get(
-        f"{VK_API_URL}wall.post",
-        params={
-            "owner_id": -abs(group_id_int),
+            if r.status_code != 200:
+                logging.error("UPLOAD HTTP %s: %s", r.status_code, r.text[:100])
+                continue
+            r_upload = r.json()
+
+            if not r_upload.get("photo"):
+                logging.error("UPLOAD EMPTY PHOTO. Response: %s", r_upload)
+                time.sleep(2)
+                continue
+
+            logging.info(">>> VK: Saving photo...")
+            url = "https://api.vk.com/method/photos.saveWallPhoto"
+            params = {
+                "group_id": gid,
+                "photo": r_upload["photo"],
+                "server": r_upload["server"],
+                "hash": r_upload["hash"],
+                "access_token": vk_token,
+                "v": cfg["v"],
+            }
+            res = requests.post(url, data=params, headers=HEADERS, timeout=20)
+
+            if res.status_code != 200:
+                logging.error("SAVE HTTP %s: %s", res.status_code, res.text[:100])
+                continue
+            res_data = res.json()
+            if "error" in res_data:
+                logging.error("SAVE API ERROR: %s", res_data["error"])
+                continue
+
+            saved = res_data["response"][0]
+            attach = f"photo{saved['owner_id']}_{saved['id']}"
+            logging.info(">>> VK SUCCESS: %s", attach)
+            return attach
+
+        except Exception as e:
+            logging.error(">>> VK CRITICAL ERROR attempt %d: %s", attempt_idx, e)
+            time.sleep(2)
+
+    logging.error(">>> VK UPLOAD FAILED after all attempts.")
+    return None
+
+
+def send_vk_photo_only(photo_attachment: str) -> bool:
+    """Публикует пост в группу ВК только с картинкой (без текста)."""
+    vk_token = (os.getenv("VK_TOKEN") or "").strip()
+    vk_group_id = (os.getenv("VK_GROUP_ID") or "").strip()
+    if not vk_token or not vk_group_id or not photo_attachment:
+        return False
+
+    try:
+        gid = vk_group_id.strip()
+        owner_id = gid if gid.startswith("-") else "-" + gid
+        url = "https://api.vk.com/method/wall.post"
+        params = {
+            "owner_id": owner_id,
             "from_group": 1,
-            "attachments": f"photo{owner_id}_{photo_id}",
-            "access_token": token,
-            "v": api_version,
-        },
-        timeout=REQUEST_TIMEOUT,
-    )
-    post.raise_for_status()
-    post_json = post.json()
-    if "error" in post_json:
-        raise RuntimeError(f"VK wall.post error: {post_json['error']}")
-
-    logging.info(
-        "Отправлено в ВК: group=%s, photo=%s_%s, post_id=%s",
-        group_id_int,
-        owner_id,
-        photo_id,
-        post_json.get("response", {}).get("post_id"),
-    )
-    return post_json["response"]
+            "attachments": photo_attachment,
+            "access_token": vk_token,
+            "v": "5.199",
+        }
+        r = requests.post(url, data=params, headers=HEADERS, timeout=30)
+        ok = "error" not in r.json()
+        if not ok:
+            logging.error("VK wall.post error: %s", r.text[:200])
+        return ok
+    except Exception as e:
+        logging.error("VK Wall Post Error: %s", e)
+        return False
 
 
 # ---------- точка входа ----------
@@ -455,13 +522,20 @@ def main() -> int:
     try:
         path = generate_top_alt_report()
 
-        vk_token = os.getenv("VK_TOKEN")
-        vk_group_id = os.getenv("VK_GROUP_ID")
-        if not vk_token or not vk_group_id:
-            raise RuntimeError("Не заданы VK_TOKEN или VK_GROUP_ID")
+        # Конвертируем в JPEG и отправляем как в evening_news_report.py
+        photo_buf = prepare_jpeg_buf(path)
+        photo_att = upload_photo_to_vk(photo_buf)
 
-        send_to_vk(path, vk_token, vk_group_id)
-        return 0
+        if not photo_att:
+            logging.warning("Не удалось загрузить фото в VK.")
+            return 1
+
+        if send_vk_photo_only(photo_att):
+            logging.info("Пост с картинкой отправлен в ВК.")
+            return 0
+        else:
+            logging.error("Не удалось опубликовать пост в ВК.")
+            return 1
     except Exception as exc:
         logging.exception("Ошибка: %s", exc)
         return 1
