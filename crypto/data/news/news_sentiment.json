@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T11:05:41.284523+00:00",
-  "total_news": 75,
-  "avg_sentiment": -0.203,
-  "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 11,
-  "bearish_count": 19,
-  "neutral_count": 45,
+  "generated_at": "2026-12-16T12:05:37.189181+00:00",
+  "total_news": 103,
+  "avg_sentiment": -0.085,
+  "mood": "🟡 НЕЙТРАЛЬНОЕ",
+  "bullish_count": 17,
+  "bearish_count": 27,
+  "neutral_count": 59,
   "fake_count": 0,
-  "cross_confirmed": 1,
+  "cross_confirmed": 5,
   "by_source": {
     "Cointelegraph": {
       "total": 21,
@@ -21,13 +21,18 @@
     },
     "Bitcoin.com": {
       "total": 8,
-      "bull": 2,
+      "bull": 1,
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 7,
-      "bull": 1,
+      "total": 8,
+      "bull": 2,
       "bear": 3
+    },
+    "CryptoPotato": {
+      "total": 27,
+      "bull": 6,
+      "bear": 8
     },
     "Bitcoinist": {
       "total": 8,
@@ -42,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
+      "url": "https://cryptoslate.com/core-lightning-urges-bitcoin-operators-to-upgrade-but-its-newest-release-comes-with-a-catch/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T11:10:20+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T12:05:36.191719+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Core Lightning urges Bitcoin operators to upgrade but its newest release comes with a catch",
+      "cross_check": 1
+    },
+    {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -53,10 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.042374+00:00",
+      "collected_at": "2026-12-16T12:05:35.877325+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "cross_check": 2
+      "cross_check": 3
     },
     {
       "title": "WisdomTree secures SEC relief for tokenized ETF shares",
@@ -70,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.042420+00:00",
+      "collected_at": "2026-12-16T12:05:35.877370+00:00",
       "effective_weight": 1.04,
       "title_original": "WisdomTree secures SEC relief for tokenized ETF shares",
       "cross_check": 1
@@ -87,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.042480+00:00",
+      "collected_at": "2026-12-16T12:05:35.877428+00:00",
       "effective_weight": 1.04,
       "title_original": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "cross_check": 1
@@ -104,47 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.042675+00:00",
+      "collected_at": "2026-12-16T12:05:35.877612+00:00",
       "effective_weight": 1.04,
       "title_original": "Google Cloud shuts down blockchain node services amid institutional push",
-      "cross_check": 1
-    },
-    {
-      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-15T19:16:03+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.096651+00:00",
-      "effective_weight": 0.88,
-      "title_original": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
-      "url": "https://bitcoinist.com/ethereum-whale-liquidation/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-16T11:00:18+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-16T11:05:40.500769+00:00",
-      "effective_weight": 1.215,
-      "title_original": "Ethereum Whale Hit by $300M in Liquidations, Still Owes $115M",
-      "cross_check": 1
-    },
     {
       "title": "Разработчики Ethereum предупредили о рисках перехода на постквантовые кошельки",
       "url": "https://forklog.com/news/razrabotchiki-ethereum-predupredili-o-riskah-perehoda-na-postkvantovye-koshelki",
@@ -157,7 +145,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:41.246649+00:00",
+      "collected_at": "2026-12-16T12:05:37.131223+00:00",
       "effective_weight": 1.2,
       "title_original": "Разработчики Ethereum предупредили о рисках перехода на постквантовые кошельки",
       "cross_check": 1
@@ -174,7 +162,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.042531+00:00",
+      "collected_at": "2026-12-16T12:05:35.877476+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "cross_check": 1
@@ -191,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.042627+00:00",
+      "collected_at": "2026-12-16T12:05:35.877566+00:00",
       "effective_weight": 1.04,
       "title_original": "US producer prices fall less than expected as Bitcoin slides to $44K",
       "cross_check": 1
@@ -208,10 +196,27 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T11:05:40.267557+00:00",
+      "collected_at": "2026-12-16T12:05:36.132817+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Below $30,000 Could Mean a ‘Path to Zero,’ Cryptoquant CEO Says",
       "cross_check": 2
+    },
+    {
+      "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
+      "url": "https://cryptoslate.com/bitcoin-got-lower-inflation-and-falling-treasury-yields-but-buyers-are-still-missing/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-16T10:00:09+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T12:05:36.191777+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
+      "cross_check": 1
     }
   ]
 }
