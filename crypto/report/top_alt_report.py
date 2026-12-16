@@ -4,8 +4,7 @@
 Внутри шарика: тикер, изменение за 24ч, цена.
 
 После генерации PNG конвертируется в JPEG и отправляется в стену группы ВК
-(только вложение, без текста). Используется рабочая схема загрузки из
-evening_news_report.py.
+(только вложение, без текста).
 """
 
 import io
@@ -196,25 +195,34 @@ def fmt_pct(v: float) -> str:
 def symbol_fontsize(sym: str) -> float:
     n = len(sym)
     if n <= 3:
-        return 15.0
+        return 24.0
     if n == 4:
-        return 13.5
+        return 21.0
     if n == 5:
-        return 12.0
+        return 19.0
     if n == 6:
-        return 10.5
-    return 9.5
+        return 16.5
+    return 14.5
+
+
+def pct_fontsize(pct_str: str) -> float:
+    n = len(pct_str)
+    if n <= 5:
+        return 20.0
+    if n <= 6:
+        return 19.0
+    return 17.5
 
 
 def price_fontsize(price_str: str) -> float:
     n = len(price_str)
     if n <= 6:
-        return 10.5
+        return 15.0
     if n <= 8:
-        return 9.5
+        return 14.0
     if n <= 10:
-        return 8.5
-    return 7.8
+        return 12.5
+    return 11.0
 
 
 # ---------- рендер ----------
@@ -235,27 +243,27 @@ def render_top_movers(
     y_top = 4.55
     y_bottom = 1.45
 
-    # Заголовок
+    # Заголовок (увеличен)
     ax.text(
-        0.25, 6.12, "Топ-100 альткоинов: рост и падение за 24 часа",
-        color=TEXT_COLOR, fontsize=18, fontweight="bold",
+        0.25, 6.10, "Топ-100 альткоинов: рост и падение за 24 часа",
+        color=TEXT_COLOR, fontsize=24, fontweight="bold",
         ha="left", va="center",
     )
     ts = datetime.now(timezone.utc).strftime("%d.%m.%Y %H:%M UTC")
     ax.text(
-        9.75, 6.12, ts,
-        color=MUTED_COLOR, fontsize=9.5, ha="right", va="center",
+        9.75, 6.10, ts,
+        color=MUTED_COLOR, fontsize=11.5, ha="right", va="center",
     )
 
-    # Подписи рядов
+    # Подписи рядов (увеличены)
     ax.text(
-        0.25, 5.68, "▲ ЛИДЕРЫ РОСТА",
-        color=GREEN, fontsize=11.5, fontweight="bold",
+        0.25, 5.66, "▲ ЛИДЕРЫ РОСТА",
+        color=GREEN, fontsize=16, fontweight="bold",
         ha="left", va="center",
     )
     ax.text(
-        0.25, 0.32, "▼ ЛИДЕРЫ ПАДЕНИЯ",
-        color=RED, fontsize=11.5, fontweight="bold",
+        0.25, 0.30, "▼ ЛИДЕРЫ ПАДЕНИЯ",
+        color=RED, fontsize=16, fontweight="bold",
         ha="left", va="center",
     )
 
@@ -292,22 +300,25 @@ def render_top_movers(
             )
         )
 
+        # Тикер
         ax.text(
-            x, y + radius * 0.38, sym,
+            x, y + radius * 0.40, sym,
             color=TEXT_COLOR,
             fontsize=symbol_fontsize(sym),
             fontweight="bold",
             ha="center", va="center", zorder=3,
         )
+        # Процент
         ax.text(
             x, y + radius * 0.02, pct,
             color=TEXT_COLOR,
-            fontsize=12.5,
+            fontsize=pct_fontsize(pct),
             fontweight="bold",
             ha="center", va="center", zorder=3,
         )
+        # Цена
         ax.text(
-            x, y - radius * 0.36, price,
+            x, y - radius * 0.38, price,
             color="#e6edf3",
             fontsize=price_fontsize(price),
             ha="center", va="center", zorder=3,
@@ -355,9 +366,8 @@ def render_top_movers(
     return out_path
 
 
-# ---------- VK (схема из evening_news_report.py) ----------
+# ---------- VK ----------
 def prepare_jpeg_buf(image_path: Path) -> io.BytesIO:
-    """Конвертирует PNG в JPEG (RGB, ширина до 1080), как в evening_news_report."""
     img = Image.open(image_path).convert("RGB")
     max_width = 1080
     if img.width > max_width:
@@ -366,7 +376,7 @@ def prepare_jpeg_buf(image_path: Path) -> io.BytesIO:
         img = img.resize(new_size, Image.Resampling.LANCZOS)
 
     out_buf = io.BytesIO()
-    img.save(out_buf, format="JPEG", quality=85)
+    img.save(out_buf, format="JPEG", quality=88)
     out_buf.seek(0)
     return out_buf
 
@@ -477,7 +487,6 @@ def upload_photo_to_vk(photo_buf: io.BytesIO) -> Optional[str]:
 
 
 def send_vk_photo_only(photo_attachment: str) -> bool:
-    """Публикует пост в группу ВК только с картинкой (без текста)."""
     vk_token = (os.getenv("VK_TOKEN") or "").strip()
     vk_group_id = (os.getenv("VK_GROUP_ID") or "").strip()
     if not vk_token or not vk_group_id or not photo_attachment:
@@ -522,7 +531,6 @@ def main() -> int:
     try:
         path = generate_top_alt_report()
 
-        # Конвертируем в JPEG и отправляем как в evening_news_report.py
         photo_buf = prepare_jpeg_buf(path)
         photo_att = upload_photo_to_vk(photo_buf)
 
