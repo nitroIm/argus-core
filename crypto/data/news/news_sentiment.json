@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T00:05:40.039555+00:00",
+  "generated_at": "2026-12-16T01:05:37.772814+00:00",
   "total_news": 105,
-  "avg_sentiment": -0.187,
+  "avg_sentiment": -0.204,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 17,
   "bearish_count": 26,
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
-      "url": "https://cryptoslate.com/nearly-20-million-xrp-left-franklin-templetons-etf-holdings-and-their-destination-remains-unclear/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-15T23:30:28+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.558308+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
-      "cross_check": 1
-    },
-    {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172156+00:00",
+      "collected_at": "2026-12-16T01:05:36.352426+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "cross_check": 2
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172210+00:00",
+      "collected_at": "2026-12-16T01:05:36.352498+00:00",
       "effective_weight": 1.3,
       "title_original": "WisdomTree secures SEC relief for tokenized ETF shares",
       "cross_check": 1
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172263+00:00",
+      "collected_at": "2026-12-16T01:05:36.352569+00:00",
       "effective_weight": 1.3,
       "title_original": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
       "cross_check": 1
@@ -126,9 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.255636+00:00",
+      "collected_at": "2026-12-16T01:05:36.390145+00:00",
       "effective_weight": 1.1,
       "title_original": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "cross_check": 1
+    },
+    {
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "url": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-15T17:38:26+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-16T01:05:36.352840+00:00",
+      "effective_weight": 1.04,
+      "title_original": "Google Cloud shuts down blockchain node services amid institutional push",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172312+00:00",
+      "collected_at": "2026-12-16T01:05:36.352634+00:00",
       "effective_weight": 1.3,
       "title_original": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172406+00:00",
+      "collected_at": "2026-12-16T01:05:36.352764+00:00",
       "effective_weight": 1.04,
       "title_original": "US producer prices fall less than expected as Bitcoin slides to $44K",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 3.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172702+00:00",
+      "collected_at": "2026-12-16T01:05:36.353191+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
       "cross_check": 2
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172762+00:00",
+      "collected_at": "2026-12-16T01:05:36.353271+00:00",
       "effective_weight": 1.04,
       "title_original": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-16T00:05:38.172814+00:00",
+      "collected_at": "2026-12-16T01:05:36.353340+00:00",
       "effective_weight": 1.04,
       "title_original": "US states sue to block CFTC’s new prediction market rule",
       "cross_check": 1
