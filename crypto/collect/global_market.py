@@ -1,6 +1,14 @@
 # ============================================================
-# ARGUS - GLOBAL MARKETS COLLECTOR (v1.2.0)
+# ARGUS - GLOBAL MARKETS COLLECTOR (v1.3.0)
 # Path: crypto/collect/global_market.py
+#
+# v1.3.0:
+#   - Один недоступный тикер больше НЕ роняет весь сбор.
+#   - Алерт в TG только при критике (БД, нет market_hours,
+#     упало >= ALERT_MIN_FAIL_PCT% открытых рынков, или saved == 0
+#     при opened > 0).
+#   - Fallback для Yahoo: если period="1d" пусто -> пробуем "5d"
+#     и берём последнюю доступную свечу.
 # ============================================================
 
 import os
@@ -17,12 +25,13 @@ log = logging.getLogger("global_market")
 DB_URL = (os.getenv("AIVEN_DB_URL") or "").strip()
 ALERT_PATH = "crypto/data/temp/global_market.txt"
 
-# Буфер после открытия рынка (в минутах).
-# Если рынок открылся меньше OPEN_BUFFER_MIN минут назад, скрипт его пропускает,
-# чтобы дать Yahoo время сформировать первую свечу. Заберём на следующем запуске cron.
+# Буфер после открытия рынка (в минутах)
 OPEN_BUFFER_MIN = 30
 
-# Справочник названий и стран
+# Порог "критичности": если упало >= этого % от числа открытых рынков
+# (и открытых было > 0), шлём алерт и выходим с exit 1.
+ALERT_MIN_FAIL_PCT = float(os.getenv("ALERT_MIN_FAIL_PCT", "50"))
+
 TICKER_META = {
     "^N225": {"name": "Nikkei 225", "country": "Japan"},
     "^HSI": {"name": "Hang Seng", "country": "Hong Kong"},
@@ -35,15 +44,12 @@ TICKER_META = {
     "^KLSE": {"name": "KLCI", "country": "Malaysia"},
     "^SET.BK": {"name": "SET Index", "country": "Thailand"},
     "^BSESN": {"name": "BSE Sensex", "country": "India"},
-    # ЕВРОПА
     "^GDAXI": {"name": "DAX", "country": "Germany"},
     "^FTSE": {"name": "FTSE 100", "country": "UK"},
     "^FCHI": {"name": "CAC 40", "country": "France"},
-    # США
     "^GSPC": {"name": "S&P 500", "country": "US"},
     "^IXIC": {"name": "NASDAQ Composite", "country": "US"},
     "^VIX": {"name": "CBOE Volatility Index", "country": "US"},
-    # ГЛОБАЛЬНЫЕ
     "DX-Y.NYB": {"name": "US Dollar Index", "country": "Global"},
     "GC=F": {"name": "Gold Futures", "country": "Global"},
     "CL=F": {"name": "Crude Oil Futures", "country": "Global"},
@@ -57,19 +63,13 @@ def get_conn():
 
 
 def time_to_minutes(t):
-    """'HH:MM' или datetime.time -> минуты от начала суток."""
     if isinstance(t, str):
         h, m = t.split(":")
         return int(h) * 60 + int(m)
-    # datetime.time
     return t.hour * 60 + t.minute
 
 
 def is_market_open(market_row, now_utc):
-    """
-    Возвращает (is_open: bool, reason: str|None).
-    reason = None (открыт), "weekend", "closed", "buffer", "lunch".
-    """
     ticker, region, tz, open_utc, close_utc, lunch_start, lunch_end, trading_days = market_row
 
     current_day = now_utc.isoweekday()
@@ -85,7 +85,6 @@ def is_market_open(market_row, now_utc):
 
     current_time = now_utc.strftime("%H:%M")
 
-    # Грубая проверка попадания в торговое окно (как было раньше)
     if open_utc > close_utc:
         is_time_open = current_time >= open_utc or current_time < close_utc
     else:
@@ -94,20 +93,16 @@ def is_market_open(market_row, now_utc):
     if not is_time_open:
         return False, "closed"
 
-    # Буфер после открытия: рынок открылся только что -> пропускаем
     cur_min = time_to_minutes(current_time)
     open_min = time_to_minutes(open_utc)
     close_min = time_to_minutes(close_utc)
 
     if open_min <= close_min:
-        # обычный внутридневной рынок
         if open_min <= cur_min < open_min + OPEN_BUFFER_MIN:
             return False, "buffer"
     else:
-        # рынок через полночь (open > close)
         if cur_min >= open_min and cur_min < open_min + OPEN_BUFFER_MIN:
             return False, "buffer"
-        # буфер, переходящий через 00:00
         if open_min + OPEN_BUFFER_MIN > 1440:
             end_buf = open_min + OPEN_BUFFER_MIN - 1440
             if cur_min < end_buf:
@@ -121,7 +116,6 @@ def is_market_open(market_row, now_utc):
 
 
 def classify_error(err_text):
-    """Возвращает (категория, рекомендация) по тексту исключения."""
     e = (err_text or "").lower()
     if "empty dataframe" in e or "possibly delisted" in e or "no price data" in e:
         return (
@@ -129,25 +123,15 @@ def classify_error(err_text):
             "Вероятно, момент открытия или сбой Yahoo. Ждать следующий запуск; если повторится 2+ раза — проверить тикер.",
         )
     if "timeout" in e or "connection" in e or "remote" in e or "network" in e:
-        return (
-            "Сетевая ошибка",
-            "Транзиентно. Перезапуск обычно помогает.",
-        )
+        return ("Сетевая ошибка", "Транзиентно. Перезапуск обычно помогает.")
     if "keyerror" in e or "valueerror" in e or "typeerror" in e or "indexerror" in e:
-        return (
-            "Структурная ошибка данных",
-            "Требуется правка кода — само не выровняется.",
-        )
+        return ("Структурная ошибка данных", "Требуется правка кода — само не выровняется.")
     if "db" in e or "psycopg" in e or "sql" in e:
-        return (
-            "Ошибка БД",
-            "Проверить AIVEN_DB_URL и доступность БД.",
-        )
+        return ("Ошибка БД", "Проверить AIVEN_DB_URL и доступность БД.")
     return ("Прочее", "Смотреть лог GitHub Actions.")
 
 
 def write_alert(errors, checked, opened, saved):
-    """Пишет файл алерта ТОЛЬКО если есть ошибки."""
     if not errors:
         return
     try:
@@ -168,11 +152,25 @@ def write_alert(errors, checked, opened, saved):
         log.error(f"Failed to write alert file: {e}")
 
 
+def fetch_yahoo(ticker):
+    """Пытаемся скачать 1d, при пустом — 5d (fallback). Возвращает (df, used_fallback)."""
+    df = yf.download(ticker, period="1d", interval="1h", progress=False)
+    if df is not None and not df.empty:
+        return df, False
+
+    # Fallback: попробуем 5d, чтобы взять последнюю доступную свечу
+    df2 = yf.download(ticker, period="5d", interval="1h", progress=False)
+    if df2 is not None and not df2.empty:
+        return df2, True
+
+    raise Exception("Empty dataframe returned (1d and 5d both empty)")
+
+
 def main():
-    log.info("STARTING GLOBAL MARKET COLLECTOR")
+    log.info("STARTING GLOBAL MARKET COLLECTOR v1.3.0")
     now_utc = datetime.now(timezone.utc)
     log.info(f"Current UTC time: {now_utc.strftime('%Y-%m-%d %H:%M:%S')}")
-    log.info(f"Open buffer: {OPEN_BUFFER_MIN} min (skip markets that opened less than this ago)")
+    log.info(f"Open buffer: {OPEN_BUFFER_MIN} min | Alert threshold: {ALERT_MIN_FAIL_PCT}% of opened")
 
     try:
         conn = get_conn()
@@ -181,7 +179,7 @@ def main():
         write_alert([("DB", "Aiven", f"DB Connection Error: {e}")], 0, 0, 0)
         sys.exit(1)
 
-    has_error = False
+    critical_error = False
     errors = []
     checked = 0
     opened = 0
@@ -222,9 +220,7 @@ def main():
             log.info(f"  ⏳ {ticker}: Market open. Fetching...")
 
             try:
-                df = yf.download(ticker, period="1d", interval="1h", progress=False)
-                if df.empty:
-                    raise Exception("Empty dataframe returned")
+                df, used_fallback = fetch_yahoo(ticker)
 
                 open_price = float(df["Open"].values.flatten()[-1])
                 high_price = float(df["High"].values.flatten()[-1])
@@ -251,30 +247,57 @@ def main():
                     )
                 conn.commit()
                 saved += 1
-                log.info(f"  ✅ {ticker}: Saved (Time: {open_time.strftime('%H:%M')}, Close: {close_price})")
+                fb_note = " [fallback 5d]" if used_fallback else ""
+                log.info(f"  ✅ {ticker}: Saved (Time: {open_time.strftime('%H:%M')}, Close: {close_price}){fb_note}")
 
             except Exception as e:
                 log.error(f"  ❌ {ticker}: Fetch/Save error - {e}")
                 conn.rollback()
-                has_error = True
                 meta = TICKER_META.get(ticker, {"name": ticker})
                 errors.append((ticker, meta["name"], str(e)))
+                # НЕ ставим critical_error здесь — решаем в конце по доле упавших
 
             time.sleep(0.5)
 
     except Exception as e:
         log.error(f"General Error: {e}")
-        has_error = True
+        critical_error = True
         errors.append(("general", "Collector", str(e)))
     finally:
         conn.close()
 
-    if has_error:
-        log.error("Collector finished with errors. Triggering failure alert.")
+    # ── Логика критичности ─────────────────────────────────────
+    # 1) Если была общая/критическая ошибка -> падаем.
+    # 2) Если открытых рынков 0 -> всё ок (ночь/выходной), exit 0.
+    # 3) Если ни один открытый рынок не сохранился -> критично.
+    # 4) Если доля упавших >= ALERT_MIN_FAIL_PCT% -> критично.
+    fail_pct = (len(errors) / opened * 100.0) if opened > 0 else 0.0
+
+    if critical_error:
+        log.error("CRITICAL error during collection. Triggering failure alert.")
         write_alert(errors, checked, opened, saved)
         sys.exit(1)
 
-    log.info("DONE SUCCESSFULLY.")
+    if opened == 0:
+        log.info(f"DONE. No markets were open (checked={checked}). Nothing to collect.")
+        sys.exit(0)
+
+    if saved == 0:
+        log.error(f"CRITICAL: opened={opened} but saved=0. Triggering failure alert.")
+        write_alert(errors, checked, opened, saved)
+        sys.exit(1)
+
+    if fail_pct >= ALERT_MIN_FAIL_PCT:
+        log.error(f"CRITICAL: {len(errors)} of {opened} opened markets failed ({fail_pct:.0f}% >= {ALERT_MIN_FAIL_PCT}%). Triggering failure alert.")
+        write_alert(errors, checked, opened, saved)
+        sys.exit(1)
+
+    if errors:
+        log.warning(f"SOFT failures: {len(errors)} of {opened} opened markets failed ({fail_pct:.1f}% < {ALERT_MIN_FAIL_PCT}%). Continuing without alert.")
+        for t, n, err in errors:
+            log.warning(f"  ⚠️ {t} ({n}): {err}")
+
+    log.info(f"DONE SUCCESSFULLY. checked={checked}, opened={opened}, saved={saved}, soft_failed={len(errors)}")
 
 
 if __name__ == "__main__":
