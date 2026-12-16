@@ -3,10 +3,7 @@
 5 зелёных шариков сверху (рост) + 5 красных снизу (падение).
 Внутри шарика: тикер, изменение за 24ч, цена.
 
-Запуск:
-    python report/top_alt_report.py
-
-Ключ CMC_API_KEY берётся из переменных окружения.
+После генерации PNG отправляет картинку в стену группы ВК (без текста).
 """
 
 import logging
@@ -33,6 +30,9 @@ LOG_PATH = REPORT_DIR / "top_alt.log"
 
 # ---------- настройки ----------
 CMC_URL = "https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest"
+VK_API_URL = "https://api.vk.com/method/"
+VK_API_VERSION = "5.199"
+
 TOP_LIMIT = 100
 TOP_N = 5
 
@@ -51,7 +51,7 @@ RED_EDGE = "#b83b36"
 RED_HIGHLIGHT = "#ff8a80"
 
 # Убираем только стейблкоины/фиат и обёртки/стейкинг.
-# BTC и ETH остаются в Топ-100.
+# BTC и ETH остаются в общем Топ-100.
 EXCLUDE_SYMBOLS = {
     # стейблкоины и фиат
     "USDT", "USDC", "USDE", "DAI", "FDUSD", "TUSD", "USDS", "BUSD",
@@ -224,8 +224,9 @@ def render_top_movers(
     y_top = 4.55
     y_bottom = 1.45
 
+    # Заголовок
     ax.text(
-        0.25, 6.12, "Топ-100 CoinMarketCap: лидеры за 24ч",
+        0.25, 6.12, "Топ-100 альткоинов: рост и падение за 24 часа",
         color=TEXT_COLOR, fontsize=18, fontweight="bold",
         ha="left", va="center",
     )
@@ -235,17 +236,19 @@ def render_top_movers(
         color=MUTED_COLOR, fontsize=9.5, ha="right", va="center",
     )
 
+    # Подписи рядов
     ax.text(
-        0.25, 5.68, "▲ РОСТ ЗА 24Ч",
+        0.25, 5.68, "▲ ЛИДЕРЫ РОСТА",
         color=GREEN, fontsize=11.5, fontweight="bold",
         ha="left", va="center",
     )
     ax.text(
-        0.25, 0.32, "▼ ПАДЕНИЕ ЗА 24Ч",
+        0.25, 0.32, "▼ ЛИДЕРЫ ПАДЕНИЯ",
         color=RED, fontsize=11.5, fontweight="bold",
         ha="left", va="center",
     )
 
+    # Разделитель
     ax.plot(
         [0.3, 9.7], [3.0, 3.0],
         color="#243041", lw=1, ls="--", alpha=0.6,
@@ -262,7 +265,7 @@ def render_top_movers(
         pct: str,
         price: str,
     ) -> None:
-        # основной шар
+        # Основной шар
         ax.add_patch(
             Circle(
                 (x, y), radius,
@@ -270,7 +273,7 @@ def render_top_movers(
                 linewidth=2.5, alpha=0.96, zorder=2,
             )
         )
-        # блик для объёма
+        # Блик
         ax.add_patch(
             Circle(
                 (x - radius * 0.30, y + radius * 0.32),
@@ -280,7 +283,7 @@ def render_top_movers(
             )
         )
 
-        # тикер
+        # Тикер
         ax.text(
             x, y + radius * 0.38, sym,
             color=TEXT_COLOR,
@@ -288,7 +291,7 @@ def render_top_movers(
             fontweight="bold",
             ha="center", va="center", zorder=3,
         )
-        # процент
+        # Процент
         ax.text(
             x, y + radius * 0.02, pct,
             color=TEXT_COLOR,
@@ -296,7 +299,7 @@ def render_top_movers(
             fontweight="bold",
             ha="center", va="center", zorder=3,
         )
-        # цена
+        # Цена
         ax.text(
             x, y - radius * 0.36, price,
             color="#e6edf3",
@@ -346,9 +349,96 @@ def render_top_movers(
     return out_path
 
 
+# ---------- VK ----------
+def send_to_vk(
+    image_path: Path,
+    token: str,
+    group_id: str,
+    api_version: str = VK_API_VERSION,
+) -> dict:
+    group_id_int = int(str(group_id).strip())
+
+    # 1) Получаем сервер загрузки
+    r = requests.get(
+        f"{VK_API_URL}photos.getWallUploadServer",
+        params={
+            "group_id": group_id_int,
+            "access_token": token,
+            "v": api_version,
+        },
+        timeout=REQUEST_TIMEOUT,
+    )
+    r.raise_for_status()
+    payload = r.json()
+    if "error" in payload:
+        raise RuntimeError(f"VK getWallUploadServer error: {payload['error']}")
+
+    upload_url = payload["response"]["upload_url"]
+
+    # 2) Загружаем файл
+    with image_path.open("rb") as f:
+        up_resp = requests.post(
+            upload_url,
+            files={"photo": f},
+            timeout=REQUEST_TIMEOUT * 2,
+        )
+    up_resp.raise_for_status()
+    up_json = up_resp.json()
+
+    if not up_json.get("photo") or up_json["photo"] in ("[]", "null"):
+        raise RuntimeError(f"VK upload failed: {up_json}")
+
+    # 3) Сохраняем фото на стене
+    save = requests.get(
+        f"{VK_API_URL}photos.saveWallPhoto",
+        params={
+            "group_id": group_id_int,
+            "photo": up_json["photo"],
+            "server": up_json["server"],
+            "hash": up_json["hash"],
+            "access_token": token,
+            "v": api_version,
+        },
+        timeout=REQUEST_TIMEOUT,
+    )
+    save.raise_for_status()
+    save_json = save.json()
+    if "error" in save_json:
+        raise RuntimeError(f"VK saveWallPhoto error: {save_json['error']}")
+
+    saved = save_json["response"][0]
+    owner_id = saved["owner_id"]
+    photo_id = saved["id"]
+
+    # 4) Публикуем пост в группу (только фото, без текста)
+    post = requests.get(
+        f"{VK_API_URL}wall.post",
+        params={
+            "owner_id": -abs(group_id_int),
+            "from_group": 1,
+            "attachments": f"photo{owner_id}_{photo_id}",
+            "access_token": token,
+            "v": api_version,
+        },
+        timeout=REQUEST_TIMEOUT,
+    )
+    post.raise_for_status()
+    post_json = post.json()
+    if "error" in post_json:
+        raise RuntimeError(f"VK wall.post error: {post_json['error']}")
+
+    logging.info(
+        "Отправлено в ВК: group=%s, photo=%s_%s, post_id=%s",
+        group_id_int,
+        owner_id,
+        photo_id,
+        post_json.get("response", {}).get("post_id"),
+    )
+    return post_json["response"]
+
+
 # ---------- точка входа ----------
 def generate_top_alt_report(out_path: Path = OUT_PATH) -> Path:
-    """Возвращает путь к готовой PNG."""
     coins = fetch_top_coins()
     gainers, losers = pick_movers(coins, TOP_N)
     logging.info(
@@ -364,10 +454,16 @@ def main() -> int:
     setup_logging()
     try:
         path = generate_top_alt_report()
-        logging.info("Готово: %s", path)
+
+        vk_token = os.getenv("VK_TOKEN")
+        vk_group_id = os.getenv("VK_GROUP_ID")
+        if not vk_token or not vk_group_id:
+            raise RuntimeError("Не заданы VK_TOKEN или VK_GROUP_ID")
+
+        send_to_vk(path, vk_token, vk_group_id)
         return 0
     except Exception as exc:
-        logging.exception("Ошибка генерации top_alt: %s", exc)
+        logging.exception("Ошибка: %s", exc)
         return 1
 
 
