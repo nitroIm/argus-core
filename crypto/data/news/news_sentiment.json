@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T07:05:49.470028+00:00",
+  "generated_at": "2026-12-17T08:05:58.217070+00:00",
   "total_news": 102,
-  "avg_sentiment": -0.166,
-  "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 17,
+  "avg_sentiment": -0.122,
+  "mood": "🟡 НЕЙТРАЛЬНОЕ",
+  "bullish_count": 18,
   "bearish_count": 28,
-  "neutral_count": 57,
+  "neutral_count": 56,
   "fake_count": 0,
-  "cross_confirmed": 4,
+  "cross_confirmed": 7,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 9,
       "bull": 0,
-      "bear": 3
+      "bear": 4
     },
     "CryptoSlate": {
       "total": 7,
@@ -31,8 +31,8 @@
     },
     "CryptoPotato": {
       "total": 28,
-      "bull": 6,
-      "bear": 10
+      "bull": 7,
+      "bear": 9
     },
     "Bitcoinist": {
       "total": 8,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin’s 2028 Halving Could Put Miners Under Historic Pressure – Unless BTC Explodes Higher",
+      "url": "https://cryptopotato.com/bitcoins-2028-halving-could-put-miners-under-historic-pressure-unless-btc-explodes-higher/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-17T07:37:37+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-17T08:05:57.147221+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s 2028 Halving Could Put Miners Under Historic Pressure – Unless BTC Explodes Higher",
+      "cross_check": 1
+    },
+    {
       "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
       "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.551804+00:00",
+      "collected_at": "2026-12-17T08:05:38.618705+00:00",
       "effective_weight": 1.04,
       "title_original": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
       "cross_check": 2
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.551914+00:00",
+      "collected_at": "2026-12-17T08:05:38.618784+00:00",
       "effective_weight": 1.04,
       "title_original": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.642066+00:00",
+      "collected_at": "2026-12-17T08:05:56.749841+00:00",
       "effective_weight": 0.88,
       "title_original": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
       "cross_check": 1
@@ -109,30 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.931492+00:00",
+      "collected_at": "2026-12-17T08:05:57.063054+00:00",
       "effective_weight": 0.8,
       "title_original": "WisdomTree sees tokenization helping US ETFs reach $50 trillion, but liquidity remains a major hurdle",
       "cross_check": 1
-    },
-    {
-      "title": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
-      "url": "https://cryptoslate.com/blackrock-and-fidelity-wipe-out-nearly-all-of-bitcoin-etfs-809-million-rebound/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-16T22:30:22+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.931571+00:00",
-      "effective_weight": 0.8,
-      "title_original": "BlackRock and Fidelity wipe out nearly all of Bitcoin ETFs’ $809 million rebound",
-      "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
+      "url": "https://news.bitcoin.com/featured/bitcoin-could-hit-300k-or-fall-to-zero-scaramucci-says-network-security-will-decide/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-17T07:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-17T08:05:56.956000+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
+      "cross_check": 4
+    },
     {
       "title": "Robinhood joins crypto firms seeking US national bank charters",
       "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.551684+00:00",
+      "collected_at": "2026-12-17T08:05:38.618621+00:00",
       "effective_weight": 1.04,
       "title_original": "Robinhood joins crypto firms seeking US national bank charters",
       "cross_check": 2
@@ -162,27 +179,10 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.835801+00:00",
+      "collected_at": "2026-12-17T08:05:56.956101+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Could Crash to $25K Within Weeks, Peter Schiff Warns of ‘Real Risk’",
       "cross_check": 3
-    },
-    {
-      "title": "US Targets Telecom Firm Accused of Powering Crypto Scam Compounds in Myanmar",
-      "url": "https://news.bitcoin.com/regulation-and-legal/us-targets-telecom-firm-accused-of-powering-crypto-scam-compounds-in-myanmar/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-17T01:15:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:47.835866+00:00",
-      "effective_weight": 1.0,
-      "title_original": "US Targets Telecom Firm Accused of Powering Crypto Scam Compounds in Myanmar",
-      "cross_check": 1
     },
     {
       "title": "Initia остановила блокчейн после третьего взлома за два месяца",
@@ -196,7 +196,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:49.399697+00:00",
+      "collected_at": "2026-12-17T08:05:58.167119+00:00",
       "effective_weight": 0.96,
       "title_original": "Initia остановила блокчейн после третьего взлома за два месяца",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-17T07:05:49.399867+00:00",
+      "collected_at": "2026-12-17T08:05:58.167243+00:00",
       "effective_weight": 0.96,
       "title_original": "Разработчики Ethereum предупредили о рисках перехода на постквантовые кошельки",
       "cross_check": 1
