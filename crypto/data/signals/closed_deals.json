@@ -4097,5 +4097,20 @@
       "volume",
       "rsi_high"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 45659.14,
+    "exit": 46082.02357142857,
+    "pnl_pct": -1.13,
+    "pnl_usd": -0.93,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2026-12-17T15:02:15.989138+00:00",
+    "balance_after": 81.78,
+    "active_signals": [
+      "volume",
+      "rsi_high"
+    ]
   }
 ]
