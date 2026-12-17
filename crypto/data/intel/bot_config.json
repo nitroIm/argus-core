@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:11:23.069827+00:00",
+  "updated_at": "2026-12-17T15:11:35.425512+00:00",
   "force_reset_old": false,
   "global": {
     "fee_pct": 0.001,
@@ -65,12 +65,12 @@
     "threshold_long": 1.5,
     "threshold_short": 1.5,
     "weights": {
-      "macd": 0.346,
-      "ema": 0.346,
-      "volume": 0.346,
-      "rsi_low": 0.412,
-      "rsi_mid": 0.346,
-      "rsi_high": 4.202
+      "macd": 0.459,
+      "ema": 0.459,
+      "volume": 0.459,
+      "rsi_low": 0.546,
+      "rsi_mid": 0.698,
+      "rsi_high": 3.379
     },
     "trailing_activation_pct": 2.0,
     "trailing_atr_multiplier": 4.5
