@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T05:05:39.651512+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.09,
+  "generated_at": "2026-12-18T06:05:42.460087+00:00",
+  "total_news": 107,
+  "avg_sentiment": -0.119,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 19,
   "bearish_count": 26,
-  "neutral_count": 61,
+  "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 3,
   "by_source": {
     "Cointelegraph": {
-      "total": 23,
+      "total": 24,
       "bull": 6,
       "bear": 4
     },
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 9,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 7,
@@ -32,7 +32,7 @@
     "CryptoPotato": {
       "total": 29,
       "bull": 7,
-      "bear": 8
+      "bear": 9
     },
     "Bitcoinist": {
       "total": 8,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.396035+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-18T06:05:40.904392+00:00",
+      "effective_weight": 1.3,
       "title_original": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.396408+00:00",
+      "collected_at": "2026-12-18T06:05:40.904715+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.396535+00:00",
+      "collected_at": "2026-12-18T06:05:40.904814+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
       "cross_check": 4
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.396811+00:00",
+      "collected_at": "2026-12-18T06:05:40.905042+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
       "cross_check": 2
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.680900+00:00",
+      "collected_at": "2026-12-18T06:05:41.336108+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
+      "url": "https://cryptopotato.com/what-happens-to-bitcoin-if-strategy-dumps-all-its-btc-3-ais-weigh-in/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-18T05:11:35+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-18T06:05:41.417013+00:00",
+      "effective_weight": 1.5,
+      "title_original": "What Happens to Bitcoin if Strategy Dumps All Its BTC? 3 AIs Weigh In",
+      "cross_check": 1
+    },
     {
       "title": "Japan’s megabanks near stablecoin trading approval: Report",
       "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.396303+00:00",
+      "collected_at": "2026-12-18T06:05:40.904617+00:00",
       "effective_weight": 1.04,
       "title_original": "Japan’s megabanks near stablecoin trading approval: Report",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.396353+00:00",
+      "collected_at": "2026-12-18T06:05:40.904658+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia, Brazil move to close gaps in crypto regulation",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.595113+00:00",
+      "collected_at": "2026-12-18T06:05:41.204950+00:00",
       "effective_weight": 1.0,
       "title_original": "S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:39.576564+00:00",
+      "collected_at": "2026-12-18T06:05:42.395830+00:00",
       "effective_weight": 0.96,
       "title_original": "Ethereum получил лучшую оценку в анализе рисков от S&P",
-      "cross_check": 1
-    },
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-17T20:05:41+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-18T05:05:38.454193+00:00",
-      "effective_weight": 0.88,
-      "title_original": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
       "cross_check": 1
     }
   ]
