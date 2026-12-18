@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T01:05:54.444458+00:00",
-  "total_news": 107,
-  "avg_sentiment": -0.248,
+  "generated_at": "2026-12-18T02:06:06.233508+00:00",
+  "total_news": 106,
+  "avg_sentiment": -0.254,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 17,
   "bearish_count": 27,
-  "neutral_count": 63,
+  "neutral_count": 62,
   "fake_count": 0,
-  "cross_confirmed": 7,
+  "cross_confirmed": 4,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -22,12 +22,12 @@
     "Bitcoin.com": {
       "total": 9,
       "bull": 0,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
-      "total": 8,
+      "total": 7,
       "bull": 1,
-      "bear": 3
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 29,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.794673+00:00",
+      "collected_at": "2026-12-18T02:06:04.717931+00:00",
       "effective_weight": 1.1,
       "title_original": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.707086+00:00",
+      "collected_at": "2026-12-18T02:06:04.682846+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.707196+00:00",
+      "collected_at": "2026-12-18T02:06:04.682992+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
       "cross_check": 4
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.707437+00:00",
+      "collected_at": "2026-12-18T02:06:04.683308+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
       "cross_check": 2
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:53.173010+00:00",
+      "collected_at": "2026-12-18T02:06:04.905879+00:00",
       "effective_weight": 0.8,
       "title_original": "EU threatens court action against Poland and Romania over unfinished crypto rules",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains",
+      "url": "https://news.bitcoin.com/blockchain/sp-global-ranks-ethereum-lowest-risk-among-4-major-blockchains/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-18T01:15:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-18T02:06:04.821645+00:00",
+      "effective_weight": 1.5,
+      "title_original": "S&P Global Ranks Ethereum Lowest Risk Among 4 Major Blockchains",
+      "cross_check": 1
+    },
     {
       "title": "Japan’s megabanks near stablecoin trading approval: Report",
       "url": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,26 +162,9 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.706992+00:00",
+      "collected_at": "2026-12-18T02:06:04.682717+00:00",
       "effective_weight": 1.3,
       "title_original": "Japan’s megabanks near stablecoin trading approval: Report",
-      "cross_check": 1
-    },
-    {
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-17T20:05:41+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.794736+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
       "cross_check": 1
     },
     {
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:52.707038+00:00",
+      "collected_at": "2026-12-18T02:06:04.682779+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia, Brazil move to close gaps in crypto regulation",
       "cross_check": 1
@@ -196,26 +196,26 @@
       "bear_weight": 1.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:53.300724+00:00",
+      "collected_at": "2026-12-18T02:06:05.051104+00:00",
       "effective_weight": 1.0,
       "title_original": "US Democrats Put ‘Anti-Crypto Army’ in Charge of Key Committees",
       "cross_check": 1
     },
     {
-      "title": "Quantum Fears Give Ethereum a Rare Edge Over Bitcoin: Here’s How Fast Both Are Moving",
-      "url": "https://cryptopotato.com/quantum-fears-give-ethereum-a-rare-edge-over-bitcoin-heres-how-fast-both-are-moving/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-17T19:38:30+00:00",
+      "title": "Ethereum получил лучшую оценку в анализе рисков от S&P",
+      "url": "https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-17T17:00:00+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.2,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T01:05:53.300843+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Quantum Fears Give Ethereum a Rare Edge Over Bitcoin: Here’s How Fast Both Are Moving",
+      "collected_at": "2026-12-18T02:06:06.151866+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Ethereum получил лучшую оценку в анализе рисков от S&P",
       "cross_check": 1
     }
   ]
