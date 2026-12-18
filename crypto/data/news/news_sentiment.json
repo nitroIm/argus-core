@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T15:05:40.927342+00:00",
+  "generated_at": "2026-12-18T16:05:46.809596+00:00",
   "total_news": 107,
   "avg_sentiment": -0.161,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 20,
-  "bearish_count": 26,
-  "neutral_count": 61,
+  "bearish_count": 24,
+  "neutral_count": 63,
   "fake_count": 0,
   "cross_confirmed": 4,
   "by_source": {
@@ -32,15 +32,15 @@
     "CryptoPotato": {
       "total": 29,
       "bull": 7,
-      "bear": 11
+      "bear": 10
     },
     "Bitcoinist": {
-      "total": 8,
+      "total": 7,
       "bull": 0,
-      "bear": 2
+      "bear": 1
     },
     "ForkLog": {
-      "total": 9,
+      "total": 10,
       "bull": 0,
       "bear": 2
     }
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.480500+00:00",
+      "collected_at": "2026-12-18T16:05:42.685217+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.480825+00:00",
+      "collected_at": "2026-12-18T16:05:42.685472+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.670751+00:00",
+      "collected_at": "2026-12-18T16:05:42.965125+00:00",
       "effective_weight": 1.0,
       "title_original": "XRP Ledger Upgrade Hits 30 of 35 Votes, Activation Set for Dec. 31",
       "cross_check": 1
@@ -109,26 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:40.004310+00:00",
+      "collected_at": "2026-12-18T16:05:43.508372+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Developers Revise Post-Quantum Upgrade After Community Pushback",
       "cross_check": 3
     },
     {
-      "title": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
-      "url": "https://cryptopotato.com/japans-policy-rate-hits-a-31-year-high-of-1-50-what-happened-to-btc-after-past-boj-hikes/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "source": "Decrypt",
+      "source_weight": 1.1,
       "lang": "en",
-      "pub_date": "2026-12-18T09:41:48+00:00",
+      "pub_date": "2026-12-17T22:59:41+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:40.004382+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
+      "collected_at": "2026-12-18T16:05:42.775475+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.534725+00:00",
+      "collected_at": "2026-12-18T16:05:42.775323+00:00",
       "effective_weight": 1.1,
       "title_original": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
       "cross_check": 2
@@ -162,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.480443+00:00",
+      "collected_at": "2026-12-18T16:05:42.685173+00:00",
       "effective_weight": 1.04,
       "title_original": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.480717+00:00",
+      "collected_at": "2026-12-18T16:05:42.685399+00:00",
       "effective_weight": 1.04,
       "title_original": "Japan’s megabanks near stablecoin trading approval: Report",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.480774+00:00",
+      "collected_at": "2026-12-18T16:05:42.685434+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia, Brazil move to close gaps in crypto regulation",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 3.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T15:05:39.670650+00:00",
+      "collected_at": "2026-12-18T16:05:42.965046+00:00",
       "effective_weight": 1.0,
       "title_original": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
       "cross_check": 1
