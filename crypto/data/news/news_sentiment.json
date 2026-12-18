@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T18:05:45.605344+00:00",
-  "total_news": 107,
-  "avg_sentiment": -0.18,
+  "generated_at": "2026-12-18T19:05:40.526789+00:00",
+  "total_news": 106,
+  "avg_sentiment": -0.25,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 21,
+  "bullish_count": 19,
   "bearish_count": 27,
-  "neutral_count": 59,
+  "neutral_count": 60,
   "fake_count": 0,
   "cross_confirmed": 9,
   "by_source": {
@@ -20,18 +20,18 @@
       "bear": 5
     },
     "Bitcoin.com": {
-      "total": 9,
-      "bull": 3,
+      "total": 8,
+      "bull": 2,
       "bear": 3
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 10,
       "bull": 2,
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 29,
-      "bull": 7,
+      "total": 28,
+      "bull": 6,
       "bear": 9
     },
     "Bitcoinist": {
@@ -56,29 +56,12 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.645156+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-18T19:05:38.812131+00:00",
+      "effective_weight": 1.3,
       "title_original": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "cross_check": 4
-    },
-    {
-      "title": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
-      "url": "https://news.bitcoin.com/press-releases/tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-18T18:00:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:44.037220+00:00",
-      "effective_weight": 1.5,
-      "title_original": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
-      "cross_check": 1
     },
     {
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
@@ -92,9 +75,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.645541+00:00",
+      "collected_at": "2026-12-18T19:05:38.812439+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "cross_check": 1
+    },
+    {
+      "title": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
+      "url": "https://news.bitcoin.com/press-releases/tron-and-axiym-launch-tron-payment-alliance-to-scale-institutional-stablecoin-settlement/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-18T18:00:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-18T19:05:39.151686+00:00",
+      "effective_weight": 1.0,
+      "title_original": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
       "cross_check": 1
     },
     {
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.766447+00:00",
+      "collected_at": "2026-12-18T19:05:38.945679+00:00",
       "effective_weight": 0.88,
       "title_original": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:44.037527+00:00",
+      "collected_at": "2026-12-18T19:05:39.151941+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP Ledger Upgrade Hits 30 of 35 Votes, Activation Set for Dec. 31",
       "cross_check": 1
@@ -143,28 +143,11 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.766167+00:00",
-      "effective_weight": 1.65,
+      "collected_at": "2026-12-18T19:05:38.945464+00:00",
+      "effective_weight": 1.1,
       "title_original": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-18T17:11:03+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:44.037277+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
       "cross_check": 1
     },
     {
@@ -179,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.766273+00:00",
+      "collected_at": "2026-12-18T19:05:38.945545+00:00",
       "effective_weight": 1.1,
       "title_original": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
       "cross_check": 3
@@ -196,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.645478+00:00",
+      "collected_at": "2026-12-18T19:05:38.812387+00:00",
       "effective_weight": 1.04,
       "title_original": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T18:05:43.645771+00:00",
+      "collected_at": "2026-12-18T19:05:38.812603+00:00",
       "effective_weight": 1.04,
       "title_original": "Japan’s megabanks near stablecoin trading approval: Report",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-battles-46k-resistance-crypto-liquidations-top-500-million/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-18T17:11:03+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-18T19:05:39.151731+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Price Battles $46K Resistance as Crypto Liquidations Top $500 Million",
       "cross_check": 1
     }
   ]
