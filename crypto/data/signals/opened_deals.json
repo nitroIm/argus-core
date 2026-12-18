@@ -8,33 +8,5 @@
     "ema",
     "volume",
     "rsi_low"
-  ],
-  "intraday": {
-    "type": "LONG",
-    "entry": 44051.95,
-    "sl": 45068.24,
-    "tp1": 44503.25821428571,
-    "tp2": 44932.989,
-    "size_left_pct": 70.0,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "open_time": "2026-12-18T14:16:40.225429+00:00",
-    "active_signals": [
-      "rsi_low"
-    ]
-  },
-  "swing": {
-    "type": "LONG",
-    "entry": 43918.81,
-    "sl": 45068.24,
-    "tp1": 44426.26321428571,
-    "tp2": 44797.1862,
-    "size_left_pct": 70.0,
-    "tp1_hit": true,
-    "tp2_hit": true,
-    "open_time": "2026-12-18T13:46:49.769470+00:00",
-    "active_signals": [
-      "ml"
-    ]
-  }
+  ]
 }
