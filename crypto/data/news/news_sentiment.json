@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T16:05:46.809596+00:00",
+  "generated_at": "2026-12-18T17:06:04.467375+00:00",
   "total_news": 107,
-  "avg_sentiment": -0.161,
+  "avg_sentiment": -0.189,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 20,
-  "bearish_count": 24,
-  "neutral_count": 63,
+  "bearish_count": 25,
+  "neutral_count": 62,
   "fake_count": 0,
-  "cross_confirmed": 4,
+  "cross_confirmed": 7,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
@@ -22,17 +22,17 @@
     "Bitcoin.com": {
       "total": 9,
       "bull": 2,
-      "bear": 1
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 9,
       "bull": 2,
-      "bear": 1
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 29,
       "bull": 7,
-      "bear": 10
+      "bear": 9
     },
     "Bitcoinist": {
       "total": 7,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.685217+00:00",
+      "collected_at": "2026-12-18T17:06:02.736692+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.685472+00:00",
+      "collected_at": "2026-12-18T17:06:02.737113+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.965125+00:00",
+      "collected_at": "2026-12-18T17:06:02.911049+00:00",
       "effective_weight": 1.0,
       "title_original": "XRP Ledger Upgrade Hits 30 of 35 Votes, Activation Set for Dec. 31",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:43.508372+00:00",
+      "collected_at": "2026-12-18T17:06:03.267874+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Developers Revise Post-Quantum Upgrade After Community Pushback",
       "cross_check": 3
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.775475+00:00",
+      "collected_at": "2026-12-18T17:06:02.779830+00:00",
       "effective_weight": 0.88,
       "title_original": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds",
+      "url": "https://news.bitcoin.com/security/fbi-warns-fake-crypto-company-north-korean-hackers-steal-funds/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-18T16:15:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-18T17:06:02.910781+00:00",
+      "effective_weight": 1.5,
+      "title_original": "FBI Warns of Fake Crypto Company Used by North Korean Hackers to Steal Funds",
+      "cross_check": 3
+    },
     {
       "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
       "url": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
@@ -145,10 +162,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.775323+00:00",
+      "collected_at": "2026-12-18T17:06:02.779597+00:00",
       "effective_weight": 1.1,
       "title_original": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
-      "cross_check": 2
+      "cross_check": 3
     },
     {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
@@ -162,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.685173+00:00",
+      "collected_at": "2026-12-18T17:06:02.736618+00:00",
       "effective_weight": 1.04,
       "title_original": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.685399+00:00",
+      "collected_at": "2026-12-18T17:06:02.736986+00:00",
       "effective_weight": 1.04,
       "title_original": "Japan’s megabanks near stablecoin trading approval: Report",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.685434+00:00",
+      "collected_at": "2026-12-18T17:06:02.737045+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia, Brazil move to close gaps in crypto regulation",
-      "cross_check": 1
-    },
-    {
-      "title": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
-      "url": "https://news.bitcoin.com/regulation-and-legal/eu-hits-kyrgyzstan-with-first-country-wide-crypto-ban/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-18T13:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-18T16:05:42.965046+00:00",
-      "effective_weight": 1.0,
-      "title_original": "EU Hits Kyrgyzstan With First Country-Wide Crypto Ban",
       "cross_check": 1
     }
   ]
