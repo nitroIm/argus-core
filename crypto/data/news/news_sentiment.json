@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T08:06:11.689239+00:00",
+  "generated_at": "2026-12-19T09:06:02.015634+00:00",
   "total_news": 107,
-  "avg_sentiment": -0.28,
+  "avg_sentiment": -0.247,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 16,
+  "bullish_count": 15,
   "bearish_count": 30,
-  "neutral_count": 61,
+  "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 8,
   "by_source": {
@@ -21,18 +21,18 @@
     },
     "Bitcoin.com": {
       "total": 10,
-      "bull": 1,
+      "bull": 0,
       "bear": 3
     },
     "CryptoSlate": {
       "total": 9,
       "bull": 0,
-      "bear": 4
+      "bear": 3
     },
     "CryptoPotato": {
       "total": 28,
       "bull": 5,
-      "bear": 11
+      "bear": 12
     },
     "Bitcoinist": {
       "total": 7,
@@ -58,10 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.207713+00:00",
+      "collected_at": "2026-12-19T09:06:00.476823+00:00",
       "effective_weight": 1.04,
       "title_original": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.207757+00:00",
+      "collected_at": "2026-12-19T09:06:00.476866+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.256061+00:00",
+      "collected_at": "2026-12-19T09:06:00.519986+00:00",
       "effective_weight": 0.88,
       "title_original": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "cross_check": 3
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.556944+00:00",
+      "collected_at": "2026-12-19T09:06:00.903626+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Developers Revise Post-Quantum Upgrade After Community Pushback",
       "cross_check": 3
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.557000+00:00",
+      "collected_at": "2026-12-19T09:06:00.903681+00:00",
       "effective_weight": 0.8,
       "title_original": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+      "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T08:40:10+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T09:06:00.903186+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
+      "cross_check": 1
+    },
     {
       "title": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
       "url": "https://news.bitcoin.com/featured/beyond-treasuries-why-private-credit-could-drive-next-wave-rwa-tokenization/",
@@ -143,10 +160,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 0.8,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.456726+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-19T09:06:00.770177+00:00",
+      "effective_weight": 1.0,
       "title_original": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
       "cross_check": 1
     },
@@ -160,28 +177,11 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 3.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.556560+00:00",
-      "effective_weight": 1.5,
-      "title_original": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
-      "cross_check": 1
-    },
-    {
-      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
-      "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-19T02:10:16+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.499939+00:00",
+      "collected_at": "2026-12-19T09:06:00.903253+00:00",
       "effective_weight": 1.0,
-      "title_original": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "title_original": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
       "cross_check": 1
     },
     {
@@ -196,10 +196,10 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.556616+00:00",
+      "collected_at": "2026-12-19T09:06:00.903306+00:00",
       "effective_weight": 1.0,
       "title_original": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
@@ -213,7 +213,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T08:06:10.256188+00:00",
+      "collected_at": "2026-12-19T09:06:00.520092+00:00",
       "effective_weight": 0.88,
       "title_original": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
       "cross_check": 1
