@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T10:05:39.756993+00:00",
+  "generated_at": "2026-12-19T11:05:44.767532+00:00",
   "total_news": 107,
-  "avg_sentiment": -0.264,
+  "avg_sentiment": -0.218,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 15,
-  "bearish_count": 30,
+  "bullish_count": 16,
+  "bearish_count": 29,
   "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 8,
@@ -31,8 +31,8 @@
     },
     "CryptoPotato": {
       "total": 28,
-      "bull": 5,
-      "bear": 12
+      "bull": 6,
+      "bear": 11
     },
     "Bitcoinist": {
       "total": 7,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
+      "url": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T10:19:12+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.4,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T11:05:42.799841+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
+      "cross_check": 1
+    },
+    {
       "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
       "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.116413+00:00",
+      "collected_at": "2026-12-19T11:05:42.010468+00:00",
       "effective_weight": 1.04,
       "title_original": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.116452+00:00",
+      "collected_at": "2026-12-19T11:05:42.010516+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "cross_check": 3
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.206999+00:00",
+      "collected_at": "2026-12-19T11:05:42.139916+00:00",
       "effective_weight": 0.88,
       "title_original": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "cross_check": 3
@@ -109,27 +126,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.640424+00:00",
+      "collected_at": "2026-12-19T11:05:42.800422+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Developers Revise Post-Quantum Upgrade After Community Pushback",
       "cross_check": 3
-    },
-    {
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-18T04:43:46+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.116717+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "cross_check": 1
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.437196+00:00",
+      "collected_at": "2026-12-19T11:05:42.566813+00:00",
       "effective_weight": 1.0,
       "title_original": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.640019+00:00",
+      "collected_at": "2026-12-19T11:05:42.799923+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 3.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.640079+00:00",
+      "collected_at": "2026-12-19T11:05:42.800000+00:00",
       "effective_weight": 1.0,
       "title_original": "“Coming True NOW”: Kiyosaki Calls Another Crash as Old Warnings and Crypto U-Turns Resurface",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.640127+00:00",
+      "collected_at": "2026-12-19T11:05:42.800058+00:00",
       "effective_weight": 1.0,
       "title_original": "Longer and Still Painful: Why XRP’s 518-Day Bear Market May Not Be Over Yet",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T10:05:38.207083+00:00",
+      "collected_at": "2026-12-19T11:05:42.140022+00:00",
       "effective_weight": 0.88,
       "title_original": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
       "cross_check": 1
