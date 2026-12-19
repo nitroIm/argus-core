@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T18:06:04.035134+00:00",
+  "generated_at": "2026-12-19T19:05:41.771686+00:00",
   "total_news": 107,
-  "avg_sentiment": -0.168,
+  "avg_sentiment": -0.191,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 16,
   "bearish_count": 29,
@@ -22,12 +22,12 @@
     "Bitcoin.com": {
       "total": 10,
       "bull": 0,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 9,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 28,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:58.761969+00:00",
+      "collected_at": "2026-12-19T19:05:40.167619+00:00",
       "effective_weight": 1.04,
       "title_original": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
       "cross_check": 1
@@ -75,26 +75,9 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.136242+00:00",
+      "collected_at": "2026-12-19T19:05:40.669267+00:00",
       "effective_weight": 1.0,
       "title_original": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
-      "cross_check": 1
-    },
-    {
-      "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
-      "url": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-19T12:18:23+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.5,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.136422+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
       "cross_check": 1
     },
     {
@@ -109,10 +92,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:58.828342+00:00",
+      "collected_at": "2026-12-19T19:05:40.261174+00:00",
       "effective_weight": 0.88,
       "title_original": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
       "cross_check": 3
+    },
+    {
+      "title": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
+      "url": "https://cryptopotato.com/crypto-market-cap-adds-100b-as-btc-soars-past-47k-and-eth-gains-9-weekend-watch/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T12:18:23+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.5,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T19:05:40.669486+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
+      "cross_check": 1
     },
     {
       "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.136476+00:00",
+      "collected_at": "2026-12-19T19:05:40.669549+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
+      "url": "https://news.bitcoin.com/price-predictions/mcglone-doubles-down-on-10k-bitcoin-crash-call-for-2027/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T18:57:55+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T19:05:40.431708+00:00",
+      "effective_weight": 1.5,
+      "title_original": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
+      "cross_check": 1
+    },
     {
       "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
       "url": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
@@ -145,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.136375+00:00",
+      "collected_at": "2026-12-19T19:05:40.669431+00:00",
       "effective_weight": 1.0,
       "title_original": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
       "cross_check": 2
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.028330+00:00",
+      "collected_at": "2026-12-19T19:05:40.431979+00:00",
       "effective_weight": 0.8,
       "title_original": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.028470+00:00",
+      "collected_at": "2026-12-19T19:05:40.432143+00:00",
       "effective_weight": 0.8,
       "title_original": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.081047+00:00",
+      "collected_at": "2026-12-19T19:05:40.559131+00:00",
       "effective_weight": 0.8,
       "title_original": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
-      "cross_check": 1
-    },
-    {
-      "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
-      "url": "https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-18T22:30:12+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T18:05:59.081183+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
       "cross_check": 1
     }
   ]
