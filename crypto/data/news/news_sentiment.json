@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T22:05:53.179240+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.185,
-  "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 16,
-  "bearish_count": 29,
+  "generated_at": "2026-12-19T23:05:44.374494+00:00",
+  "total_news": 105,
+  "avg_sentiment": -0.102,
+  "mood": "🟡 НЕЙТРАЛЬНОЕ",
+  "bullish_count": 17,
+  "bearish_count": 27,
   "neutral_count": 61,
   "fake_count": 0,
   "cross_confirmed": 11,
@@ -21,8 +21,8 @@
     },
     "Bitcoin.com": {
       "total": 9,
-      "bull": 0,
-      "bear": 3
+      "bull": 1,
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 9,
@@ -30,9 +30,9 @@
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 28,
+      "total": 27,
       "bull": 6,
-      "bear": 12
+      "bear": 11
     },
     "Bitcoinist": {
       "total": 7,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
+      "url": "https://news.bitcoin.com/featured/bitcoins-10-biggest-headwinds-and-tailwinds-heading-into-2027/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T22:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T23:05:43.014669+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
+      "cross_check": 2
+    },
+    {
       "title": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
       "url": "https://cryptopotato.com/report-crypto-theft-hits-record-high-as-north-korea-takes-8-billion/",
       "source": "CryptoPotato",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:52.001745+00:00",
+      "collected_at": "2026-12-19T23:05:43.198321+00:00",
       "effective_weight": 1.0,
       "title_original": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
       "cross_check": 4
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:52.001994+00:00",
+      "collected_at": "2026-12-19T23:05:43.198546+00:00",
       "effective_weight": 0.8,
       "title_original": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:52.002279+00:00",
+      "collected_at": "2026-12-19T23:05:43.198851+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
       "cross_check": 1
@@ -109,26 +126,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:52.002360+00:00",
+      "collected_at": "2026-12-19T23:05:43.198936+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
-      "cross_check": 1
-    },
-    {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-18T20:42:03+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:51.565542+00:00",
-      "effective_weight": 0.65,
-      "title_original": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 2.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:51.721642+00:00",
+      "collected_at": "2026-12-19T23:05:43.014782+00:00",
       "effective_weight": 1.0,
       "title_original": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:51.883249+00:00",
+      "collected_at": "2026-12-19T23:05:43.075545+00:00",
       "effective_weight": 1.0,
       "title_original": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
       "cross_check": 1
@@ -179,26 +179,9 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:51.722095+00:00",
+      "collected_at": "2026-12-19T23:05:43.015479+00:00",
       "effective_weight": 0.8,
       "title_original": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
-      "cross_check": 1
-    },
-    {
-      "title": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
-      "url": "https://news.bitcoin.com/featured/beyond-treasuries-why-private-credit-could-drive-next-wave-rwa-tokenization/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-19T07:30:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:51.722333+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Beyond Treasuries: Why Private Credit Could Drive the Next Wave of RWA Tokenization",
       "cross_check": 1
     },
     {
@@ -213,10 +196,27 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T22:05:51.883832+00:00",
+      "collected_at": "2026-12-19T23:05:43.076092+00:00",
       "effective_weight": 0.8,
       "title_original": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
       "cross_check": 1
+    },
+    {
+      "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+      "url": "https://cryptopotato.com/why-are-lawsuit-tagged-bitcoin-wallets-from-2016-suddenly-moving-6-have-now-emptied/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T14:38:13+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T23:05:43.198750+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
+      "cross_check": 2
     }
   ]
 }
