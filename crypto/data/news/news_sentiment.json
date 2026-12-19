@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T03:06:03.554458+00:00",
-  "total_news": 105,
-  "avg_sentiment": -0.209,
+  "generated_at": "2026-12-19T04:05:40.466387+00:00",
+  "total_news": 104,
+  "avg_sentiment": -0.207,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 18,
   "bearish_count": 29,
-  "neutral_count": 58,
+  "neutral_count": 57,
   "fake_count": 0,
   "cross_confirmed": 10,
   "by_source": {
@@ -40,29 +40,12 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 10,
+      "total": 9,
       "bull": 0,
       "bear": 2
     }
   },
   "top_bullish": [
-    {
-      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-18T21:36:02+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.088617+00:00",
-      "effective_weight": 1.1,
-      "title_original": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-      "cross_check": 3
-    },
     {
       "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
       "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.043871+00:00",
+      "collected_at": "2026-12-19T04:05:39.177148+00:00",
       "effective_weight": 1.04,
       "title_original": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
       "cross_check": 2
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.043914+00:00",
+      "collected_at": "2026-12-19T04:05:39.177198+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
       "cross_check": 3
@@ -109,10 +92,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.044187+00:00",
+      "collected_at": "2026-12-19T04:05:39.177523+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "cross_check": 1
+    },
+    {
+      "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-18T21:36:02+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T04:05:39.241066+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
+      "cross_check": 3
     },
     {
       "title": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.311278+00:00",
+      "collected_at": "2026-12-19T04:05:39.411371+00:00",
       "effective_weight": 0.8,
       "title_original": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
       "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
-      "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-19T02:10:16+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.368698+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
-      "cross_check": 1
-    },
     {
       "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.044140+00:00",
+      "collected_at": "2026-12-19T04:05:39.177467+00:00",
       "effective_weight": 1.04,
       "title_original": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
       "cross_check": 1
@@ -179,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.311090+00:00",
+      "collected_at": "2026-12-19T04:05:39.411110+00:00",
       "effective_weight": 1.0,
       "title_original": "Solana Firm Forward Posts $548M Loss, Refinances Debt to Avert Forced SOL Sales",
       "cross_check": 1
@@ -196,10 +179,27 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.311138+00:00",
+      "collected_at": "2026-12-19T04:05:39.411177+00:00",
       "effective_weight": 1.0,
       "title_original": "Aave DAO Considers Proposal to Commit $53 Million to Close Deficit From April Exploit",
       "cross_check": 2
+    },
+    {
+      "title": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "url": "https://cryptoslate.com/tether-destroys-474-million-in-iran-linked-usdt-after-us-court-authorizes-liquidation/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-19T02:10:16+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-19T04:05:39.492167+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Tether destroys $474 million in Iran-linked USDT after US court authorizes liquidation",
+      "cross_check": 1
     },
     {
       "title": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-19T03:06:02.368841+00:00",
+      "collected_at": "2026-12-19T04:05:39.492329+00:00",
       "effective_weight": 1.0,
       "title_original": "Block estimated suspected unemployment fraud accounted for 15.4% of its Bitcoin profits in one quarter",
       "cross_check": 1
