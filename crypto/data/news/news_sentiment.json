@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T04:05:54.769605+00:00",
+  "generated_at": "2026-12-20T05:05:47.496184+00:00",
   "total_news": 104,
-  "avg_sentiment": -0.214,
+  "avg_sentiment": -0.155,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 17,
+  "bullish_count": 18,
   "bearish_count": 28,
-  "neutral_count": 59,
+  "neutral_count": 58,
   "fake_count": 0,
   "cross_confirmed": 10,
   "by_source": {
@@ -31,7 +31,7 @@
     },
     "CryptoPotato": {
       "total": 27,
-      "bull": 6,
+      "bull": 7,
       "bear": 11
     },
     "Bitcoinist": {
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+      "url": "https://cryptopotato.com/terras-do-kwon-resurfaces-as-prison-clip-goes-viral-and-sentencing-typo-sparks-buzz/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-20T04:50:25+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-20T05:05:46.497596+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
+      "cross_check": 1
+    },
+    {
       "title": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
       "url": "https://news.bitcoin.com/featured/bitcoins-10-biggest-headwinds-and-tailwinds-heading-into-2027/",
       "source": "Bitcoin.com",
@@ -56,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.415177+00:00",
-      "effective_weight": 1.0,
+      "collected_at": "2026-12-20T05:05:46.282892+00:00",
+      "effective_weight": 0.8,
       "title_original": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
       "cross_check": 2
     },
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.570242+00:00",
+      "collected_at": "2026-12-20T05:05:46.497651+00:00",
       "effective_weight": 0.8,
       "title_original": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
       "cross_check": 4
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.570389+00:00",
+      "collected_at": "2026-12-20T05:05:46.497804+00:00",
       "effective_weight": 0.8,
       "title_original": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
       "cross_check": 1
@@ -109,26 +126,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.570565+00:00",
+      "collected_at": "2026-12-20T05:05:46.497998+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
-      "url": "https://cryptopotato.com/bitcoins-biggest-enemy-is-winning-but-santiment-sees-a-potential-bullish-twist/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-19T10:19:12+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.4,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.570618+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
       "cross_check": 1
     }
   ],
@@ -143,10 +143,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.415042+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-20T05:05:46.282751+00:00",
+      "effective_weight": 1.0,
       "title_original": "DOJ Targets $1M in Frozen Crypto After Man’s 401(k) Was Hit by Scam",
       "cross_check": 1
     },
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.415090+00:00",
+      "collected_at": "2026-12-20T05:05:46.282798+00:00",
       "effective_weight": 1.0,
       "title_original": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.415217+00:00",
+      "collected_at": "2026-12-20T05:05:46.282935+00:00",
       "effective_weight": 0.8,
       "title_original": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.469675+00:00",
+      "collected_at": "2026-12-20T05:05:46.396611+00:00",
       "effective_weight": 0.8,
       "title_original": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T04:05:53.570519+00:00",
+      "collected_at": "2026-12-20T05:05:46.497946+00:00",
       "effective_weight": 0.8,
       "title_original": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
       "cross_check": 2
