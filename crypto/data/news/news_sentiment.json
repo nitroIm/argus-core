@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T17:05:42.157103+00:00",
+  "generated_at": "2026-12-20T18:05:41.547543+00:00",
   "total_news": 103,
-  "avg_sentiment": -0.119,
+  "avg_sentiment": -0.072,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 21,
-  "bearish_count": 28,
-  "neutral_count": 54,
+  "bullish_count": 20,
+  "bearish_count": 27,
+  "neutral_count": 56,
   "fake_count": 0,
-  "cross_confirmed": 18,
+  "cross_confirmed": 17,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -27,11 +27,11 @@
     "CryptoSlate": {
       "total": 8,
       "bull": 1,
-      "bear": 6
+      "bear": 5
     },
     "CryptoPotato": {
       "total": 27,
-      "bull": 10,
+      "bull": 9,
       "bear": 7
     },
     "Bitcoinist": {
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:41.043207+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-20T18:05:40.515070+00:00",
+      "effective_weight": 1.0,
       "title_original": "The best way to launch a token in 2027",
       "cross_check": 1
     },
@@ -75,27 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:41.146192+00:00",
+      "collected_at": "2026-12-20T18:05:40.615743+00:00",
       "effective_weight": 1.0,
       "title_original": "We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish",
       "cross_check": 2
-    },
-    {
-      "title": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
-      "url": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-20T11:37:37+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:41.146260+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
-      "cross_check": 1
     },
     {
       "title": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
@@ -109,9 +92,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-20T17:05:41.235773+00:00",
+      "collected_at": "2026-12-20T18:05:40.677958+00:00",
       "effective_weight": 0.81,
       "title_original": "Can Bitcoin Hit $50,000 Again? Why the 50% Odds Are Hard to Verify",
+      "cross_check": 1
+    },
+    {
+      "title": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
+      "url": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-20T11:37:37+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-20T18:05:40.615858+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
       "cross_check": 1
     },
     {
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:41.146560+00:00",
+      "collected_at": "2026-12-20T18:05:40.616170+00:00",
       "effective_weight": 0.8,
       "title_original": "Terra’s Do Kwon Resurfaces as Prison Clip Goes Viral and Sentencing Typo Sparks Buzz",
       "cross_check": 1
@@ -143,10 +143,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.2,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:40.934214+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-20T18:05:40.444704+00:00",
+      "effective_weight": 1.0,
       "title_original": "Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists",
       "cross_check": 2
     },
@@ -162,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:41.043327+00:00",
+      "collected_at": "2026-12-20T18:05:40.515135+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin slips below $47,000 as weekend spot buying fades",
       "cross_check": 3
@@ -179,7 +179,7 @@
       "bear_weight": 5.3,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:41.043462+00:00",
+      "collected_at": "2026-12-20T18:05:40.515215+00:00",
       "effective_weight": 1.0,
       "title_original": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 5.7,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-20T17:05:41.235873+00:00",
+      "collected_at": "2026-12-20T18:05:40.678030+00:00",
       "effective_weight": 0.81,
       "title_original": "Bitcoin Lost 31% in 3 Days. Then Came the Bank Collapse Warning",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T17:05:40.934624+00:00",
+      "collected_at": "2026-12-20T18:05:40.445145+00:00",
       "effective_weight": 0.8,
       "title_original": "An Exchange Has Filed for Bankruptcy. How Do You Protect Your Claim?",
       "cross_check": 1
