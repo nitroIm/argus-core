@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T03:05:43.637757+00:00",
+  "generated_at": "2026-12-20T04:05:54.769605+00:00",
   "total_news": 104,
-  "avg_sentiment": -0.16,
+  "avg_sentiment": -0.214,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 17,
-  "bearish_count": 27,
-  "neutral_count": 60,
+  "bearish_count": 28,
+  "neutral_count": 59,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 8,
       "bull": 1,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 9,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.421158+00:00",
+      "collected_at": "2026-12-20T04:05:53.415177+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s 10 Biggest Headwinds and Tailwinds Heading Into 2027",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.642947+00:00",
+      "collected_at": "2026-12-20T04:05:53.570242+00:00",
       "effective_weight": 0.8,
       "title_original": "Report: Crypto Theft Hits Record High as North Korea Takes $8 Billion",
       "cross_check": 4
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.643214+00:00",
+      "collected_at": "2026-12-20T04:05:53.570389+00:00",
       "effective_weight": 0.8,
       "title_original": "Is Bitcoin’s Jump to $47K a Relief Bounce or Something Bigger? Analysts Weigh In",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.643493+00:00",
+      "collected_at": "2026-12-20T04:05:53.570565+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Market Cap Adds $100B as BTC Soars Past $47K and ETH Gains 9%: Weekend Watch",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.643576+00:00",
+      "collected_at": "2026-12-20T04:05:53.570618+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Biggest Enemy Is Winning, but Santiment Sees a Potential Bullish Twist",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "DOJ Targets $1M in Frozen Crypto After Man’s 401(k) Was Hit by Scam",
+      "url": "https://news.bitcoin.com/regulation-and-legal/doj-targets-1m-in-frozen-crypto-after-mans-401-k-was-hit-by-scam/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-20T03:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-20T04:05:53.415042+00:00",
+      "effective_weight": 1.5,
+      "title_original": "DOJ Targets $1M in Frozen Crypto After Man’s 401(k) Was Hit by Scam",
+      "cross_check": 1
+    },
     {
       "title": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
       "url": "https://news.bitcoin.com/regulation-and-legal/eu-bans-transactions-with-7-russian-crypto-firms-in-new-sweep/",
@@ -143,10 +160,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.420988+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-20T04:05:53.415090+00:00",
+      "effective_weight": 1.0,
       "title_original": "EU Bans Transactions With 7 Russian Crypto Firms in New Sweep",
       "cross_check": 1
     },
@@ -162,7 +179,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.421236+00:00",
+      "collected_at": "2026-12-20T04:05:53.415217+00:00",
       "effective_weight": 0.8,
       "title_original": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.529952+00:00",
+      "collected_at": "2026-12-20T04:05:53.469675+00:00",
       "effective_weight": 0.8,
       "title_original": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.643424+00:00",
+      "collected_at": "2026-12-20T04:05:53.570519+00:00",
       "effective_weight": 0.8,
       "title_original": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
       "cross_check": 2
-    },
-    {
-      "title": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
-      "url": "https://cryptopotato.com/ethereum-drops-23-proposals-from-hegota-to-focus-on-quantum-defense-as-bittensor-goes-live/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-19T08:40:10+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-20T03:05:42.643651+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Ethereum Drops 23 Proposals From Hegotá to Focus on Quantum Defense as Bittensor Goes Live",
-      "cross_check": 1
     }
   ]
 }
