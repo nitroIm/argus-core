@@ -4407,5 +4407,22 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 45154.69,
+    "exit": 44913.28,
+    "pnl_pct": 0.33,
+    "pnl_usd": 0.32,
+    "reason": "TIME_EXIT_DAY",
+    "mode": "intraday",
+    "close_time": "2026-12-21T19:02:13.193937+00:00",
+    "balance_after": 96.9,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
