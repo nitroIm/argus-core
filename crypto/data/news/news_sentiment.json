@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T05:05:51.969591+00:00",
-  "total_news": 103,
-  "avg_sentiment": -0.052,
+  "generated_at": "2026-12-21T06:05:45.105195+00:00",
+  "total_news": 102,
+  "avg_sentiment": -0.074,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 20,
   "bearish_count": 24,
-  "neutral_count": 59,
+  "neutral_count": 58,
   "fake_count": 0,
   "cross_confirmed": 14,
   "by_source": {
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 10,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 7,
@@ -37,10 +37,10 @@
     "Bitcoinist": {
       "total": 6,
       "bull": 1,
-      "bear": 2
+      "bear": 3
     },
     "ForkLog": {
-      "total": 11,
+      "total": 10,
       "bull": 0,
       "bear": 1
     }
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 2.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.864088+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-21T06:05:44.154059+00:00",
+      "effective_weight": 1.0,
       "title_original": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.727792+00:00",
+      "collected_at": "2026-12-21T06:05:44.065446+00:00",
       "effective_weight": 0.8,
       "title_original": "The best way to launch a token in 2027",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.864206+00:00",
+      "collected_at": "2026-12-21T06:05:44.154179+00:00",
       "effective_weight": 0.8,
       "title_original": "DeFi Faces Worst Year on Record With 111 Project Exits",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.864460+00:00",
+      "collected_at": "2026-12-21T06:05:44.154362+00:00",
       "effective_weight": 0.8,
       "title_original": "We Asked ChatGPT If OpenAI’s Latest Math Breakthrough Could Break Bitcoin: The Answer Was Bullish",
       "cross_check": 2
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.864518+00:00",
+      "collected_at": "2026-12-21T06:05:44.154413+00:00",
       "effective_weight": 0.8,
       "title_original": "Is Bitcoin Finally Turning the Corner? Santiment Highlights a Major Shift",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "XRP Whales Send the Least to Binance in 6 Years. Why Is XRP Still Falling?",
+      "url": "https://bitcoinist.com/xrp-whale-inflows-binance-six-year-low/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-21T05:05:26+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.0,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-21T06:05:44.258894+00:00",
+      "effective_weight": 0.81,
+      "title_original": "XRP Whales Send the Least to Binance in 6 Years. Why Is XRP Still Falling?",
+      "cross_check": 1
+    },
     {
       "title": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027",
       "url": "https://news.bitcoin.com/featured/the-anatomy-of-bitcoins-2026-bear-market-and-the-road-to-2027/",
@@ -145,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.519560+00:00",
+      "collected_at": "2026-12-21T06:05:43.986997+00:00",
       "effective_weight": 0.8,
       "title_original": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.519609+00:00",
+      "collected_at": "2026-12-21T06:05:43.987048+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Quantum Fears Test Korean Investors as Kimchi Premium Persists",
       "cross_check": 2
@@ -179,7 +196,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.727694+00:00",
+      "collected_at": "2026-12-21T06:05:44.065351+00:00",
       "effective_weight": 0.8,
       "title_original": "When can France’s tax rules block a Bitcoin withdrawal?",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.727840+00:00",
+      "collected_at": "2026-12-21T06:05:44.065492+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin slips below $47,000 as weekend spot buying fades",
       "cross_check": 3
-    },
-    {
-      "title": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
-      "url": "https://cryptoslate.com/binance-said-it-covered-balances-after-the-hack-its-last-withdrawal-freeze-ended-14-days-later/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-20T12:12:31+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 5.3,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-21T05:05:50.727900+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Binance said it covered balances after the hack. Its last withdrawal freeze ended 14 days later",
-      "cross_check": 1
     }
   ]
 }
