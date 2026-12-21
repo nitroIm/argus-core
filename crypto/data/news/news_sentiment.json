@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T11:05:40.097939+00:00",
-  "total_news": 103,
-  "avg_sentiment": -0.011,
+  "generated_at": "2026-12-21T12:05:41.860558+00:00",
+  "total_news": 102,
+  "avg_sentiment": 0.021,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 21,
-  "bearish_count": 21,
+  "bullish_count": 22,
+  "bearish_count": 19,
   "neutral_count": 61,
   "fake_count": 0,
-  "cross_confirmed": 14,
+  "cross_confirmed": 15,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -22,30 +22,47 @@
     "Bitcoin.com": {
       "total": 9,
       "bull": 0,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 7,
       "bull": 2,
-      "bear": 3
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 26,
-      "bull": 10,
-      "bear": 4
+      "bull": 11,
+      "bear": 2
     },
     "Bitcoinist": {
-      "total": 7,
+      "total": 6,
       "bull": 2,
-      "bear": 4
+      "bear": 3
     },
     "ForkLog": {
       "total": 11,
       "bull": 0,
-      "bear": 0
+      "bear": 1
     }
   },
   "top_bullish": [
+    {
+      "title": "ONDO and BTW Tank by Double Digits, BTC Erases Weekend Gains: Market Watch",
+      "url": "https://cryptopotato.com/ondo-and-btw-tank-by-double-digits-btc-erases-weekend-gains-market-watch/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-21T11:39:33+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-21T12:05:40.961148+00:00",
+      "effective_weight": 1.5,
+      "title_original": "ONDO and BTW Tank by Double Digits, BTC Erases Weekend Gains: Market Watch",
+      "cross_check": 2
+    },
     {
       "title": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
       "url": "https://cryptoslate.com/gala-games-warns-against-trading-gala-on-solana-as-kraken-and-bitget-report-transfer-disruptions/",
@@ -56,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.0,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.151336+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-21T12:05:40.860190+00:00",
+      "effective_weight": 1.0,
       "title_original": "Gala Games warns against trading GALA on Solana as Kraken and Bitget report transfer disruptions",
       "cross_check": 1
     },
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-21T11:05:39.287376+00:00",
+      "collected_at": "2026-12-21T12:05:41.065166+00:00",
       "effective_weight": 0.81,
       "title_original": "HYPE/BTC Hits a Record on Hyperliquid After a 14.55% Jump in 7 Days",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.151542+00:00",
+      "collected_at": "2026-12-21T12:05:40.860394+00:00",
       "effective_weight": 0.8,
       "title_original": "The best way to launch a token in 2027",
       "cross_check": 1
@@ -109,46 +126,46 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.243114+00:00",
+      "collected_at": "2026-12-21T12:05:40.961383+00:00",
       "effective_weight": 0.8,
       "title_original": "Ripple (XRP) ETFs on Track for Worst Month Ever as Solana (SOL) Funds See Minor Gains",
-      "cross_check": 1
-    },
-    {
-      "title": "DeFi Faces Worst Year on Record With 111 Project Exits",
-      "url": "https://cryptopotato.com/defi-faces-worst-year-on-record-with-111-project-exits/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-20T21:03:21+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.243242+00:00",
-      "effective_weight": 0.8,
-      "title_original": "DeFi Faces Worst Year on Record With 111 Project Exits",
       "cross_check": 1
     }
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-21T10:08:20+00:00",
-      "sentiment": -0.755,
-      "bull_weight": 1.2,
-      "bear_weight": 8.6,
+      "title": "Отток ETH из Tornado Cash ускорился после предупреждения Джастина Дрейка",
+      "url": "https://forklog.com/news/ottok-eth-iz-tornado-cash-uskorilsya-posle-preduprezhdeniya-dzhastina-drejka",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-21T11:59:35+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:38.852660+00:00",
-      "effective_weight": 1.95,
-      "title_original": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "cross_check": 4
+      "collected_at": "2026-12-21T12:05:41.800488+00:00",
+      "effective_weight": 1.8,
+      "title_original": "Отток ETH из Tornado Cash ускорился после предупреждения Джастина Дрейка",
+      "cross_check": 1
+    },
+    {
+      "title": "After EU Ban, Kucoin Slashes Bonuses and Pay. Should Customers Be Worried?",
+      "url": "https://news.bitcoin.com/regulation-and-legal/kucoin-cancels-bonuses-cuts-executive-pay-eu-sanctions/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-21T11:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-21T12:05:40.772429+00:00",
+      "effective_weight": 1.5,
+      "title_original": "After EU Ban, Kucoin Slashes Bonuses and Pay. Should Customers Be Worried?",
+      "cross_check": 1
     },
     {
       "title": "Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults",
@@ -162,7 +179,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.094979+00:00",
+      "collected_at": "2026-12-21T12:05:40.772537+00:00",
       "effective_weight": 1.0,
       "title_original": "Kai Finance Halts Operations After $448,000 Exploit Hits Five Sui Vaults",
       "cross_check": 1
@@ -179,44 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.095063+00:00",
+      "collected_at": "2026-12-21T12:05:40.772583+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Dodges Its Worst Weekly Close of 2026 by Just $14",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
-      "url": "https://bitcoinist.com/bitcoin-back-to-back-annual-losses/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
       "lang": "en",
-      "pub_date": "2026-12-21T07:41:48+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.8,
+      "pub_date": "2026-12-21T10:08:20+00:00",
+      "sentiment": -0.755,
+      "bull_weight": 1.2,
+      "bear_weight": 8.6,
       "freshness": 1.0,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-21T11:05:39.287432+00:00",
-      "effective_weight": 0.81,
-      "title_original": "Bitcoin Could Double From Its December Low and Still End 2026 in the Red",
-      "cross_check": 1
-    },
-    {
-      "title": "When can France’s tax rules block a Bitcoin withdrawal?",
-      "url": "https://cryptoslate.com/frances-year-end-tax-id-check-can-put-bitcoin-trades-on-hold/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-20T18:18:22+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-21T11:05:39.151457+00:00",
-      "effective_weight": 0.8,
-      "title_original": "When can France’s tax rules block a Bitcoin withdrawal?",
-      "cross_check": 1
+      "collected_at": "2026-12-21T12:05:40.513903+00:00",
+      "effective_weight": 1.3,
+      "title_original": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "cross_check": 4
     }
   ]
 }
