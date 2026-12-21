@@ -4365,5 +4365,19 @@
       "volume",
       "rsi_low"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 44777.85,
+    "exit": 45212.569285714286,
+    "pnl_pct": 0.77,
+    "pnl_usd": 0.23,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "swing",
+    "close_time": "2026-12-21T15:17:08.605746+00:00",
+    "balance_after": 99.46,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
