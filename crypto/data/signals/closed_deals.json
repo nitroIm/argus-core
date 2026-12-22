@@ -4452,5 +4452,22 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 45761.9,
+    "exit": 45429.01571428572,
+    "pnl_pct": -0.93,
+    "pnl_usd": -0.9,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2026-12-22T05:32:15.272434+00:00",
+    "balance_after": 96.0,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume",
+      "rsi_mid"
+    ]
   }
 ]
