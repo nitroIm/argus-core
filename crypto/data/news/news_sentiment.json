@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T21:05:40.850405+00:00",
-  "total_news": 103,
-  "avg_sentiment": -0.32,
+  "generated_at": "2026-12-22T22:05:44.008793+00:00",
+  "total_news": 104,
+  "avg_sentiment": -0.258,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 16,
-  "bearish_count": 26,
-  "neutral_count": 61,
+  "bearish_count": 25,
+  "neutral_count": 63,
   "fake_count": 0,
   "cross_confirmed": 4,
   "by_source": {
@@ -27,10 +27,10 @@
     "CryptoSlate": {
       "total": 10,
       "bull": 0,
-      "bear": 3
+      "bear": 2
     },
     "CryptoPotato": {
-      "total": 27,
+      "total": 28,
       "bull": 7,
       "bear": 6
     },
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
+      "url": "https://news.bitcoin.com/featured/polymarket-traders-see-84-odds-quantum-safe-bitcoin-upgrade-2028/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-22T21:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-22T22:05:42.456470+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
+      "cross_check": 2
+    },
+    {
       "title": "Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin",
       "url": "https://news.bitcoin.com/finance/bitmax-shares-surge-30-percent-firm-plans-sell-all-bitcoin/",
       "source": "Bitcoin.com",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.482841+00:00",
+      "collected_at": "2026-12-22T22:05:42.456691+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin",
       "cross_check": 2
@@ -75,26 +92,9 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.737480+00:00",
+      "collected_at": "2026-12-22T22:05:42.659559+00:00",
       "effective_weight": 1.0,
       "title_original": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
-      "cross_check": 1
-    },
-    {
-      "title": "XRP Bulls Need a Christmas Miracle as 99.6% of Bets Sit Underwater",
-      "url": "https://news.bitcoin.com/market-updates/xrp-price-47m-christmas-options-expiry-max-pain/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-22T06:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.483078+00:00",
-      "effective_weight": 0.8,
-      "title_original": "XRP Bulls Need a Christmas Miracle as 99.6% of Bets Sit Underwater",
       "cross_check": 1
     },
     {
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.165786+00:00",
+      "collected_at": "2026-12-22T22:05:42.149601+00:00",
       "effective_weight": 0.65,
       "title_original": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.165894+00:00",
+      "collected_at": "2026-12-22T22:05:42.149750+00:00",
       "effective_weight": 0.65,
       "title_original": "Aptos community approves post-quantum signatures with 100% support",
       "cross_check": 1
@@ -143,29 +143,12 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.8,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.165157+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-22T22:05:42.148803+00:00",
+      "effective_weight": 1.3,
       "title_original": "Gemini expands prediction market business as crypto trading slows",
       "cross_check": 1
-    },
-    {
-      "title": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-      "url": "https://cryptoslate.com/south-korea-could-lose-40-of-its-publicly-listed-corporate-bitcoin-holdings-in-one-sale/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-22T20:10:22+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.577549+00:00",
-      "effective_weight": 1.5,
-      "title_original": "South Korea could lose 40% of its publicly listed corporate Bitcoin holdings in one sale",
-      "cross_check": 2
     },
     {
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
@@ -179,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.165313+00:00",
+      "collected_at": "2026-12-22T22:05:42.148987+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "cross_check": 4
@@ -196,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.165514+00:00",
+      "collected_at": "2026-12-22T22:05:42.149260+00:00",
       "effective_weight": 1.04,
       "title_original": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T21:05:39.165714+00:00",
+      "collected_at": "2026-12-22T22:05:42.149508+00:00",
       "effective_weight": 1.04,
       "title_original": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance",
+      "url": "https://news.bitcoin.com/crypto-news/bitmine-coinbase-banking-giant-bny-form-ethereum-post-quantum-alliance/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-22T20:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-22T22:05:42.456528+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance",
       "cross_check": 1
     }
   ]
