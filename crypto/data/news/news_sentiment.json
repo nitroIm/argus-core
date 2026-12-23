@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T23:05:41.989534+00:00",
+  "generated_at": "2026-12-23T00:05:43.335904+00:00",
   "total_news": 105,
-  "avg_sentiment": -0.222,
+  "avg_sentiment": -0.275,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 17,
-  "bearish_count": 25,
-  "neutral_count": 63,
+  "bearish_count": 26,
+  "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 4,
   "by_source": {
@@ -27,7 +27,7 @@
     "CryptoSlate": {
       "total": 10,
       "bull": 0,
-      "bear": 2
+      "bear": 3
     },
     "CryptoPotato": {
       "total": 29,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.5,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.714758+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-23T00:05:42.247857+00:00",
+      "effective_weight": 1.0,
       "title_original": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.714803+00:00",
+      "collected_at": "2026-12-23T00:05:42.247927+00:00",
       "effective_weight": 1.0,
       "title_original": "Polymarket Traders See 84% Odds of a Quantum-Safe Bitcoin Upgrade by 2028",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.929100+00:00",
+      "collected_at": "2026-12-23T00:05:42.405708+00:00",
       "effective_weight": 1.0,
       "title_original": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.714967+00:00",
+      "collected_at": "2026-12-23T00:05:42.248217+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin",
       "cross_check": 2
@@ -126,13 +126,47 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.360045+00:00",
+      "collected_at": "2026-12-23T00:05:42.021913+00:00",
       "effective_weight": 0.65,
       "title_original": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
+      "url": "https://cryptoslate.com/stripe-is-moving-its-stablecoin-business-into-a-bank-with-rules-on-who-can-cash-out/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-22T23:50:41+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-23T00:05:42.314931+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Stripe is moving its stablecoin business into a bank with rules on who can cash out",
+      "cross_check": 1
+    },
+    {
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-22T23:02:28+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-23T00:05:42.020777+00:00",
+      "effective_weight": 1.3,
+      "title_original": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "cross_check": 2
+    },
     {
       "title": "Gemini expands prediction market business as crypto trading slows",
       "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +179,7 @@
       "bear_weight": 1.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.359456+00:00",
+      "collected_at": "2026-12-23T00:05:42.020931+00:00",
       "effective_weight": 1.3,
       "title_original": "Gemini expands prediction market business as crypto trading slows",
       "cross_check": 1
@@ -160,10 +194,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.359594+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-23T00:05:42.021147+00:00",
+      "effective_weight": 1.04,
       "title_original": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "cross_check": 4
     },
@@ -179,43 +213,9 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.359774+00:00",
+      "collected_at": "2026-12-23T00:05:42.021434+00:00",
       "effective_weight": 1.04,
       "title_original": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "cross_check": 1
-    },
-    {
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-21T23:08:15+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.359971+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance",
-      "url": "https://news.bitcoin.com/crypto-news/bitmine-coinbase-banking-giant-bny-form-ethereum-post-quantum-alliance/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-22T20:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-22T23:05:40.714843+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitmine, Coinbase and Banking Giant BNY Form Ethereum Post-Quantum Alliance",
       "cross_check": 1
     }
   ]
