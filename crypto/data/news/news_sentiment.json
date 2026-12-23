@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T19:05:53.255746+00:00",
+  "generated_at": "2026-12-23T20:05:42.150544+00:00",
   "total_news": 106,
-  "avg_sentiment": -0.173,
+  "avg_sentiment": -0.224,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 17,
+  "bullish_count": 16,
   "bearish_count": 20,
-  "neutral_count": 69,
+  "neutral_count": 70,
   "fake_count": 0,
-  "cross_confirmed": 6,
+  "cross_confirmed": 5,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
@@ -31,7 +31,7 @@
     },
     "CryptoPotato": {
       "total": 28,
-      "bull": 5,
+      "bull": 4,
       "bear": 7
     },
     "Bitcoinist": {
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.435835+00:00",
+      "collected_at": "2026-12-23T20:05:40.408047+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.435982+00:00",
+      "collected_at": "2026-12-23T20:05:40.408186+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.436042+00:00",
+      "collected_at": "2026-12-23T20:05:40.408247+00:00",
       "effective_weight": 1.04,
       "title_original": "China takes another swing at Bitcoin mining, this time targets rig production",
       "cross_check": 1
@@ -109,10 +109,10 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.693765+00:00",
+      "collected_at": "2026-12-23T20:05:40.669803+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4%",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Bitcoin’s January futures premium was just $71 before borrowing costs",
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.778738+00:00",
+      "collected_at": "2026-12-23T20:05:40.868595+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s January futures premium was just $71 before borrowing costs",
       "cross_check": 2
@@ -134,37 +134,20 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin’s Biggest Rebounds May Come When Market Fear Starts to Fade",
-      "url": "https://cryptopotato.com/bitcoins-biggest-rebounds-may-come-when-market-fear-starts-to-fade/",
-      "source": "CryptoPotato",
+      "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
+      "url": "https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/",
+      "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-23T18:55:06+00:00",
+      "pub_date": "2026-12-23T20:00:00+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.2,
+      "bear_weight": 3.0,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.885459+00:00",
+      "collected_at": "2026-12-23T20:05:40.669689+00:00",
       "effective_weight": 1.5,
-      "title_original": "Bitcoin’s Biggest Rebounds May Come When Market Fear Starts to Fade",
-      "cross_check": 1
-    },
-    {
-      "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
-      "url": "https://bitcoinist.com/tron-trx-price-usdt-network-fees/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-23T18:36:33+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-23T19:05:51.979079+00:00",
-      "effective_weight": 1.215,
-      "title_original": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
+      "title_original": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
       "cross_check": 1
     },
     {
@@ -179,7 +162,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.435884+00:00",
+      "collected_at": "2026-12-23T20:05:40.408090+00:00",
       "effective_weight": 1.04,
       "title_original": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "cross_check": 2
@@ -196,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.436104+00:00",
+      "collected_at": "2026-12-23T20:05:40.408301+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "cross_check": 2
@@ -213,10 +196,27 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T19:05:51.436170+00:00",
+      "collected_at": "2026-12-23T20:05:40.408344+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto exchange Paribu to cover losses after hot wallet theft",
-      "cross_check": 3
+      "cross_check": 4
+    },
+    {
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-22T20:29:20+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.8,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-23T20:05:40.408386+00:00",
+      "effective_weight": 1.04,
+      "title_original": "Gemini expands prediction market business as crypto trading slows",
+      "cross_check": 1
     }
   ]
 }
