@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T06:05:48.583840+00:00",
-  "total_news": 102,
-  "avg_sentiment": -0.415,
+  "generated_at": "2026-12-24T07:05:59.549017+00:00",
+  "total_news": 103,
+  "avg_sentiment": -0.375,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 12,
-  "bearish_count": 24,
-  "neutral_count": 66,
+  "bearish_count": 23,
+  "neutral_count": 68,
   "fake_count": 0,
-  "cross_confirmed": 6,
+  "cross_confirmed": 9,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -32,7 +32,7 @@
     "CryptoPotato": {
       "total": 28,
       "bull": 5,
-      "bear": 6
+      "bear": 5
     },
     "Bitcoinist": {
       "total": 5,
@@ -40,7 +40,7 @@
       "bear": 3
     },
     "ForkLog": {
-      "total": 8,
+      "total": 9,
       "bull": 0,
       "bear": 0
     }
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.792269+00:00",
+      "collected_at": "2026-12-24T07:05:58.095701+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.792561+00:00",
+      "collected_at": "2026-12-24T07:05:58.095831+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "cross_check": 3
@@ -92,10 +92,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.792662+00:00",
+      "collected_at": "2026-12-24T07:05:58.095877+00:00",
       "effective_weight": 1.04,
       "title_original": "China takes another swing at Bitcoin mining, this time targets rig production",
-      "cross_check": 2
+      "cross_check": 3
     },
     {
       "title": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:47.344661+00:00",
+      "collected_at": "2026-12-24T07:05:58.293654+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum plans to suspend a key staking penalty in its January 26 upgrade",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.908515+00:00",
+      "collected_at": "2026-12-24T07:05:58.132616+00:00",
       "effective_weight": 0.88,
       "title_original": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
       "cross_check": 3
@@ -134,37 +134,20 @@
   ],
   "top_bearish": [
     {
-      "title": "Another Ethereum L2 Falls as Boba Network Pivots to Base",
-      "url": "https://news.bitcoin.com/crypto-news/another-ethereum-l2-falls-as-boba-network-pivots-to-base/",
+      "title": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
+      "url": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/",
       "source": "Bitcoin.com",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-24T05:30:00+00:00",
+      "pub_date": "2026-12-24T07:00:00+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.0,
+      "bear_weight": 2.7,
       "freshness": 1.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:47.212868+00:00",
+      "collected_at": "2026-12-24T07:05:58.251043+00:00",
       "effective_weight": 1.5,
-      "title_original": "Another Ethereum L2 Falls as Boba Network Pivots to Base",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
-      "url": "https://cryptoslate.com/bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-24T05:30:32+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:47.344597+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin drops nearly $570 in an hour as US economic data delivers mixed signals",
+      "title_original": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
       "cross_check": 1
     },
     {
@@ -179,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.791648+00:00",
+      "collected_at": "2026-12-24T07:05:58.095401+00:00",
       "effective_weight": 1.3,
       "title_original": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "cross_check": 1
@@ -196,7 +179,7 @@
       "bear_weight": 1.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.791757+00:00",
+      "collected_at": "2026-12-24T07:05:58.095450+00:00",
       "effective_weight": 1.3,
       "title_original": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
       "cross_check": 1
@@ -213,10 +196,27 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T06:05:46.792352+00:00",
+      "collected_at": "2026-12-24T07:05:58.095746+00:00",
       "effective_weight": 1.04,
       "title_original": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "cross_check": 2
+    },
+    {
+      "title": "Another Ethereum L2 Falls as Boba Network Pivots to Base",
+      "url": "https://news.bitcoin.com/crypto-news/another-ethereum-l2-falls-as-boba-network-pivots-to-base/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-24T05:30:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-24T07:05:58.251132+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Another Ethereum L2 Falls as Boba Network Pivots to Base",
+      "cross_check": 1
     }
   ]
 }
