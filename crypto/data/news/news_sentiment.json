@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T01:05:44.795561+00:00",
-  "total_news": 103,
-  "avg_sentiment": -0.28,
+  "generated_at": "2026-12-24T02:05:46.440315+00:00",
+  "total_news": 101,
+  "avg_sentiment": -0.291,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 13,
-  "bearish_count": 21,
+  "bullish_count": 12,
+  "bearish_count": 20,
   "neutral_count": 69,
   "fake_count": 0,
   "cross_confirmed": 6,
   "by_source": {
     "Cointelegraph": {
-      "total": 23,
+      "total": 22,
       "bull": 3,
-      "bear": 7
+      "bear": 6
     },
     "Decrypt": {
       "total": 23,
@@ -20,8 +20,8 @@
       "bear": 2
     },
     "Bitcoin.com": {
-      "total": 9,
-      "bull": 2,
+      "total": 8,
+      "bull": 1,
       "bear": 2
     },
     "CryptoSlate": {
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.522465+00:00",
+      "collected_at": "2026-12-24T02:05:45.111479+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.522693+00:00",
+      "collected_at": "2026-12-24T02:05:45.111632+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.522762+00:00",
+      "collected_at": "2026-12-24T02:05:45.111683+00:00",
       "effective_weight": 1.04,
       "title_original": "China takes another swing at Bitcoin mining, this time targets rig production",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.885250+00:00",
+      "collected_at": "2026-12-24T02:05:45.555410+00:00",
       "effective_weight": 1.0,
       "title_original": "Network Broker Brings Institutional XRP Yield to the Community on XRPL Lending Network",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.610314+00:00",
+      "collected_at": "2026-12-24T02:05:45.173724+00:00",
       "effective_weight": 0.88,
       "title_original": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
       "cross_check": 3
@@ -145,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.522530+00:00",
+      "collected_at": "2026-12-24T02:05:45.111526+00:00",
       "effective_weight": 1.04,
       "title_original": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "cross_check": 2
@@ -162,27 +162,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.727348+00:00",
+      "collected_at": "2026-12-24T02:05:45.362270+00:00",
       "effective_weight": 1.0,
       "title_original": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
       "cross_check": 2
-    },
-    {
-      "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
-      "url": "https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-23T20:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.727491+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
-      "cross_check": 1
     },
     {
       "title": "Bitcoin Puell Multiple Falls To Levels Last Seen When BTC Cost $16,600",
@@ -196,9 +179,26 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-24T01:05:43.973886+00:00",
+      "collected_at": "2026-12-24T02:05:45.646438+00:00",
       "effective_weight": 0.81,
       "title_original": "Bitcoin Puell Multiple Falls To Levels Last Seen When BTC Cost $16,600",
+      "cross_check": 1
+    },
+    {
+      "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
+      "url": "https://news.bitcoin.com/security/evernode-exploit-drains-over-2000-accounts-evr-token-plunges/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-23T20:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 3.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-24T02:05:45.362374+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
       "cross_check": 1
     },
     {
@@ -213,7 +213,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-24T01:05:43.822292+00:00",
+      "collected_at": "2026-12-24T02:05:45.458023+00:00",
       "effective_weight": 0.8,
       "title_original": "France offers Bitcoin holders lower tax penalties but wants their wallet histories",
       "cross_check": 1
