@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T23:05:41.898243+00:00",
-  "total_news": 106,
-  "avg_sentiment": -0.247,
+  "generated_at": "2026-12-24T00:05:45.127904+00:00",
+  "total_news": 105,
+  "avg_sentiment": -0.235,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 15,
   "bearish_count": 21,
-  "neutral_count": 70,
+  "neutral_count": 69,
   "fake_count": 0,
   "cross_confirmed": 6,
   "by_source": {
@@ -25,7 +25,7 @@
       "bear": 2
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 8,
       "bull": 1,
       "bear": 1
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.574183+00:00",
+      "collected_at": "2026-12-24T00:05:43.359039+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.574404+00:00",
+      "collected_at": "2026-12-24T00:05:43.359248+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.574475+00:00",
+      "collected_at": "2026-12-24T00:05:43.359317+00:00",
       "effective_weight": 1.04,
       "title_original": "China takes another swing at Bitcoin mining, this time targets rig production",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.939467+00:00",
+      "collected_at": "2026-12-24T00:05:44.009997+00:00",
       "effective_weight": 1.0,
       "title_original": "Network Broker Brings Institutional XRP Yield to the Community on XRPL Lending Network",
       "cross_check": 1
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.621427+00:00",
+      "collected_at": "2026-12-24T00:05:43.484044+00:00",
       "effective_weight": 0.88,
       "title_original": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
       "cross_check": 3
     }
   ],
   "top_bearish": [
-    {
-      "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
-      "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-23T23:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.780373+00:00",
-      "effective_weight": 1.5,
-      "title_original": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
-      "cross_check": 2
-    },
     {
       "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.574247+00:00",
+      "collected_at": "2026-12-24T00:05:43.359105+00:00",
       "effective_weight": 1.04,
       "title_original": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "cross_check": 2
@@ -179,10 +162,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.574557+00:00",
+      "collected_at": "2026-12-24T00:05:43.359395+00:00",
       "effective_weight": 1.04,
       "title_original": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
       "cross_check": 3
+    },
+    {
+      "title": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
+      "url": "https://news.bitcoin.com/mining/china-moves-expand-bitcoin-mining-ban-hardware-manufacturers/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-23T23:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-24T00:05:43.700073+00:00",
+      "effective_weight": 1.0,
+      "title_original": "China Moves to Expand Bitcoin Mining Ban to Hardware Manufacturers",
+      "cross_check": 2
     },
     {
       "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
@@ -196,7 +196,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.780512+00:00",
+      "collected_at": "2026-12-24T00:05:43.700207+00:00",
       "effective_weight": 1.0,
       "title_original": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-23T23:05:40.939629+00:00",
+      "collected_at": "2026-12-24T00:05:44.010289+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Biggest Rebounds May Come When Market Fear Starts to Fade",
       "cross_check": 1
