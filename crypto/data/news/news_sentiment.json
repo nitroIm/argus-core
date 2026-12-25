@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T07:05:44.656992+00:00",
-  "total_news": 109,
+  "generated_at": "2026-12-25T08:05:47.121539+00:00",
+  "total_news": 108,
   "avg_sentiment": 0.149,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 25,
   "bearish_count": 21,
-  "neutral_count": 63,
+  "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 11,
   "by_source": {
@@ -30,7 +30,7 @@
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 28,
+      "total": 29,
       "bull": 7,
       "bear": 5
     },
@@ -40,29 +40,12 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 12,
+      "total": 10,
       "bull": 2,
       "bear": 0
     }
   },
   "top_bullish": [
-    {
-      "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
-      "url": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-25T06:14:16+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-25T07:05:43.815799+00:00",
-      "effective_weight": 1.215,
-      "title_original": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
-      "cross_check": 1
-    },
     {
       "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "url": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:44.567105+00:00",
+      "collected_at": "2026-12-25T08:05:47.054715+00:00",
       "effective_weight": 1.2,
       "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.435260+00:00",
+      "collected_at": "2026-12-25T08:05:45.341419+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 3
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.719647+00:00",
+      "collected_at": "2026-12-25T08:05:45.769967+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
       "cross_check": 1
@@ -126,9 +109,26 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:44.567228+00:00",
+      "collected_at": "2026-12-25T08:05:47.054817+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares объявила о закрытии шести криптовалютных ETF в США",
+      "cross_check": 1
+    },
+    {
+      "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
+      "url": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-25T06:14:16+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-25T08:05:45.878450+00:00",
+      "effective_weight": 0.81,
+      "title_original": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.435182+00:00",
+      "collected_at": "2026-12-25T08:05:45.341364+00:00",
       "effective_weight": 1.04,
       "title_original": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.435334+00:00",
+      "collected_at": "2026-12-25T08:05:45.341474+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s largest bank Sberbank rolls out crypto trading",
       "cross_check": 1
@@ -179,27 +179,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.581867+00:00",
+      "collected_at": "2026-12-25T08:05:45.595107+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
       "cross_check": 4
-    },
-    {
-      "title": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
-      "url": "https://news.bitcoin.com/opinion-and-analysis/the-24-hour-clock-what-to-do-when-your-crypto-gets-hacked/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-24T08:05:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.582203+00:00",
-      "effective_weight": 0.8,
-      "title_original": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
-      "cross_check": 1
     },
     {
       "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
@@ -213,10 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T07:05:43.652764+00:00",
+      "collected_at": "2026-12-25T08:05:45.680677+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
       "cross_check": 1
+    },
+    {
+      "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+      "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-24T16:00:43+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.2,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T08:05:45.680904+00:00",
+      "effective_weight": 0.8,
+      "title_original": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
+      "cross_check": 2
     }
   ]
 }
