@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T06:05:37.991443+00:00",
-  "total_news": 107,
-  "avg_sentiment": 0.132,
+  "generated_at": "2026-12-25T07:05:44.656992+00:00",
+  "total_news": 109,
+  "avg_sentiment": 0.149,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 24,
+  "bullish_count": 25,
   "bearish_count": 21,
-  "neutral_count": 62,
+  "neutral_count": 63,
   "fake_count": 0,
   "cross_confirmed": 11,
   "by_source": {
@@ -35,49 +35,32 @@
       "bear": 5
     },
     "Bitcoinist": {
-      "total": 6,
-      "bull": 4,
+      "total": 7,
+      "bull": 5,
       "bear": 1
     },
     "ForkLog": {
-      "total": 11,
+      "total": 12,
       "bull": 2,
       "bear": 0
     }
   },
   "top_bullish": [
     {
-      "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
-      "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-25T05:55:31+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:37.135773+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
-      "cross_check": 1
-    },
-    {
-      "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
-      "url": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
+      "title": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
+      "url": "https://bitcoinist.com/arthur-hayes-ethereum-hyperliquid-defi/",
       "source": "Bitcoinist",
       "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-25T05:59:24+00:00",
+      "pub_date": "2026-12-25T06:14:16+00:00",
       "sentiment": 1.0,
-      "bull_weight": 1.0,
+      "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 1.5,
       "fake_score": 0.1,
-      "collected_at": "2026-12-25T06:05:37.210267+00:00",
+      "collected_at": "2026-12-25T07:05:43.815799+00:00",
       "effective_weight": 1.215,
-      "title_original": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
+      "title_original": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
       "cross_check": 1
     },
     {
@@ -92,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:37.944109+00:00",
+      "collected_at": "2026-12-25T07:05:44.567105+00:00",
       "effective_weight": 1.2,
       "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
@@ -109,10 +92,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:36.677826+00:00",
+      "collected_at": "2026-12-25T07:05:43.435260+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 3
+    },
+    {
+      "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+      "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-25T05:55:31+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T07:05:43.719647+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+      "cross_check": 1
     },
     {
       "title": "21Shares объявила о закрытии шести криптовалютных ETF в США",
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:37.944184+00:00",
+      "collected_at": "2026-12-25T07:05:44.567228+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares объявила о закрытии шести криптовалютных ETF в США",
       "cross_check": 1
@@ -145,7 +145,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:36.677787+00:00",
+      "collected_at": "2026-12-25T07:05:43.435182+00:00",
       "effective_weight": 1.04,
       "title_original": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:36.677866+00:00",
+      "collected_at": "2026-12-25T07:05:43.435334+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s largest bank Sberbank rolls out crypto trading",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:36.938705+00:00",
+      "collected_at": "2026-12-25T07:05:43.581867+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
       "cross_check": 4
@@ -196,27 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:36.938886+00:00",
+      "collected_at": "2026-12-25T07:05:43.582203+00:00",
       "effective_weight": 0.8,
       "title_original": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
       "cross_check": 1
     },
     {
-      "title": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
-      "url": "https://news.bitcoin.com/featured/bitcoin-worst-trading-days-2026-quantum-panic-fed-fears-market-meltdowns/",
-      "source": "Bitcoin.com",
+      "title": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
+      "url": "https://cryptoslate.com/bitcoin-miner-bitdeers-66-million-profit-turns-into-a-179-million-loss-under-us-accounting-rules/",
+      "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-24T07:00:00+00:00",
+      "pub_date": "2026-12-24T21:30:14+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 2.7,
+      "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T06:05:36.938936+00:00",
+      "collected_at": "2026-12-25T07:05:43.652764+00:00",
       "effective_weight": 0.8,
-      "title_original": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
-      "cross_check": 2
+      "title_original": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
+      "cross_check": 1
     }
   ]
 }
