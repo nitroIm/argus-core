@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T10:05:42.520672+00:00",
+  "generated_at": "2026-12-25T11:05:45.926020+00:00",
   "total_news": 107,
-  "avg_sentiment": 0.154,
+  "avg_sentiment": 0.165,
   "mood": "🟢 БЫЧЬЕ",
   "bullish_count": 25,
-  "bearish_count": 21,
-  "neutral_count": 61,
+  "bearish_count": 20,
+  "neutral_count": 62,
   "fake_count": 0,
   "cross_confirmed": 10,
   "by_source": {
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 8,
       "bull": 1,
-      "bear": 4
+      "bear": 3
     },
     "CryptoSlate": {
       "total": 9,
@@ -30,7 +30,7 @@
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 29,
+      "total": 28,
       "bull": 7,
       "bear": 5
     },
@@ -40,7 +40,7 @@
       "bear": 0
     },
     "ForkLog": {
-      "total": 8,
+      "total": 9,
       "bull": 2,
       "bear": 0
     }
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.5,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:40.957504+00:00",
-      "effective_weight": 1.95,
+      "collected_at": "2026-12-25T11:05:44.567140+00:00",
+      "effective_weight": 1.3,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:40.957945+00:00",
+      "collected_at": "2026-12-25T11:05:44.567502+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:41.441127+00:00",
+      "collected_at": "2026-12-25T11:05:44.946161+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:42.462959+00:00",
+      "collected_at": "2026-12-25T11:05:45.842341+00:00",
       "effective_weight": 0.96,
       "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:42.463047+00:00",
+      "collected_at": "2026-12-25T11:05:45.842458+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares объявила о закрытии шести криптовалютных ETF в США",
       "cross_check": 1
@@ -145,7 +145,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:40.957845+00:00",
+      "collected_at": "2026-12-25T11:05:44.567436+00:00",
       "effective_weight": 1.04,
       "title_original": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:40.958027+00:00",
+      "collected_at": "2026-12-25T11:05:44.567570+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s largest bank Sberbank rolls out crypto trading",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:41.274815+00:00",
+      "collected_at": "2026-12-25T11:05:44.829881+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
       "cross_check": 4
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:41.343175+00:00",
+      "collected_at": "2026-12-25T11:05:44.890719+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 4.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T10:05:41.343370+00:00",
+      "collected_at": "2026-12-25T11:05:44.890994+00:00",
       "effective_weight": 0.8,
       "title_original": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
       "cross_check": 2
