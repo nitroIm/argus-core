@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T05:05:50.319074+00:00",
+  "generated_at": "2026-12-25T06:05:37.991443+00:00",
   "total_news": 107,
-  "avg_sentiment": 0.056,
+  "avg_sentiment": 0.132,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 23,
-  "bearish_count": 22,
+  "bullish_count": 24,
+  "bearish_count": 21,
   "neutral_count": 62,
   "fake_count": 0,
-  "cross_confirmed": 15,
+  "cross_confirmed": 11,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
       "bull": 4,
-      "bear": 9
+      "bear": 8
     },
     "Decrypt": {
       "total": 23,
@@ -31,7 +31,7 @@
     },
     "CryptoPotato": {
       "total": 28,
-      "bull": 6,
+      "bull": 7,
       "bear": 5
     },
     "Bitcoinist": {
@@ -47,6 +47,40 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+      "url": "https://cryptopotato.com/bitcoin-price-analysis-can-btc-extend-its-rally-and-conquer-50k-next/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-25T05:55:31+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T06:05:37.135773+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+      "cross_check": 1
+    },
+    {
+      "title": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
+      "url": "https://bitcoinist.com/xrp-open-interest-binance-80-million/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
+      "lang": "en",
+      "pub_date": "2026-12-25T05:59:24+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.1,
+      "collected_at": "2026-12-25T06:05:37.210267+00:00",
+      "effective_weight": 1.215,
+      "title_original": "XRP Open Interest Jumps $80M Before a 12 Hour Selling Streak on Binance",
+      "cross_check": 1
+    },
+    {
       "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "url": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf",
       "source": "ForkLog",
@@ -58,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:50.232602+00:00",
+      "collected_at": "2026-12-25T06:05:37.944109+00:00",
       "effective_weight": 1.2,
       "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
@@ -75,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.173818+00:00",
+      "collected_at": "2026-12-25T06:05:36.677826+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 3
@@ -92,43 +126,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:50.232736+00:00",
+      "collected_at": "2026-12-25T06:05:37.944184+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares объявила о закрытии шести криптовалютных ETF в США",
-      "cross_check": 1
-    },
-    {
-      "title": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
-      "url": "https://news.bitcoin.com/featured/bitcoin-vs-gold-vs-sp-500-which-investment-won-2026/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-24T17:00:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.275363+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin vs Gold vs the S&P 500: Which Investment Won in 2026?",
-      "cross_check": 1
-    },
-    {
-      "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-      "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-24T22:40:48+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.333099+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
       "cross_check": 1
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.173735+00:00",
+      "collected_at": "2026-12-25T06:05:36.677787+00:00",
       "effective_weight": 1.04,
       "title_original": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.173895+00:00",
+      "collected_at": "2026-12-25T06:05:36.677866+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s largest bank Sberbank rolls out crypto trading",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.275230+00:00",
+      "collected_at": "2026-12-25T06:05:36.938705+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
       "cross_check": 4
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.275584+00:00",
+      "collected_at": "2026-12-25T06:05:36.938886+00:00",
       "effective_weight": 0.8,
       "title_original": "The 24-Hour Clock: What to Do When Your Crypto Gets Hacked",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T05:05:49.275671+00:00",
+      "collected_at": "2026-12-25T06:05:36.938936+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
       "cross_check": 2
