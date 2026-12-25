@@ -13,11 +13,11 @@
   "intraday": {
     "type": "LONG",
     "entry": 49306.79,
-    "sl": 48784.45642857143,
+    "sl": 49657.55,
     "tp1": 50090.29035714286,
     "tp2": 50612.623928571425,
-    "size_left_pct": 100.0,
-    "tp1_hit": false,
+    "size_left_pct": 70.0,
+    "tp1_hit": true,
     "tp2_hit": false,
     "open_time": "2026-12-25T00:02:21.046385+00:00",
     "active_signals": [
