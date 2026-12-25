@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T08:05:47.121539+00:00",
-  "total_news": 108,
-  "avg_sentiment": 0.149,
+  "generated_at": "2026-12-25T09:05:40.507044+00:00",
+  "total_news": 107,
+  "avg_sentiment": 0.081,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 25,
-  "bearish_count": 21,
-  "neutral_count": 62,
+  "bearish_count": 22,
+  "neutral_count": 60,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 22,
       "bull": 4,
-      "bear": 8
+      "bear": 9
     },
     "Decrypt": {
       "total": 23,
@@ -40,29 +40,12 @@
       "bear": 1
     },
     "ForkLog": {
-      "total": 10,
+      "total": 9,
       "bull": 2,
       "bear": 0
     }
   },
   "top_bullish": [
-    {
-      "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
-      "url": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-25T02:20:33+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:47.054715+00:00",
-      "effective_weight": 1.2,
-      "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
-      "cross_check": 1
-    },
     {
       "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.341419+00:00",
+      "collected_at": "2026-12-25T09:05:38.404123+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 3
@@ -92,9 +75,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.769967+00:00",
+      "collected_at": "2026-12-25T09:05:39.414247+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Price Analysis: Can BTC Extend Its Rally and Conquer $50K Next?",
+      "cross_check": 1
+    },
+    {
+      "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
+      "url": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-25T02:20:33+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T09:05:40.461877+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
     },
     {
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:47.054817+00:00",
+      "collected_at": "2026-12-25T09:05:40.461945+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares объявила о закрытии шести криптовалютных ETF в США",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-25T08:05:45.878450+00:00",
+      "collected_at": "2026-12-25T09:05:39.584742+00:00",
       "effective_weight": 0.81,
       "title_original": "Arthur Hayes’ Ethereum Bull Case Has a Hyperliquid Problem",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-25T08:44:07+00:00",
+      "sentiment": -0.586,
+      "bull_weight": 1.2,
+      "bear_weight": 4.6,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T09:05:38.403961+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "cross_check": 2
+    },
     {
       "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.341364+00:00",
+      "collected_at": "2026-12-25T09:05:38.404083+00:00",
       "effective_weight": 1.04,
       "title_original": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.341474+00:00",
+      "collected_at": "2026-12-25T09:05:38.404161+00:00",
       "effective_weight": 1.04,
       "title_original": "Russia’s largest bank Sberbank rolls out crypto trading",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.595107+00:00",
+      "collected_at": "2026-12-25T09:05:38.675386+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
       "cross_check": 4
@@ -196,27 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.680677+00:00",
+      "collected_at": "2026-12-25T09:05:38.760470+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin miner Bitdeer’s $66 million profit turns into a $179 million loss under US accounting rules",
       "cross_check": 1
-    },
-    {
-      "title": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-      "url": "https://cryptoslate.com/uk-bitcoin-holders-could-face-trading-and-withdrawal-delays-after-dec-31/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-24T16:00:43+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T08:05:45.680904+00:00",
-      "effective_weight": 0.8,
-      "title_original": "UK Bitcoin holders could face trading and withdrawal delays after Dec. 31",
-      "cross_check": 2
     }
   ]
 }
