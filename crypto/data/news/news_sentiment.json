@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T21:05:51.977522+00:00",
-  "total_news": 105,
-  "avg_sentiment": 0.144,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
+  "generated_at": "2026-12-25T22:05:48.067824+00:00",
+  "total_news": 104,
+  "avg_sentiment": 0.216,
+  "mood": "🟢 БЫЧЬЕ",
   "bullish_count": 24,
-  "bearish_count": 16,
+  "bearish_count": 15,
   "neutral_count": 65,
   "fake_count": 0,
   "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
-      "bull": 5,
-      "bear": 8
+      "bull": 6,
+      "bear": 7
     },
     "Decrypt": {
       "total": 22,
@@ -26,11 +26,11 @@
     },
     "CryptoSlate": {
       "total": 10,
-      "bull": 2,
+      "bull": 1,
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 27,
+      "total": 26,
       "bull": 8,
       "bear": 4
     },
@@ -47,23 +47,6 @@
   },
   "top_bullish": [
     {
-      "title": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
-      "url": "https://forklog.com/yaponiya-ostavit-kripto-etf-za-ramkami-nalogovyh-lgot-dlya-chastnyh-investorov",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-25T15:30:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:51.919836+00:00",
-      "effective_weight": 1.2,
-      "title_original": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
-      "cross_check": 1
-    },
-    {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -75,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.727841+00:00",
+      "collected_at": "2026-12-25T22:05:46.495555+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -92,9 +75,26 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.962114+00:00",
+      "collected_at": "2026-12-25T22:05:46.949097+00:00",
       "effective_weight": 1.0,
       "title_original": "Crypto won the White House but its biggest political battle is moving to Congress",
+      "cross_check": 1
+    },
+    {
+      "title": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
+      "url": "https://forklog.com/yaponiya-ostavit-kripto-etf-za-ramkami-nalogovyh-lgot-dlya-chastnyh-investorov",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-25T15:30:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T22:05:47.991198+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
       "cross_check": 1
     },
     {
@@ -109,47 +109,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:51.920084+00:00",
+      "collected_at": "2026-12-25T22:05:47.991494+00:00",
       "effective_weight": 0.96,
       "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
     },
     {
-      "title": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-      "url": "https://cryptoslate.com/grayscales-ethereum-etf-needs-nearly-twice-its-staking-yield-to-keep-up-with-eth-inflation/",
-      "source": "CryptoSlate",
+      "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
+      "url": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-24T22:40:48+00:00",
+      "pub_date": "2026-12-25T11:50:29+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.962413+00:00",
+      "collected_at": "2026-12-25T22:05:47.063645+00:00",
       "effective_weight": 0.8,
-      "title_original": "Grayscale’s Ethereum ETF needs nearly twice its staking yield to keep up with ETH inflation",
-      "cross_check": 1
+      "title_original": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
+      "cross_check": 2
     }
   ],
   "top_bearish": [
-    {
-      "title": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
-      "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-25T21:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.919413+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
-      "cross_check": 3
-    },
     {
       "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,9 +145,26 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.727797+00:00",
+      "collected_at": "2026-12-25T22:05:46.495496+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "cross_check": 3
+    },
+    {
+      "title": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
+      "url": "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-25T21:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-25T22:05:46.764895+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
       "cross_check": 3
     },
     {
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.961996+00:00",
+      "collected_at": "2026-12-25T22:05:46.948973+00:00",
       "effective_weight": 1.0,
       "title_original": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 4.3,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:51.033802+00:00",
+      "collected_at": "2026-12-25T22:05:47.063345+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T21:05:50.919695+00:00",
+      "collected_at": "2026-12-25T22:05:46.765275+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto Stocks in 2026: The Year the Typical Crypto Stock Lost 59%",
       "cross_check": 3
