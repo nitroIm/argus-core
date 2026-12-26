@@ -4628,5 +4628,19 @@
       "volume",
       "rsi_mid"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 49482.95,
+    "exit": 49235.53524999999,
+    "pnl_pct": -0.7,
+    "pnl_usd": -0.69,
+    "reason": "STOP_LOSS",
+    "mode": "swing",
+    "close_time": "2026-12-26T21:46:57.363121+00:00",
+    "balance_after": 98.27,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
