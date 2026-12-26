@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T11:05:38.814042+00:00",
+  "generated_at": "2026-12-26T12:05:46.638743+00:00",
   "total_news": 106,
-  "avg_sentiment": 0.183,
+  "avg_sentiment": 0.224,
   "mood": "🟢 БЫЧЬЕ",
-  "bullish_count": 25,
+  "bullish_count": 26,
   "bearish_count": 14,
-  "neutral_count": 67,
+  "neutral_count": 66,
   "fake_count": 0,
   "cross_confirmed": 9,
   "by_source": {
@@ -26,7 +26,7 @@
     },
     "CryptoSlate": {
       "total": 10,
-      "bull": 2,
+      "bull": 3,
       "bear": 2
     },
     "CryptoPotato": {
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "url": "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-26T12:00:31+00:00",
+      "sentiment": 0.765,
+      "bull_weight": 7.5,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T12:05:45.508365+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+      "cross_check": 1
+    },
+    {
       "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
       "url": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
       "source": "CryptoSlate",
@@ -56,10 +73,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.744835+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-26T12:05:45.508443+00:00",
+      "effective_weight": 1.0,
       "title_original": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
       "cross_check": 1
     },
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:38.770082+00:00",
+      "collected_at": "2026-12-26T12:05:46.562847+00:00",
       "effective_weight": 0.96,
       "title_original": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.745063+00:00",
+      "collected_at": "2026-12-26T12:05:45.508777+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto won the White House but its biggest political battle is moving to Congress",
       "cross_check": 1
@@ -109,26 +126,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.840050+00:00",
+      "collected_at": "2026-12-26T12:05:45.699979+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
-      "cross_check": 2
-    },
-    {
-      "title": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
-      "url": "https://cryptopotato.com/bitcoins-christmas-comeback-btc-reclaims-50k-but-is-it-a-bull-trap/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-25T11:50:29+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.840272+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
       "cross_check": 2
     }
   ],
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.364272+00:00",
+      "collected_at": "2026-12-26T12:05:45.158603+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 3
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.673316+00:00",
+      "collected_at": "2026-12-26T12:05:45.425499+00:00",
       "effective_weight": 0.8,
       "title_original": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
       "cross_check": 3
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.744990+00:00",
+      "collected_at": "2026-12-26T12:05:45.508652+00:00",
       "effective_weight": 0.8,
       "title_original": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.745150+00:00",
+      "collected_at": "2026-12-26T12:05:45.508921+00:00",
       "effective_weight": 0.8,
       "title_original": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 4.3,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T11:05:37.840092+00:00",
+      "collected_at": "2026-12-26T12:05:45.700046+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
       "cross_check": 1
