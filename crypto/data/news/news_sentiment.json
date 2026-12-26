@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T02:05:41.185575+00:00",
+  "generated_at": "2026-12-26T03:05:43.948527+00:00",
   "total_news": 103,
-  "avg_sentiment": 0.245,
+  "avg_sentiment": 0.177,
   "mood": "🟢 БЫЧЬЕ",
   "bullish_count": 24,
   "bearish_count": 14,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:39.970445+00:00",
+      "collected_at": "2026-12-26T03:05:42.559479+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -75,26 +75,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:41.126718+00:00",
+      "collected_at": "2026-12-26T03:05:43.869750+00:00",
       "effective_weight": 0.96,
       "title_original": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
-      "cross_check": 1
-    },
-    {
-      "title": "Ondo и Asset Management One изучат токенизацию японских ETF",
-      "url": "https://forklog.com/ondo-i-asset-management-one-izuchat-tokenizatsiyu-yaponskih-etf",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-25T02:20:33+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:41.126982+00:00",
-      "effective_weight": 0.96,
-      "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
     },
     {
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:40.246740+00:00",
+      "collected_at": "2026-12-26T03:05:42.952508+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto won the White House but its biggest political battle is moving to Congress",
       "cross_check": 1
@@ -126,10 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:40.349365+00:00",
+      "collected_at": "2026-12-26T03:05:43.036738+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
       "cross_check": 2
+    },
+    {
+      "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
+      "url": "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-25T11:03:53+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T03:05:43.036803+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
+      "cross_check": 1
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:39.970394+00:00",
+      "collected_at": "2026-12-26T03:05:42.559413+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 3
@@ -160,10 +160,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:40.188425+00:00",
-      "effective_weight": 1.0,
+      "collected_at": "2026-12-26T03:05:42.876353+00:00",
+      "effective_weight": 0.8,
       "title_original": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
       "cross_check": 3
     },
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:40.246621+00:00",
+      "collected_at": "2026-12-26T03:05:42.952364+00:00",
       "effective_weight": 0.8,
       "title_original": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:40.246860+00:00",
+      "collected_at": "2026-12-26T03:05:42.952663+00:00",
       "effective_weight": 0.8,
       "title_original": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 4.3,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T02:05:40.349107+00:00",
+      "collected_at": "2026-12-26T03:05:43.036399+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
       "cross_check": 1
