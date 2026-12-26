@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T23:05:42.199699+00:00",
+  "generated_at": "2026-12-26T00:05:58.177805+00:00",
   "total_news": 104,
-  "avg_sentiment": 0.205,
+  "avg_sentiment": 0.214,
   "mood": "🟢 БЫЧЬЕ",
   "bullish_count": 24,
   "bearish_count": 15,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:40.843480+00:00",
+      "collected_at": "2026-12-26T00:05:56.697958+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:42.137868+00:00",
+      "collected_at": "2026-12-26T00:05:58.101488+00:00",
       "effective_weight": 0.96,
       "title_original": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:42.138129+00:00",
+      "collected_at": "2026-12-26T00:05:58.101857+00:00",
       "effective_weight": 0.96,
       "title_original": "Ondo и Asset Management One изучат токенизацию японских ETF",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:41.175845+00:00",
+      "collected_at": "2026-12-26T00:05:56.945470+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto won the White House but its biggest political battle is moving to Congress",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:41.274555+00:00",
+      "collected_at": "2026-12-26T00:05:57.014960+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
       "cross_check": 2
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:40.843431+00:00",
+      "collected_at": "2026-12-26T00:05:56.697900+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 3
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:41.068005+00:00",
+      "collected_at": "2026-12-26T00:05:56.865784+00:00",
       "effective_weight": 1.0,
       "title_original": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
       "cross_check": 3
@@ -179,27 +179,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:41.175739+00:00",
+      "collected_at": "2026-12-26T00:05:56.945341+00:00",
       "effective_weight": 1.0,
       "title_original": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
       "cross_check": 3
-    },
-    {
-      "title": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
-      "url": "https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-25T17:56:55+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.3,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:41.274275+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
-      "cross_check": 1
     },
     {
       "title": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
@@ -213,9 +196,26 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-25T23:05:41.175963+00:00",
+      "collected_at": "2026-12-26T00:05:56.945602+00:00",
       "effective_weight": 0.8,
       "title_original": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
+      "cross_check": 1
+    },
+    {
+      "title": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
+      "url": "https://cryptopotato.com/ethereum-price-prediction-will-another-1-6k-rejection-send-eth-crashing-to-1-3k/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-25T17:56:55+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.3,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T00:05:57.014671+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
       "cross_check": 1
     }
   ]
