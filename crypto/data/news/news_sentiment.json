@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T04:06:00.069963+00:00",
+  "generated_at": "2026-12-26T05:05:46.099111+00:00",
   "total_news": 104,
-  "avg_sentiment": 0.191,
+  "avg_sentiment": 0.255,
   "mood": "🟢 БЫЧЬЕ",
-  "bullish_count": 24,
-  "bearish_count": 14,
+  "bullish_count": 25,
+  "bearish_count": 13,
   "neutral_count": 66,
   "fake_count": 0,
   "cross_confirmed": 8,
@@ -31,8 +31,8 @@
     },
     "CryptoPotato": {
       "total": 26,
-      "bull": 8,
-      "bear": 4
+      "bull": 9,
+      "bear": 3
     },
     "Bitcoinist": {
       "total": 8,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
+      "url": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-26T04:35:45+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.7,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T05:05:44.753989+00:00",
+      "effective_weight": 1.5,
+      "title_original": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
+      "cross_check": 2
+    },
+    {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.290018+00:00",
+      "collected_at": "2026-12-26T05:05:44.238614+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:06:00.009183+00:00",
+      "collected_at": "2026-12-26T05:05:46.038692+00:00",
       "effective_weight": 0.96,
       "title_original": "Япония оставит крипто-ETF за рамками налоговых льгот для частных инвесторов",
       "cross_check": 1
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.614958+00:00",
+      "collected_at": "2026-12-26T05:05:44.639800+00:00",
       "effective_weight": 0.8,
       "title_original": "Crypto won the White House but its biggest political battle is moving to Congress",
       "cross_check": 1
@@ -109,27 +126,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.710900+00:00",
+      "collected_at": "2026-12-26T05:05:44.754316+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Christmas Comeback: BTC Reclaims $50K, but Is It a Bull Trap?",
       "cross_check": 2
-    },
-    {
-      "title": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
-      "url": "https://cryptopotato.com/ethereum-rockets-past-1600-as-whale-buys-almost-42k-eth/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-25T11:03:53+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.5,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.710947+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Ethereum Rockets Past $1,600 as Whale Buys Almost 42K ETH",
-      "cross_check": 1
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.289970+00:00",
+      "collected_at": "2026-12-26T05:05:44.238565+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 3
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.542822+00:00",
+      "collected_at": "2026-12-26T05:05:44.554024+00:00",
       "effective_weight": 0.8,
       "title_original": "Coinbase Confirms Christmas Day Exploit After $84.6M Drain",
       "cross_check": 3
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.614852+00:00",
+      "collected_at": "2026-12-26T05:05:44.639694+00:00",
       "effective_weight": 0.8,
       "title_original": "Coinbase suffers $85 million Christmas Day exploit as crypto thefts approach $9 billion in 2026",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.615076+00:00",
+      "collected_at": "2026-12-26T05:05:44.639919+00:00",
       "effective_weight": 0.8,
       "title_original": "Michael Saylor’s Bitcoin security prediction faces a billion-dollar question long before 2140",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 4.3,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T04:05:58.710624+00:00",
+      "collected_at": "2026-12-26T05:05:44.754050+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
       "cross_check": 1
