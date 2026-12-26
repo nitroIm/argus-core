@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:05:41.446469+00:00",
+  "generated_at": "2026-12-26T22:05:43.235887+00:00",
   "total_news": 108,
-  "avg_sentiment": -0.038,
+  "avg_sentiment": -0.009,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 23,
   "bearish_count": 18,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.497680+00:00",
+      "collected_at": "2026-12-26T22:05:42.326743+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.389324+00:00",
+      "collected_at": "2026-12-26T22:05:42.231583+00:00",
       "effective_weight": 0.8,
       "title_original": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.497999+00:00",
+      "collected_at": "2026-12-26T22:05:42.327154+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.024204+00:00",
+      "collected_at": "2026-12-26T22:05:41.906546+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.024433+00:00",
+      "collected_at": "2026-12-26T22:05:41.906745+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 2
     }
   ],
   "top_bearish": [
-    {
-      "title": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
-      "url": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T21:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.271997+00:00",
-      "effective_weight": 1.5,
-      "title_original": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
-      "cross_check": 1
-    },
     {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
@@ -162,9 +145,26 @@
       "bear_weight": 2.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.108373+00:00",
+      "collected_at": "2026-12-26T22:05:41.979637+00:00",
       "effective_weight": 1.1,
       "title_original": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "cross_check": 1
+    },
+    {
+      "title": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
+      "url": "https://news.bitcoin.com/security/wsj-uncovers-undisclosed-binance-breaches-before-6-3b-heist/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-26T21:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T22:05:42.153819+00:00",
+      "effective_weight": 1.0,
+      "title_original": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
       "cross_check": 1
     },
     {
@@ -179,27 +179,10 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.389019+00:00",
+      "collected_at": "2026-12-26T22:05:42.231162+00:00",
       "effective_weight": 1.0,
       "title_original": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
       "cross_check": 1
-    },
-    {
-      "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
-      "url": "https://cryptoslate.com/cryptos-biggest-buyback-tokens-all-beat-bitcoin-in-2026-but-most-still-lost-money/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T15:06:44+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:40.389154+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
-      "cross_check": 3
     },
     {
       "title": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
@@ -213,9 +196,26 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T21:05:41.391320+00:00",
+      "collected_at": "2026-12-26T22:05:43.169730+00:00",
       "effective_weight": 0.96,
       "title_original": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
+      "cross_check": 1
+    },
+    {
+      "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
+      "url": "https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-26T13:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T22:05:42.153966+00:00",
+      "effective_weight": 0.8,
+      "title_original": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
       "cross_check": 1
     }
   ]
