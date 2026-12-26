@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T19:05:43.487704+00:00",
+  "generated_at": "2026-12-26T20:05:54.777045+00:00",
   "total_news": 108,
-  "avg_sentiment": 0.038,
+  "avg_sentiment": 0.046,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 24,
   "bearish_count": 18,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 2.2,
       "bear_weight": 0.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.573805+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-26T20:05:53.853083+00:00",
+      "effective_weight": 1.0,
       "title_original": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
       "cross_check": 1
     },
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.455681+00:00",
+      "collected_at": "2026-12-26T20:05:53.794570+00:00",
       "effective_weight": 0.8,
       "title_original": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.574227+00:00",
+      "collected_at": "2026-12-26T20:05:53.853429+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.111759+00:00",
+      "collected_at": "2026-12-26T20:05:53.490146+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.111959+00:00",
+      "collected_at": "2026-12-26T20:05:53.490324+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
       "cross_check": 2
     }
   ],
   "top_bearish": [
-    {
-      "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-      "url": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T18:30:29+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.455260+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-      "cross_check": 1
-    },
     {
       "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
       "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
@@ -162,9 +145,26 @@
       "bear_weight": 2.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.178992+00:00",
+      "collected_at": "2026-12-26T20:05:53.526516+00:00",
       "effective_weight": 1.1,
       "title_original": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "cross_check": 1
+    },
+    {
+      "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
+      "url": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-26T18:30:29+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-26T20:05:53.794207+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
       "cross_check": 1
     },
     {
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.455446+00:00",
+      "collected_at": "2026-12-26T20:05:53.794370+00:00",
       "effective_weight": 1.0,
       "title_original": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
       "cross_check": 3
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:43.420140+00:00",
+      "collected_at": "2026-12-26T20:05:54.715051+00:00",
       "effective_weight": 0.96,
       "title_original": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-26T19:05:42.373346+00:00",
+      "collected_at": "2026-12-26T20:05:53.760480+00:00",
       "effective_weight": 0.8,
       "title_original": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
       "cross_check": 1
