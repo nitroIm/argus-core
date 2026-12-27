@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T22:06:00.893093+00:00",
+  "generated_at": "2026-12-27T23:05:44.952910+00:00",
   "total_news": 103,
-  "avg_sentiment": 0.085,
+  "avg_sentiment": -0.088,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 19,
+  "bullish_count": 18,
   "bearish_count": 16,
-  "neutral_count": 68,
+  "neutral_count": 69,
   "fake_count": 0,
   "cross_confirmed": 8,
   "by_source": {
@@ -22,12 +22,12 @@
     "Bitcoin.com": {
       "total": 7,
       "bull": 1,
-      "bear": 2
+      "bear": 1
     },
     "CryptoSlate": {
       "total": 8,
-      "bull": 2,
-      "bear": 1
+      "bull": 1,
+      "bear": 2
     },
     "CryptoPotato": {
       "total": 25,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.607601+00:00",
+      "collected_at": "2026-12-27T23:05:43.614564+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.839015+00:00",
+      "collected_at": "2026-12-27T23:05:43.867395+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-27T22:05:40.069843+00:00",
+      "collected_at": "2026-12-27T23:05:44.145686+00:00",
       "effective_weight": 0.81,
       "title_original": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE",
       "cross_check": 1
@@ -109,30 +109,47 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.911514+00:00",
+      "collected_at": "2026-12-27T23:05:43.944862+00:00",
       "effective_weight": 0.8,
       "title_original": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
       "cross_check": 3
     },
     {
-      "title": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-      "url": "https://cryptoslate.com/how-bitcoin-etf-holders-can-realize-a-taxable-gain-without-selling-a-share/",
-      "source": "CryptoSlate",
+      "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
+      "url": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-27T11:04:18+00:00",
+      "pub_date": "2026-12-27T12:58:30+00:00",
       "sentiment": 1.0,
-      "bull_weight": 2.2,
+      "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.911589+00:00",
+      "collected_at": "2026-12-27T23:05:44.042397+00:00",
       "effective_weight": 0.8,
-      "title_original": "How Bitcoin ETF holders can realize a taxable gain without selling a share",
-      "cross_check": 1
+      "title_original": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
+      "cross_check": 5
     }
   ],
   "top_bearish": [
+    {
+      "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+      "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-27T23:00:18+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.7,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-27T23:05:43.944501+00:00",
+      "effective_weight": 1.5,
+      "title_original": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
+      "cross_check": 1
+    },
     {
       "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
       "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
@@ -145,7 +162,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.911383+00:00",
+      "collected_at": "2026-12-27T23:05:43.944658+00:00",
       "effective_weight": 1.0,
       "title_original": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
       "cross_check": 1
@@ -162,27 +179,10 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:06:00.851206+00:00",
+      "collected_at": "2026-12-27T23:05:44.890454+00:00",
       "effective_weight": 0.96,
       "title_original": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
       "cross_check": 1
-    },
-    {
-      "title": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
-      "url": "https://news.bitcoin.com/price-predictions/from-10k-1-33-million-wildest-bitcoin-price-predictions-2026/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T23:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.839168+00:00",
-      "effective_weight": 0.8,
-      "title_original": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
-      "cross_check": 2
     },
     {
       "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
@@ -196,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:40.000204+00:00",
+      "collected_at": "2026-12-27T23:05:44.042336+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T22:05:39.607876+00:00",
+      "collected_at": "2026-12-27T23:05:43.615207+00:00",
       "effective_weight": 0.65,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 1
