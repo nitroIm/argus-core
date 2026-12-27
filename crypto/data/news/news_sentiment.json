@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T00:06:02.484921+00:00",
-  "total_news": 108,
-  "avg_sentiment": -0.04,
-  "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 23,
-  "bearish_count": 19,
-  "neutral_count": 66,
+  "generated_at": "2026-12-27T01:05:41.916264+00:00",
+  "total_news": 82,
+  "avg_sentiment": -0.246,
+  "mood": "🔴 МЕДВЕЖЬЕ",
+  "bullish_count": 14,
+  "bearish_count": 16,
+  "neutral_count": 52,
   "fake_count": 0,
-  "cross_confirmed": 8,
+  "cross_confirmed": 4,
   "by_source": {
     "Cointelegraph": {
       "total": 24,
@@ -29,11 +29,6 @@
       "bull": 2,
       "bear": 3
     },
-    "CryptoPotato": {
-      "total": 26,
-      "bull": 9,
-      "bear": 3
-    },
     "Bitcoinist": {
       "total": 8,
       "bull": 3,
@@ -47,23 +42,6 @@
   },
   "top_bullish": [
     {
-      "title": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
-      "url": "https://cryptopotato.com/ethereum-was-sold-as-ultrasound-money-but-its-supply-just-hit-a-record-high/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T18:34:30+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.615523+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Ethereum Was Sold as ‘Ultrasound Money,’ but Its Supply Just Hit a Record High",
-      "cross_check": 1
-    },
-    {
       "title": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
       "url": "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
       "source": "CryptoSlate",
@@ -75,27 +53,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.548550+00:00",
+      "collected_at": "2026-12-27T01:05:40.871912+00:00",
       "effective_weight": 0.8,
       "title_original": "BlackRock controls nearly nine out of every ten dollars traded in Bitcoin ETFs overnight",
       "cross_check": 1
-    },
-    {
-      "title": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
-      "url": "https://cryptopotato.com/xrp-open-interest-explodes-by-80-million-as-binance-records-its-biggest-surge-in-51-days/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T04:35:45+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 2.7,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.615862+00:00",
-      "effective_weight": 0.8,
-      "title_original": "XRP Open Interest Explodes by $80 Million as Binance Records Its Biggest Surge in 51 Days",
-      "cross_check": 2
     },
     {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
@@ -109,7 +70,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.390541+00:00",
+      "collected_at": "2026-12-27T01:05:40.478615+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "cross_check": 1
@@ -126,9 +87,43 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.390715+00:00",
+      "collected_at": "2026-12-27T01:05:40.478817+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "cross_check": 1
+    },
+    {
+      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-23T12:30:44+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-27T01:05:40.479252+00:00",
+      "effective_weight": 0.65,
+      "title_original": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+      "cross_check": 1
+    },
+    {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-23T09:38:14+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 2.5,
+      "bear_weight": 0.0,
+      "freshness": 0.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-27T01:05:40.479400+00:00",
+      "effective_weight": 0.65,
+      "title_original": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
       "cross_check": 2
     }
   ],
@@ -145,7 +140,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.513462+00:00",
+      "collected_at": "2026-12-27T01:05:40.753044+00:00",
       "effective_weight": 1.0,
       "title_original": "From $10K to $1.33 Million: The Wildest Bitcoin Price Predictions of 2026",
       "cross_check": 1
@@ -162,26 +157,9 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.513509+00:00",
+      "collected_at": "2026-12-27T01:05:40.753096+00:00",
       "effective_weight": 1.0,
       "title_original": "WSJ Uncovers Undisclosed Binance Breaches Before $6.3B Heist",
-      "cross_check": 1
-    },
-    {
-      "title": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
-      "url": "https://cryptoslate.com/why-cashing-out-the-same-tether-stablecoin-could-pay-you-30000-more-if-you-bank-in-the-right-place/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-26T18:30:29+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.548186+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Why cashing out the same Tether stablecoin could pay you $30,000 more if you bank in the right place",
       "cross_check": 1
     },
     {
@@ -196,7 +174,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:02.422588+00:00",
+      "collected_at": "2026-12-27T01:05:41.878686+00:00",
       "effective_weight": 0.96,
       "title_original": "Оператор Lido отключил 1164 валидатора Ethereum после взлома инфраструктуры",
       "cross_check": 1
@@ -213,9 +191,26 @@
       "bear_weight": 2.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-27T00:06:01.421582+00:00",
+      "collected_at": "2026-12-27T01:05:40.545837+00:00",
       "effective_weight": 0.88,
       "title_original": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "cross_check": 1
+    },
+    {
+      "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
+      "url": "https://news.bitcoin.com/price-predictions/mcglone-warns-bitcoin-will-sink-below-10x-gold-in-2027/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-26T13:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-27T01:05:40.753241+00:00",
+      "effective_weight": 0.8,
+      "title_original": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
       "cross_check": 1
     }
   ]
