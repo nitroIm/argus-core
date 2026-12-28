@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T09:07:08.566944+00:00",
-  "total_news": 91,
-  "avg_sentiment": 0.089,
+  "generated_at": "2026-12-28T10:05:47.877270+00:00",
+  "total_news": 104,
+  "avg_sentiment": 0.033,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 18,
-  "bearish_count": 14,
-  "neutral_count": 59,
+  "bearish_count": 16,
+  "neutral_count": 70,
   "fake_count": 0,
-  "cross_confirmed": 13,
+  "cross_confirmed": 12,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
@@ -26,7 +26,7 @@
     },
     "CryptoSlate": {
       "total": 7,
-      "bull": 1,
+      "bull": 0,
       "bear": 2
     },
     "CryptoPotato": {
@@ -38,6 +38,11 @@
       "total": 6,
       "bull": 1,
       "bear": 1
+    },
+    "ForkLog": {
+      "total": 13,
+      "bull": 1,
+      "bear": 2
     }
   },
   "top_bullish": [
@@ -53,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:41.759202+00:00",
+      "collected_at": "2026-12-28T10:05:46.134838+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "cross_check": 1
@@ -70,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.010856+00:00",
+      "collected_at": "2026-12-28T10:05:46.457370+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
       "cross_check": 2
@@ -87,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.187407+00:00",
+      "collected_at": "2026-12-28T10:05:46.684906+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
       "cross_check": 2
@@ -104,27 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.011153+00:00",
+      "collected_at": "2026-12-28T10:05:46.457739+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "cross_check": 3
     },
     {
-      "title": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-      "url": "https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/",
-      "source": "CryptoSlate",
+      "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
+      "url": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-27T13:04:56+00:00",
+      "pub_date": "2026-12-27T12:58:30+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.081140+00:00",
+      "collected_at": "2026-12-28T10:05:46.685336+00:00",
       "effective_weight": 0.8,
-      "title_original": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
-      "cross_check": 3
+      "title_original": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
+      "cross_check": 4
     }
   ],
   "top_bearish": [
@@ -138,11 +143,28 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.0,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.010749+00:00",
-      "effective_weight": 1.5,
+      "collected_at": "2026-12-28T10:05:46.457234+00:00",
+      "effective_weight": 1.0,
       "title_original": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
+      "cross_check": 1
+    },
+    {
+      "title": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
+      "url": "https://forklog.com/news/top-menedzher-coinbase-proveril-odnu-iz-starejshih-zatsepok-v-poiskah-satoshi-nakamoto",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-27T12:20:56+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T10:05:47.798578+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
       "cross_check": 1
     },
     {
@@ -157,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-28T09:05:42.312220+00:00",
+      "collected_at": "2026-12-28T10:05:46.864024+00:00",
       "effective_weight": 0.81,
       "title_original": "Why Venice AI Would Need $700 in Credit Sales to Burn One $35 Token",
       "cross_check": 1
@@ -174,7 +196,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.080805+00:00",
+      "collected_at": "2026-12-28T10:05:46.580294+00:00",
       "effective_weight": 0.8,
       "title_original": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
       "cross_check": 1
@@ -191,27 +213,10 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.080964+00:00",
+      "collected_at": "2026-12-28T10:05:46.580490+00:00",
       "effective_weight": 0.8,
       "title_original": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
       "cross_check": 1
-    },
-    {
-      "title": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
-      "url": "https://cryptopotato.com/ethereum-price-prediction-will-eth-finally-break-above-1-6k-this-week/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-27T15:48:24+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T09:05:42.187721+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
-      "cross_check": 2
     }
   ]
 }
