@@ -1,12 +1,3 @@
-"""
-Топ-100 CoinMarketCap (без стейблкоинов и обёрток):
-5 зелёных шариков сверху (рост) + 5 красных снизу (падение).
-Внутри шарика: тикер, изменение за 24ч, цена.
-
-После генерации PNG конвертируется в JPEG и отправляется в стену группы ВК
-(только вложение, без текста).
-"""
-
 import io
 import logging
 import os
@@ -61,16 +52,36 @@ HEADERS = {
     "Accept": "application/json",
 }
 
-# Убираем только стейблкоины/фиат и обёртки/стейкинг.
+# Убираем стейблкоины/фиат и обёртки/стейкинг.
 # BTC и ETH остаются в общем Топ-100.
 EXCLUDE_SYMBOLS = {
     # стейблкоины и фиат
     "USDT", "USDC", "USDE", "DAI", "FDUSD", "TUSD", "USDS", "BUSD",
     "PYUSD", "GUSD", "FRAX", "USDP", "USTC", "EURC", "EUR", "GBP",
+    "USD1", "RLUSD", "USDG", "USDD", "USDF", "USDB", "AUSD", "XUSD",
+    "ZUSD", "HUSD", "LUSD", "SUSD", "CUSD", "DOLA", "GHO", "MIM",
+    "CRVUSD", "ALUSD", "USDY", "USYC", "EURS", "AUD", "JPY", "CHF",
     # обёртки / стейкинг / токенизированные активы
     "WBTC", "WETH", "STETH", "WSTETH", "WBETH", "CBBTC", "BTCB",
-    "RETH", "CBETH", "WBNB", "WSOL", "XAUT", "PAXG",
+    "RETH", "CBETH", "WBNB", "WSOL", "XAUT", "PAXG", "WAVAX", "WTRX",
 }
+
+STRICT_EXCLUDE_TAGS = {
+    "stablecoin",
+    "fiat-backed-stablecoin",
+    "asset-backed-stablecoin",
+    "algorithmic-stablecoin",
+    "crypto-backed-stablecoin",
+    "wrapped-tokens",
+    "liquid-staking-derivatives",
+    "bridged-tokens",
+    "tokenized-gold",
+    "tokenized-fiat",
+}
+
+STABLE_NAME_KEYWORDS = (
+    "STABLECOIN", "DOLLAR", "TETHER", "USDC", "USDT", "FIAT", "EURO",
+)
 
 
 # ---------- окружение ----------
@@ -109,6 +120,46 @@ def setup_logging() -> None:
     )
 
 
+# ---------- фильтрация ----------
+def is_excluded_coin(
+    item: dict,
+    sym: str,
+    name: str,
+    price: float,
+    change: float,
+) -> bool:
+    if sym in EXCLUDE_SYMBOLS:
+        return True
+
+    name_u = (name or "").upper()
+    tags = {str(t).strip().lower() for t in (item.get("tags") or [])}
+
+    # 1. Теги CMC
+    if tags & STRICT_EXCLUDE_TAGS:
+        # Защита от протоколов, у которых есть тег stablecoin,
+        # но сам токен не является стейблом (например экосистемные токены)
+        if "stablecoin" in tags and not (0.70 <= price <= 1.30 or "USD" in sym):
+            pass
+        else:
+            return True
+
+    # 2. Тикер или имя содержат USD / характерные слова
+    if "USD" in sym or "USD" in name_u:
+        return True
+    if any(k in name_u for k in STABLE_NAME_KEYWORDS):
+        return True
+
+    # 3. Фиатные тикеры
+    if sym in {"EUR", "GBP", "AUD", "JPY", "CHF", "CNY", "RUB"}:
+        return True
+
+    # 4. Эвристика: цена около $1 и почти нулевое изменение за 24ч
+    if 0.85 <= price <= 1.15 and abs(change) < 0.5:
+        return True
+
+    return False
+
+
 # ---------- данные ----------
 def fetch_top_coins(api_key: Optional[str] = None) -> list[dict]:
     api_key = api_key or os.getenv("CMC_API_KEY")
@@ -142,9 +193,12 @@ def fetch_top_coins(api_key: Optional[str] = None) -> list[dict]:
         raise RuntimeError(f"CMC недоступен после {REQUEST_RETRIES} попыток: {last_exc}")
 
     coins = []
+    excluded_syms = []
+
     for item in data:
         sym = (item.get("symbol") or "").upper()
-        if not sym or sym in EXCLUDE_SYMBOLS:
+        name = item.get("name") or sym
+        if not sym:
             continue
 
         quote = (item.get("quote") or {}).get("USD") or {}
@@ -153,12 +207,25 @@ def fetch_top_coins(api_key: Optional[str] = None) -> list[dict]:
         if price is None or change is None:
             continue
 
+        price = float(price)
+        change = float(change)
+
+        if is_excluded_coin(item, sym, name, price, change):
+            excluded_syms.append(sym)
+            continue
+
         coins.append({
             "symbol": sym,
-            "name": item.get("name") or sym,
-            "price": float(price),
-            "change": float(change),
+            "name": name,
+            "price": price,
+            "change": change,
         })
+
+    if excluded_syms:
+        logging.info(
+            "Исключено из Топ-%d (стейблы/обёртки): %s",
+            TOP_LIMIT, ", ".join(excluded_syms),
+        )
 
     if len(coins) < TOP_N * 2:
         raise RuntimeError(f"Слишком мало монет после фильтра: {len(coins)}")
@@ -189,6 +256,8 @@ def fmt_price(p: float) -> str:
 
 
 def fmt_pct(v: float) -> str:
+    if abs(v) < 0.05:
+        return "0.0%"
     return f"{v:+.1f}%"
 
 
@@ -243,7 +312,7 @@ def render_top_movers(
     y_top = 4.55
     y_bottom = 1.45
 
-    # Заголовок (увеличен)
+    # Заголовок
     ax.text(
         0.25, 6.10, "Топ-100 альткоинов: рост и падение за 24 часа",
         color=TEXT_COLOR, fontsize=24, fontweight="bold",
@@ -255,7 +324,7 @@ def render_top_movers(
         color=MUTED_COLOR, fontsize=11.5, ha="right", va="center",
     )
 
-    # Подписи рядов (увеличены)
+    # Подписи рядов
     ax.text(
         0.25, 5.66, "▲ ЛИДЕРЫ РОСТА",
         color=GREEN, fontsize=16, fontweight="bold",
