@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T08:06:03.546368+00:00",
-  "total_news": 106,
-  "avg_sentiment": 0.114,
+  "generated_at": "2026-12-28T09:07:08.566944+00:00",
+  "total_news": 91,
+  "avg_sentiment": 0.089,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 19,
-  "bearish_count": 15,
-  "neutral_count": 72,
+  "bullish_count": 18,
+  "bearish_count": 14,
+  "neutral_count": 59,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 13,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
@@ -22,10 +22,10 @@
     "Bitcoin.com": {
       "total": 7,
       "bull": 2,
-      "bear": 0
+      "bear": 1
     },
     "CryptoSlate": {
-      "total": 8,
+      "total": 7,
       "bull": 1,
       "bear": 2
     },
@@ -38,11 +38,6 @@
       "total": 6,
       "bull": 1,
       "bear": 1
-    },
-    "ForkLog": {
-      "total": 14,
-      "bull": 1,
-      "bear": 2
     }
   },
   "top_bullish": [
@@ -58,7 +53,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:00.664551+00:00",
+      "collected_at": "2026-12-28T09:05:41.759202+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "cross_check": 1
@@ -75,7 +70,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.147522+00:00",
+      "collected_at": "2026-12-28T09:05:42.010856+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
       "cross_check": 2
@@ -92,7 +87,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.303215+00:00",
+      "collected_at": "2026-12-28T09:05:42.187407+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
       "cross_check": 2
@@ -109,7 +104,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.147689+00:00",
+      "collected_at": "2026-12-28T09:05:42.011153+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "cross_check": 3
@@ -126,13 +121,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.212910+00:00",
+      "collected_at": "2026-12-28T09:05:42.081140+00:00",
       "effective_weight": 0.8,
       "title_original": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
       "cross_check": 3
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
+      "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-28T09:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T09:05:42.010749+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
+      "cross_check": 1
+    },
     {
       "title": "Why Venice AI Would Need $700 in Credit Sales to Burn One $35 Token",
       "url": "https://bitcoinist.com/vvv-price-venice-ai-token-buybacks/",
@@ -143,28 +155,11 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 0.8,
-      "freshness": 1.5,
+      "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-28T08:06:02.379245+00:00",
-      "effective_weight": 1.215,
+      "collected_at": "2026-12-28T09:05:42.312220+00:00",
+      "effective_weight": 0.81,
       "title_original": "Why Venice AI Would Need $700 in Credit Sales to Burn One $35 Token",
-      "cross_check": 1
-    },
-    {
-      "title": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
-      "url": "https://forklog.com/news/top-menedzher-coinbase-proveril-odnu-iz-starejshih-zatsepok-v-poiskah-satoshi-nakamoto",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-27T12:20:56+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:03.485142+00:00",
-      "effective_weight": 0.96,
-      "title_original": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
       "cross_check": 1
     },
     {
@@ -179,7 +174,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.212620+00:00",
+      "collected_at": "2026-12-28T09:05:42.080805+00:00",
       "effective_weight": 0.8,
       "title_original": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
       "cross_check": 1
@@ -196,7 +191,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.212756+00:00",
+      "collected_at": "2026-12-28T09:05:42.080964+00:00",
       "effective_weight": 0.8,
       "title_original": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
       "cross_check": 1
@@ -213,7 +208,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T08:06:02.303450+00:00",
+      "collected_at": "2026-12-28T09:05:42.187721+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
       "cross_check": 2
