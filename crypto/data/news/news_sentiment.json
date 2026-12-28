@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T10:05:47.877270+00:00",
-  "total_news": 104,
-  "avg_sentiment": 0.033,
+  "generated_at": "2026-12-28T11:06:09.379505+00:00",
+  "total_news": 103,
+  "avg_sentiment": 0.097,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 18,
-  "bearish_count": 16,
-  "neutral_count": 70,
+  "bullish_count": 19,
+  "bearish_count": 17,
+  "neutral_count": 67,
   "fake_count": 0,
-  "cross_confirmed": 12,
+  "cross_confirmed": 11,
   "by_source": {
     "Cointelegraph": {
       "total": 25,
       "bull": 5,
-      "bear": 6
+      "bear": 7
     },
     "Decrypt": {
       "total": 20,
@@ -26,17 +26,17 @@
     },
     "CryptoSlate": {
       "total": 7,
-      "bull": 0,
+      "bull": 1,
       "bear": 2
     },
     "CryptoPotato": {
       "total": 26,
-      "bull": 7,
+      "bull": 8,
       "bear": 3
     },
     "Bitcoinist": {
-      "total": 6,
-      "bull": 1,
+      "total": 5,
+      "bull": 0,
       "bear": 1
     },
     "ForkLog": {
@@ -46,6 +46,23 @@
     }
   },
   "top_bullish": [
+    {
+      "title": "21shares pulls the plug on leveraged Dogecoin, Sui and Hyperliquid ETFs",
+      "url": "https://cryptoslate.com/21shares-pulls-the-plug-on-leveraged-dogecoin-sui-and-hyperliquid-etfs/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-28T11:00:34+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T11:05:48.296589+00:00",
+      "effective_weight": 1.5,
+      "title_original": "21shares pulls the plug on leveraged Dogecoin, Sui and Hyperliquid ETFs",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.134838+00:00",
+      "collected_at": "2026-12-28T11:05:47.926506+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.457370+00:00",
+      "collected_at": "2026-12-28T11:05:48.216453+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
       "cross_check": 2
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.684906+00:00",
+      "collected_at": "2026-12-28T11:05:48.366212+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
       "cross_check": 2
@@ -109,30 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.457739+00:00",
+      "collected_at": "2026-12-28T11:05:48.216659+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "cross_check": 3
-    },
-    {
-      "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
-      "url": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-27T12:58:30+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.685336+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
-      "cross_check": 4
     }
   ],
   "top_bearish": [
+    {
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-28T10:02:14+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.5,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T11:05:47.926077+00:00",
+      "effective_weight": 1.3,
+      "title_original": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
       "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
@@ -145,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.457234+00:00",
+      "collected_at": "2026-12-28T11:05:48.216382+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
       "cross_check": 1
@@ -162,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:47.798578+00:00",
+      "collected_at": "2026-12-28T11:06:09.305270+00:00",
       "effective_weight": 0.96,
       "title_original": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
       "cross_check": 1
@@ -179,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.1,
-      "collected_at": "2026-12-28T10:05:46.864024+00:00",
+      "collected_at": "2026-12-28T11:05:48.437130+00:00",
       "effective_weight": 0.81,
       "title_original": "Why Venice AI Would Need $700 in Credit Sales to Burn One $35 Token",
       "cross_check": 1
@@ -196,26 +213,9 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.580294+00:00",
+      "collected_at": "2026-12-28T11:05:48.296733+00:00",
       "effective_weight": 0.8,
       "title_original": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
-      "cross_check": 1
-    },
-    {
-      "title": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
-      "url": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-27T17:51:14+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T10:05:46.580490+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
       "cross_check": 1
     }
   ]
