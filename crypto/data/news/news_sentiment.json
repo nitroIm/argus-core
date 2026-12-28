@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-28T16:05:42.289142+00:00",
-  "total_news": 105,
-  "avg_sentiment": 0.172,
+  "generated_at": "2026-12-28T17:05:38.908662+00:00",
+  "total_news": 107,
+  "avg_sentiment": 0.223,
   "mood": "🟢 БЫЧЬЕ",
-  "bullish_count": 20,
-  "bearish_count": 14,
-  "neutral_count": 71,
+  "bullish_count": 21,
+  "bearish_count": 13,
+  "neutral_count": 73,
   "fake_count": 0,
-  "cross_confirmed": 14,
+  "cross_confirmed": 15,
   "by_source": {
     "Cointelegraph": {
       "total": 26,
       "bull": 5,
-      "bear": 5
+      "bear": 4
     },
     "Decrypt": {
       "total": 19,
@@ -20,12 +20,12 @@
       "bear": 1
     },
     "Bitcoin.com": {
-      "total": 7,
-      "bull": 3,
+      "total": 8,
+      "bull": 4,
       "bear": 1
     },
     "CryptoSlate": {
-      "total": 8,
+      "total": 9,
       "bull": 1,
       "bear": 1
     },
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Satoshi Suspect and Bitcoin’s First Public Critic Warned Against NIST Curves 13 Years Ago",
+      "url": "https://news.bitcoin.com/featured/satoshi-suspect-and-bitcoins-first-public-critic-warned-against-nist-curves-13-years-ago/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-28T17:05:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T17:05:37.975965+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Satoshi Suspect and Bitcoin’s First Public Critic Warned Against NIST Curves 13 Years Ago",
+      "cross_check": 1
+    },
+    {
       "title": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks",
       "url": "https://news.bitcoin.com/crypto-news/surprise-of-the-year-5-bitcoin-crypto-biggest-shocks-2026/",
       "source": "Bitcoin.com",
@@ -58,27 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.332556+00:00",
+      "collected_at": "2026-12-28T17:05:37.976033+00:00",
       "effective_weight": 1.0,
       "title_original": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks",
       "cross_check": 7
-    },
-    {
-      "title": "21shares pulls the plug on leveraged Dogecoin, Sui and Hyperliquid ETFs",
-      "url": "https://cryptoslate.com/21shares-pulls-the-plug-on-leveraged-dogecoin-sui-and-hyperliquid-etfs/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-28T11:00:34+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.474801+00:00",
-      "effective_weight": 1.0,
-      "title_original": "21shares pulls the plug on leveraged Dogecoin, Sui and Hyperliquid ETFs",
-      "cross_check": 1
     },
     {
       "title": "Bitcoin Eyes a 20% Rally, but Bulls Must Break This Level First",
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.667075+00:00",
+      "collected_at": "2026-12-28T17:05:38.271837+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Eyes a 20% Rally, but Bulls Must Break This Level First",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.332698+00:00",
+      "collected_at": "2026-12-28T17:05:37.976219+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
       "cross_check": 3
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.332846+00:00",
+      "collected_at": "2026-12-28T17:05:37.976448+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "cross_check": 2
@@ -145,7 +145,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.063371+00:00",
+      "collected_at": "2026-12-28T17:05:37.786322+00:00",
       "effective_weight": 1.04,
       "title_original": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.667160+00:00",
+      "collected_at": "2026-12-28T17:05:38.271913+00:00",
       "effective_weight": 1.0,
       "title_original": "BTC Shows Resilience Despite US Strikes on Cuba, XRP Loses Important Support: Market Watch",
       "cross_check": 1
@@ -179,10 +179,10 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.332648+00:00",
+      "collected_at": "2026-12-28T17:05:37.976153+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
-      "cross_check": 1
+      "cross_check": 2
     },
     {
       "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
@@ -196,7 +196,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.474903+00:00",
+      "collected_at": "2026-12-28T17:05:38.154471+00:00",
       "effective_weight": 0.8,
       "title_original": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 1.5,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T16:05:41.063882+00:00",
+      "collected_at": "2026-12-28T17:05:37.786774+00:00",
       "effective_weight": 0.65,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 2
