@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-28T06:07:09.967835+00:00",
-  "total_news": 89,
-  "avg_sentiment": 0.129,
+  "generated_at": "2026-12-28T07:06:15.975900+00:00",
+  "total_news": 104,
+  "avg_sentiment": 0.142,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
-  "bullish_count": 17,
-  "bearish_count": 13,
-  "neutral_count": 59,
+  "bullish_count": 19,
+  "bearish_count": 14,
+  "neutral_count": 71,
   "fake_count": 0,
   "cross_confirmed": 11,
   "by_source": {
     "Cointelegraph": {
-      "total": 24,
+      "total": 25,
       "bull": 5,
       "bear": 6
     },
@@ -21,8 +21,8 @@
     },
     "Bitcoin.com": {
       "total": 7,
-      "bull": 1,
-      "bear": 1
+      "bull": 2,
+      "bear": 0
     },
     "CryptoSlate": {
       "total": 8,
@@ -30,17 +30,56 @@
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 25,
+      "total": 26,
       "bull": 7,
-      "bear": 2
+      "bear": 3
     },
     "Bitcoinist": {
       "total": 5,
       "bull": 1,
-      "bear": 1
+      "bear": 0
+    },
+    "ForkLog": {
+      "total": 13,
+      "bull": 1,
+      "bear": 2
     }
   },
   "top_bullish": [
+    {
+      "title": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
+      "url": "https://news.bitcoin.com/featured/bitcoins-biggest-corporate-holders-2026-who-bought-sold-held-on/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-28T07:00:00+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T07:05:54.610450+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
+      "cross_check": 2
+    },
+    {
+      "title": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
+      "url": "https://cryptopotato.com/bitcoin-tanks-to-48k-as-mt-gox-moves-btc-again-and-us-cuba-tensions-escalate/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-28T06:59:13+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T07:05:54.782049+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin Tanks to $48K as Mt. Gox Moves BTC Again and US-Cuba Tensions Escalate",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -53,10 +92,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.230622+00:00",
+      "collected_at": "2026-12-28T07:05:54.395608+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "cross_check": 2
+      "cross_check": 1
     },
     {
       "title": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
@@ -70,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.436428+00:00",
+      "collected_at": "2026-12-28T07:05:54.610596+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
       "cross_check": 3
@@ -87,47 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.490811+00:00",
+      "collected_at": "2026-12-28T07:05:54.677632+00:00",
       "effective_weight": 0.8,
       "title_original": "Why Grayscale’s Bitcoin ETFs showed premiums above 2% on Christmas Eve",
       "cross_check": 3
-    },
-    {
-      "title": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
-      "url": "https://cryptopotato.com/bitcoin-and-ethereum-etfs-turn-green-on-christmas-week-but-theres-a-catch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-27T12:58:30+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.578861+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Bitcoin and Ethereum ETFs Turn Green on Christmas Week, but There’s a Catch",
-      "cross_check": 5
-    },
-    {
-      "title": "Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch",
-      "url": "https://cryptopotato.com/viral-altcoin-explodes-by-13-as-bitcoin-btc-eyes-50k-again-weekend-watch/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-27T08:51:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.579127+00:00",
-      "effective_weight": 0.8,
-      "title_original": "Viral Altcoin Explodes by 13% as Bitcoin (BTC) Eyes $50K Again: Weekend Watch",
-      "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
+      "url": "https://forklog.com/news/top-menedzher-coinbase-proveril-odnu-iz-starejshih-zatsepok-v-poiskah-satoshi-nakamoto",
+      "source": "ForkLog",
+      "source_weight": 1.2,
+      "lang": "ru",
+      "pub_date": "2026-12-27T12:20:56+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-28T07:06:15.932489+00:00",
+      "effective_weight": 0.96,
+      "title_original": "Топ-менеджер Coinbase проверил одну из старейших зацепок в поисках Сатоши Накамото",
+      "cross_check": 1
+    },
     {
       "title": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
       "url": "https://cryptoslate.com/how-did-stablecoin-transfers-hit-88-5-trillion-in-11-months-as-supply-shrank/",
@@ -140,7 +162,7 @@
       "bear_weight": 2.7,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.490334+00:00",
+      "collected_at": "2026-12-28T07:05:54.677370+00:00",
       "effective_weight": 0.8,
       "title_original": "How did stablecoin transfers hit $88.5 trillion in 11 months as supply shrank?",
       "cross_check": 1
@@ -157,7 +179,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.490540+00:00",
+      "collected_at": "2026-12-28T07:05:54.677490+00:00",
       "effective_weight": 0.8,
       "title_original": "Why $50,625 mattered more than $50,000 for Bitcoin shorts on Sunday",
       "cross_check": 1
@@ -174,7 +196,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.578719+00:00",
+      "collected_at": "2026-12-28T07:05:54.782382+00:00",
       "effective_weight": 0.8,
       "title_original": "Ethereum Price Prediction: Will ETH Finally Break Above $1.6K This Week?",
       "cross_check": 2
@@ -191,27 +213,10 @@
       "bear_weight": 1.5,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.231042+00:00",
+      "collected_at": "2026-12-28T07:05:54.395860+00:00",
       "effective_weight": 0.65,
       "title_original": "Coinbase confirms exploit on Christmas, says user funds safe",
       "cross_check": 2
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-24T17:31:54+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.5,
-      "freshness": 0.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-28T06:05:43.231297+00:00",
-      "effective_weight": 0.65,
-      "title_original": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "cross_check": 1
     }
   ]
 }
