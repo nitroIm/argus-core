@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T02:05:49.941962+00:00",
+  "generated_at": "2026-12-29T03:05:53.702994+00:00",
   "total_news": 107,
-  "avg_sentiment": -0.043,
+  "avg_sentiment": -0.032,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 19,
   "bearish_count": 19,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.599927+00:00",
+      "collected_at": "2026-12-29T03:05:52.303022+00:00",
       "effective_weight": 1.3,
       "title_original": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.872150+00:00",
+      "collected_at": "2026-12-29T03:05:52.574058+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
       "cross_check": 3
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.767808+00:00",
+      "collected_at": "2026-12-29T03:05:52.495240+00:00",
       "effective_weight": 0.8,
       "title_original": "Satoshi Suspect and Bitcoin’s First Public Critic Warned Against NIST Curves 13 Years Ago",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.767883+00:00",
+      "collected_at": "2026-12-29T03:05:52.495316+00:00",
       "effective_weight": 0.8,
       "title_original": "Surprise of the Year 2026: 5 of Bitcoin and Crypto’s Biggest Shocks",
       "cross_check": 7
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.768121+00:00",
+      "collected_at": "2026-12-29T03:05:52.495554+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s Biggest Corporate Holders in 2026: Who Bought, Who Sold and Who Held On",
       "cross_check": 3
@@ -145,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.600297+00:00",
+      "collected_at": "2026-12-29T03:05:52.303393+00:00",
       "effective_weight": 1.04,
       "title_original": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
       "cross_check": 2
@@ -162,7 +162,7 @@
       "bear_weight": 4.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.600817+00:00",
+      "collected_at": "2026-12-29T03:05:52.303937+00:00",
       "effective_weight": 1.04,
       "title_original": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
       "cross_check": 1
@@ -179,26 +179,9 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.871936+00:00",
+      "collected_at": "2026-12-29T03:05:52.573827+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin rallies 6% as active addresses hit their lowest level since 2020",
-      "cross_check": 1
-    },
-    {
-      "title": "Coinbase closes third Solana transfer alert since Christmas Day",
-      "url": "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-28T21:00:50+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:48.872212+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Coinbase closes third Solana transfer alert since Christmas Day",
       "cross_check": 1
     },
     {
@@ -213,10 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T02:05:49.019139+00:00",
+      "collected_at": "2026-12-29T03:05:52.698951+00:00",
       "effective_weight": 1.0,
       "title_original": "AI Cyberattacks Spread Across Asia as Banks, Payment Firms, and Crypto Platforms Face Security Breaches",
       "cross_check": 1
+    },
+    {
+      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "url": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-28T17:50:47+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 2.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-29T03:05:52.343424+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+      "cross_check": 3
     }
   ]
 }
