@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T19:05:48.621458+00:00",
-  "total_news": 101,
-  "avg_sentiment": -0.173,
+  "generated_at": "2026-12-29T20:05:52.519037+00:00",
+  "total_news": 102,
+  "avg_sentiment": -0.174,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 16,
-  "bearish_count": 23,
-  "neutral_count": 62,
+  "bullish_count": 15,
+  "bearish_count": 22,
+  "neutral_count": 65,
   "fake_count": 0,
   "cross_confirmed": 16,
   "by_source": {
@@ -16,7 +16,7 @@
     },
     "Decrypt": {
       "total": 15,
-      "bull": 1,
+      "bull": 0,
       "bear": 2
     },
     "Bitcoin.com": {
@@ -35,9 +35,9 @@
       "bear": 9
     },
     "Bitcoinist": {
-      "total": 5,
+      "total": 6,
       "bull": 1,
-      "bear": 1
+      "bear": 0
     },
     "ForkLog": {
       "total": 11,
@@ -56,10 +56,10 @@
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.198598+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-29T20:05:50.889923+00:00",
+      "effective_weight": 1.04,
       "title_original": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
       "cross_check": 1
     },
@@ -75,27 +75,10 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.199209+00:00",
+      "collected_at": "2026-12-29T20:05:50.890514+00:00",
       "effective_weight": 1.04,
       "title_original": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "cross_check": 1
-    },
-    {
-      "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-      "url": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-29T14:00:03+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.700355+00:00",
-      "effective_weight": 1.0,
-      "title_original": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
-      "cross_check": 2
     },
     {
       "title": "Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027",
@@ -109,10 +92,27 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.845101+00:00",
+      "collected_at": "2026-12-29T20:05:51.649707+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027",
       "cross_check": 3
+    },
+    {
+      "title": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+      "url": "https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-29T14:00:03+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-29T20:05:51.470647+00:00",
+      "effective_weight": 0.8,
+      "title_original": "How a one-cent move in BlackRock’s Bitcoin ETF could cost JPMorgan investors $300",
+      "cross_check": 2
     },
     {
       "title": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.845341+00:00",
+      "collected_at": "2026-12-29T20:05:51.649957+00:00",
       "effective_weight": 0.8,
       "title_original": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
       "cross_check": 1
@@ -145,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.198379+00:00",
+      "collected_at": "2026-12-29T20:05:50.889692+00:00",
       "effective_weight": 1.3,
       "title_original": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "cross_check": 1
@@ -162,27 +162,10 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.199154+00:00",
+      "collected_at": "2026-12-29T20:05:50.890459+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase hacker began prepping 19 months before attack: BitOK",
       "cross_check": 1
-    },
-    {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-28T19:17:10+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.199428+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "cross_check": 2
     },
     {
       "title": "Bitcoin bears could predict the selloff correctly and still lose money",
@@ -196,7 +179,7 @@
       "bear_weight": 5.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.700279+00:00",
+      "collected_at": "2026-12-29T20:05:51.470572+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin bears could predict the selloff correctly and still lose money",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-29T19:05:47.844815+00:00",
+      "collected_at": "2026-12-29T20:05:51.649543+00:00",
       "effective_weight": 1.0,
       "title_original": "Ethereum Price Analysis: ETH Active Addresses Just Hit a 2026 Low – Is the Rebound at Risk?",
+      "cross_check": 1
+    },
+    {
+      "title": "Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming?",
+      "url": "https://cryptopotato.com/ripple-price-analysis-can-xrp-hold-its-rising-trendline-or-is-another-leg-lower-coming/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-29T16:57:46+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 1.0,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-29T20:05:51.649610+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Ripple Price Analysis: Can XRP Hold Its Rising Trendline or Is Another Leg Lower Coming?",
       "cross_check": 1
     }
   ]
