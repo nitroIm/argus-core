@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T19:05:46.818856+00:00",
+  "generated_at": "2026-12-30T20:05:47.711914+00:00",
   "total_news": 95,
-  "avg_sentiment": -0.311,
+  "avg_sentiment": -0.307,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 14,
   "bearish_count": 30,
@@ -12,7 +12,7 @@
     "Cointelegraph": {
       "total": 26,
       "bull": 3,
-      "bear": 7
+      "bear": 6
     },
     "Decrypt": {
       "total": 15,
@@ -37,7 +37,7 @@
     "Bitcoinist": {
       "total": 6,
       "bull": 0,
-      "bear": 2
+      "bear": 3
     },
     "ForkLog": {
       "total": 9,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.480039+00:00",
+      "collected_at": "2026-12-30T20:05:45.959105+00:00",
       "effective_weight": 1.1,
       "title_original": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "cross_check": 2
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.367856+00:00",
+      "collected_at": "2026-12-30T20:05:45.850021+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.368036+00:00",
+      "collected_at": "2026-12-30T20:05:45.850167+00:00",
       "effective_weight": 1.04,
       "title_original": "21Shares to shutter 9 US crypto ETFs in January",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.860644+00:00",
+      "collected_at": "2026-12-30T20:05:46.307528+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:46.766980+00:00",
+      "collected_at": "2026-12-30T20:05:47.675867+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
       "cross_check": 2
@@ -134,24 +134,24 @@
   ],
   "top_bearish": [
     {
-      "title": "Bitcoin Price Analysis: Panic Selling Has Dried Up, So Why Can’t BTC Break $50K?",
-      "url": "https://cryptopotato.com/bitcoin-price-analysis-panic-selling-has-dried-up-so-why-cant-btc-break-50k/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
+      "title": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget",
+      "url": "https://bitcoinist.com/cardano-price-prediction-2027-ada-budget/",
+      "source": "Bitcoinist",
+      "source_weight": 0.9,
       "lang": "en",
-      "pub_date": "2026-12-30T18:26:35+00:00",
+      "pub_date": "2026-12-30T19:29:29+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 1.5,
+      "bear_weight": 1.0,
       "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:46.028537+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Bitcoin Price Analysis: Panic Selling Has Dried Up, So Why Can’t BTC Break $50K?",
+      "fake_score": 0.1,
+      "collected_at": "2026-12-30T20:05:47.096505+00:00",
+      "effective_weight": 1.215,
+      "title_original": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget",
       "cross_check": 1
     },
     {
-      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
       "source": "Decrypt",
       "source_weight": 1.1,
@@ -162,9 +162,9 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.480101+00:00",
+      "collected_at": "2026-12-30T20:05:45.959172+00:00",
       "effective_weight": 1.1,
-      "title_original": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+      "title_original": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "cross_check": 4
     },
     {
@@ -179,7 +179,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.367905+00:00",
+      "collected_at": "2026-12-30T20:05:45.850057+00:00",
       "effective_weight": 1.04,
       "title_original": "Bittensor stops producing blocks amid suspected crypto exploit",
       "cross_check": 2
@@ -196,7 +196,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.367994+00:00",
+      "collected_at": "2026-12-30T20:05:45.850127+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "cross_check": 2
@@ -213,7 +213,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T19:05:45.368084+00:00",
+      "collected_at": "2026-12-30T20:05:45.850202+00:00",
       "effective_weight": 1.04,
       "title_original": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "cross_check": 1
