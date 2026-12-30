@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T15:05:40.961837+00:00",
+  "generated_at": "2026-12-30T16:05:45.831740+00:00",
   "total_news": 100,
-  "avg_sentiment": -0.374,
+  "avg_sentiment": -0.31,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 13,
-  "bearish_count": 31,
-  "neutral_count": 56,
+  "bearish_count": 30,
+  "neutral_count": 57,
   "fake_count": 0,
   "cross_confirmed": 14,
   "by_source": {
     "Cointelegraph": {
       "total": 27,
-      "bull": 4,
+      "bull": 3,
       "bear": 7
     },
     "Decrypt": {
@@ -26,8 +26,8 @@
     },
     "CryptoSlate": {
       "total": 8,
-      "bull": 0,
-      "bear": 4
+      "bull": 1,
+      "bear": 3
     },
     "CryptoPotato": {
       "total": 22,
@@ -47,6 +47,23 @@
   },
   "top_bullish": [
     {
+      "title": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
+      "url": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-30T16:00:51+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.5,
+      "bear_weight": 0.0,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-30T16:05:44.868569+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s 30-minute rally beat every two-hour net move after Fed minutes this year",
+      "cross_check": 1
+    },
+    {
       "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -58,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:39.553199+00:00",
+      "collected_at": "2026-12-30T16:05:44.473200+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "cross_check": 1
@@ -75,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:39.659680+00:00",
+      "collected_at": "2026-12-30T16:05:44.540107+00:00",
       "effective_weight": 1.1,
       "title_original": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
       "cross_check": 8
@@ -92,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:39.553344+00:00",
+      "collected_at": "2026-12-30T16:05:44.473404+00:00",
       "effective_weight": 1.04,
       "title_original": "21Shares to shutter 9 US crypto ETFs in January",
       "cross_check": 1
@@ -109,47 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:40.189218+00:00",
+      "collected_at": "2026-12-30T16:05:44.977134+00:00",
       "effective_weight": 1.0,
       "title_original": "6 Altcoins Post Double-Digit Gains as Bitcoin (BTC) Eyes $49K Again: Market Watch",
       "cross_check": 2
-    },
-    {
-      "title": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
-      "url": "https://forklog.com/21shares-reshila-zakryt-etf-na-ethereum-solana-i-dogecoin-v-ssha",
-      "source": "ForkLog",
-      "source_weight": 1.2,
-      "lang": "ru",
-      "pub_date": "2026-12-30T05:56:07+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.2,
-      "bear_weight": 0.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:40.921512+00:00",
-      "effective_weight": 0.96,
-      "title_original": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
-      "cross_check": 1
     }
   ],
   "top_bearish": [
-    {
-      "title": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina",
-      "url": "https://cryptoslate.com/kraken-struggles-to-restore-bank-transfers-across-brazil-mexico-and-argentina/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-30T15:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:40.000683+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Kraken struggles to restore bank transfers across Brazil, Mexico and Argentina",
-      "cross_check": 1
-    },
     {
       "title": "Bittensor stops producing blocks amid suspected crypto exploit",
       "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -160,29 +143,12 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 1.5,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:39.553233+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-30T16:05:44.473256+00:00",
+      "effective_weight": 1.04,
       "title_original": "Bittensor stops producing blocks amid suspected crypto exploit",
       "cross_check": 2
-    },
-    {
-      "title": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
-      "url": "https://bitcoinist.com/quant-qnt-2027-bank-payments/",
-      "source": "Bitcoinist",
-      "source_weight": 0.9,
-      "lang": "en",
-      "pub_date": "2026-12-30T14:45:33+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.5,
-      "fake_score": 0.1,
-      "collected_at": "2026-12-30T15:05:40.367120+00:00",
-      "effective_weight": 1.215,
-      "title_original": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
-      "cross_check": 1
     },
     {
       "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
@@ -196,7 +162,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:39.553311+00:00",
+      "collected_at": "2026-12-30T16:05:44.473351+00:00",
       "effective_weight": 1.04,
       "title_original": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "cross_check": 1
@@ -213,10 +179,44 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T15:05:39.553378+00:00",
+      "collected_at": "2026-12-30T16:05:44.473451+00:00",
       "effective_weight": 1.04,
       "title_original": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "cross_check": 1
+    },
+    {
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-29T22:09:54+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-30T16:05:44.473507+00:00",
+      "effective_weight": 1.04,
+      "title_original": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "cross_check": 1
+    },
+    {
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2026-12-29T21:59:45+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-30T16:05:44.473557+00:00",
+      "effective_weight": 1.04,
+      "title_original": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "cross_check": 2
     }
   ]
 }
