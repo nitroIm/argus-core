@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T08:05:39.645345+00:00",
+  "generated_at": "2026-12-30T09:05:49.437312+00:00",
   "total_news": 100,
-  "avg_sentiment": -0.214,
+  "avg_sentiment": -0.216,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 15,
-  "bearish_count": 28,
-  "neutral_count": 57,
+  "bearish_count": 27,
+  "neutral_count": 58,
   "fake_count": 0,
-  "cross_confirmed": 13,
+  "cross_confirmed": 10,
   "by_source": {
     "Cointelegraph": {
       "total": 28,
@@ -22,7 +22,7 @@
     "Bitcoin.com": {
       "total": 9,
       "bull": 2,
-      "bear": 3
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 6,
@@ -30,12 +30,12 @@
       "bear": 1
     },
     "CryptoPotato": {
-      "total": 23,
+      "total": 22,
       "bull": 6,
       "bear": 9
     },
     "Bitcoinist": {
-      "total": 6,
+      "total": 7,
       "bull": 0,
       "bear": 1
     },
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:39.606319+00:00",
+      "collected_at": "2026-12-30T09:05:49.363294+00:00",
       "effective_weight": 1.2,
       "title_original": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386319+00:00",
+      "collected_at": "2026-12-30T09:05:48.468545+00:00",
       "effective_weight": 1.04,
       "title_original": "21Shares to shutter 9 US crypto ETFs in January",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386697+00:00",
+      "collected_at": "2026-12-30T09:05:48.469284+00:00",
       "effective_weight": 1.04,
       "title_original": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
       "cross_check": 1
@@ -109,27 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.679548+00:00",
+      "collected_at": "2026-12-30T09:05:48.667351+00:00",
       "effective_weight": 1.0,
       "title_original": "Altcoin ETFs in 2026: How Zcash and Hyperliquid Emerged as Wall Street Winners",
       "cross_check": 3
     },
     {
-      "title": "Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump",
-      "url": "https://news.bitcoin.com/featured/solana-etfs-2026-1-91-billion-peak-year-end-slump/",
-      "source": "Bitcoin.com",
+      "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
+      "url": "https://cryptopotato.com/changer-stablecoin-wallet-launches-industry-first-wallet-score-for-all-users-after-1-5m-global-installations/",
+      "source": "CryptoPotato",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-30T03:00:00+00:00",
+      "pub_date": "2026-12-30T06:39:14+00:00",
       "sentiment": 1.0,
-      "bull_weight": 1.2,
+      "bull_weight": 1.0,
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.679605+00:00",
+      "collected_at": "2026-12-30T09:05:48.829601+00:00",
       "effective_weight": 1.0,
-      "title_original": "Solana ETFs in 2026: From $1.91 Billion Peak to Year-End Slump",
-      "cross_check": 3
+      "title_original": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
+      "cross_check": 1
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 3.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386281+00:00",
+      "collected_at": "2026-12-30T09:05:48.468472+00:00",
       "effective_weight": 1.3,
       "title_original": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386355+00:00",
+      "collected_at": "2026-12-30T09:05:48.468615+00:00",
       "effective_weight": 1.04,
       "title_original": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "cross_check": 1
@@ -179,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386397+00:00",
+      "collected_at": "2026-12-30T09:05:48.468691+00:00",
       "effective_weight": 1.04,
       "title_original": "Polygon’s $1T stablecoin year follows shift toward payments",
       "cross_check": 1
@@ -196,7 +196,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386434+00:00",
+      "collected_at": "2026-12-30T09:05:48.468790+00:00",
       "effective_weight": 1.04,
       "title_original": "Solana lender Save to shut down after exploit, citing AI security risks",
       "cross_check": 1
@@ -213,7 +213,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-30T08:05:38.386582+00:00",
+      "collected_at": "2026-12-30T09:05:48.469078+00:00",
       "effective_weight": 1.04,
       "title_original": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
       "cross_check": 1
