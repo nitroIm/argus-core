@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T09:05:43.211504+00:00",
+  "generated_at": "2026-12-31T10:05:42.624896+00:00",
   "total_news": 87,
-  "avg_sentiment": -0.147,
+  "avg_sentiment": -0.127,
   "mood": "🟡 НЕЙТРАЛЬНОЕ",
   "bullish_count": 16,
   "bearish_count": 27,
@@ -47,20 +47,20 @@
   },
   "top_bullish": [
     {
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
+      "title": "BTC Hits 4-Week High as Quantum FUD Fades, ZEC Explodes Past $1K: Market Watch",
+      "url": "https://cryptopotato.com/btc-hits-4-week-high-as-quantum-fud-fades-zec-explodes-past-1k-market-watch/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-31T08:38:29+00:00",
-      "sentiment": 0.655,
-      "bull_weight": 4.8,
-      "bear_weight": 1.0,
+      "pub_date": "2026-12-31T09:30:31+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.0,
+      "bear_weight": 0.0,
       "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.346217+00:00",
-      "effective_weight": 1.95,
-      "title_original": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "fake_score": 0.2,
+      "collected_at": "2026-12-31T10:05:42.061815+00:00",
+      "effective_weight": 1.2,
+      "title_original": "BTC Hits 4-Week High as Quantum FUD Fades, ZEC Explodes Past $1K: Market Watch",
       "cross_check": 1
     },
     {
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.346431+00:00",
+      "collected_at": "2026-12-31T10:05:40.941374+00:00",
       "effective_weight": 1.04,
       "title_original": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.346873+00:00",
+      "collected_at": "2026-12-31T10:05:40.941758+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.382400+00:00",
+      "collected_at": "2026-12-31T10:05:41.017104+00:00",
       "effective_weight": 0.88,
       "title_original": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "cross_check": 2
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.382609+00:00",
+      "collected_at": "2026-12-31T10:05:41.017212+00:00",
       "effective_weight": 0.88,
       "title_original": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
       "cross_check": 7
@@ -145,27 +145,10 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.346331+00:00",
+      "collected_at": "2026-12-31T10:05:40.941290+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "cross_check": 2
-    },
-    {
-      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-30T10:01:06+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.346917+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Bittensor stops producing blocks amid suspected crypto exploit",
-      "cross_check": 1
     },
     {
       "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
@@ -179,7 +162,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.382508+00:00",
+      "collected_at": "2026-12-31T10:05:41.017162+00:00",
       "effective_weight": 0.88,
       "title_original": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "cross_check": 3
@@ -196,7 +179,7 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.493203+00:00",
+      "collected_at": "2026-12-31T10:05:41.331893+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Survives ‘Going to Zero’ Fears as Strategist Calls the Bottom",
       "cross_check": 1
@@ -213,9 +196,26 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T09:05:42.562393+00:00",
+      "collected_at": "2026-12-31T10:05:41.403648+00:00",
       "effective_weight": 0.8,
       "title_original": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+      "cross_check": 1
+    },
+    {
+      "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
+      "url": "https://cryptoslate.com/cardanos-mithril-budget-drops-tools-that-could-turn-an-hour-of-operator-setup-into-five-minutes/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-31T00:30:58+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-31T10:05:41.403752+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
       "cross_check": 1
     }
   ]
