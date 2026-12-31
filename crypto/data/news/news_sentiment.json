@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T22:05:50.670861+00:00",
+  "generated_at": "2026-12-31T23:05:39.000804+00:00",
   "total_news": 88,
-  "avg_sentiment": -0.159,
+  "avg_sentiment": -0.182,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 18,
   "bearish_count": 27,
@@ -22,17 +22,17 @@
     "Bitcoin.com": {
       "total": 7,
       "bull": 1,
-      "bear": 2
+      "bear": 3
     },
     "CryptoSlate": {
-      "total": 9,
+      "total": 10,
       "bull": 5,
       "bear": 2
     },
     "CryptoPotato": {
-      "total": 21,
+      "total": 20,
       "bull": 6,
-      "bear": 8
+      "bear": 7
     },
     "Bitcoinist": {
       "total": 5,
@@ -58,10 +58,10 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.701889+00:00",
+      "collected_at": "2026-12-31T23:05:38.078781+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
-      "cross_check": 1
+      "cross_check": 2
     },
     {
       "title": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.702096+00:00",
+      "collected_at": "2026-12-31T23:05:38.078959+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.702200+00:00",
+      "collected_at": "2026-12-31T23:05:38.079038+00:00",
       "effective_weight": 1.0,
       "title_original": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
       "cross_check": 1
@@ -109,30 +109,47 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.702288+00:00",
+      "collected_at": "2026-12-31T23:05:38.079109+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin gave up two-thirds of its rally after developers revised their quantum plan",
       "cross_check": 1
     },
     {
-      "title": "$68,600, $93,000, $100K: The Bitcoin Price Levels Bulls Need to Watch",
-      "url": "https://cryptopotato.com/68600-93000-100k-the-bitcoin-price-levels-bulls-need-to-watch/",
-      "source": "CryptoPotato",
+      "title": "Why faster internet cut the payoff from an Ethereum home node upgrade",
+      "url": "https://cryptoslate.com/why-faster-internet-cut-the-payoff-from-an-ethereum-home-node-upgrade/",
+      "source": "CryptoSlate",
       "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-31T16:43:17+00:00",
+      "pub_date": "2026-12-31T14:45:42+00:00",
       "sentiment": 1.0,
       "bull_weight": 1.2,
       "bear_weight": 0.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.806337+00:00",
-      "effective_weight": 1.0,
-      "title_original": "$68,600, $93,000, $100K: The Bitcoin Price Levels Bulls Need to Watch",
+      "collected_at": "2026-12-31T23:05:38.079324+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Why faster internet cut the payoff from an Ethereum home node upgrade",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Ripple’s Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin",
+      "url": "https://news.bitcoin.com/featured/ripples-big-year-bank-charter-robinhood-deal-3b-stablecoin/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-31T23:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-31T23:05:38.012017+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Ripple’s Big Year: Bank Charter, Robinhood Deal and a $3B Stablecoin",
+      "cross_check": 2
+    },
     {
       "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.326547+00:00",
+      "collected_at": "2026-12-31T23:05:37.645346+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "cross_check": 2
@@ -160,10 +177,10 @@
       "sentiment": -1.0,
       "bull_weight": 0.0,
       "bear_weight": 3.0,
-      "freshness": 1.0,
+      "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.326606+00:00",
-      "effective_weight": 1.3,
+      "collected_at": "2026-12-31T23:05:37.645423+00:00",
+      "effective_weight": 1.04,
       "title_original": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
       "cross_check": 1
     },
@@ -179,7 +196,7 @@
       "bear_weight": 2.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.326764+00:00",
+      "collected_at": "2026-12-31T23:05:37.645619+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
       "cross_check": 1
@@ -196,27 +213,10 @@
       "bear_weight": 1.2,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.326869+00:00",
+      "collected_at": "2026-12-31T23:05:37.645759+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "cross_check": 2
-    },
-    {
-      "title": "Bitmine in 2026: 6.1M ETH, a $6.3 Billion Loss and a Staking Pivot",
-      "url": "https://news.bitcoin.com/featured/bitmine-2026-6-1m-eth-6-31b-loss-staking-pivot/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-31T19:00:00+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-31T22:05:49.613885+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitmine in 2026: 6.1M ETH, a $6.3 Billion Loss and a Staking Pivot",
-      "cross_check": 1
     }
   ]
 }
