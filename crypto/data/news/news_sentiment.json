@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T03:05:42.328923+00:00",
+  "generated_at": "2026-12-31T04:05:41.322893+00:00",
   "total_news": 92,
-  "avg_sentiment": -0.186,
+  "avg_sentiment": -0.166,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 17,
   "bearish_count": 30,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.244390+00:00",
+      "collected_at": "2026-12-31T04:05:39.780065+00:00",
       "effective_weight": 1.04,
       "title_original": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.244748+00:00",
+      "collected_at": "2026-12-31T04:05:39.780379+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.612560+00:00",
+      "collected_at": "2026-12-31T04:05:40.229762+00:00",
       "effective_weight": 1.0,
       "title_original": "Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:42.294505+00:00",
+      "collected_at": "2026-12-31T04:05:41.289370+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
       "cross_check": 2
@@ -126,30 +126,13 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.345197+00:00",
+      "collected_at": "2026-12-31T04:05:39.905892+00:00",
       "effective_weight": 0.88,
       "title_original": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "cross_check": 2
     }
   ],
   "top_bearish": [
-    {
-      "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
-      "url": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
-      "source": "CryptoSlate",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-31T02:40:28+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.2,
-      "freshness": 1.5,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.735932+00:00",
-      "effective_weight": 1.5,
-      "title_original": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
-      "cross_check": 1
-    },
     {
       "title": "Bittensor stops producing blocks amid suspected crypto exploit",
       "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -162,27 +145,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.244785+00:00",
+      "collected_at": "2026-12-31T04:05:39.780411+00:00",
       "effective_weight": 1.04,
       "title_original": "Bittensor stops producing blocks amid suspected crypto exploit",
       "cross_check": 1
     },
     {
-      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
+      "title": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+      "url": "https://cryptoslate.com/leveraged-funds-increased-their-net-bearish-xrp-exposure-to-nearly-46-million-tokens/",
+      "source": "CryptoSlate",
+      "source_weight": 1.0,
       "lang": "en",
-      "pub_date": "2026-12-30T03:58:16+00:00",
+      "pub_date": "2026-12-31T02:40:28+00:00",
       "sentiment": -1.0,
       "bull_weight": 0.0,
-      "bear_weight": 3.0,
-      "freshness": 0.8,
+      "bear_weight": 1.2,
+      "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.244854+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Coinbase confirms $87.5M loss from Christmas Day exploit",
-      "cross_check": 2
+      "collected_at": "2026-12-31T04:05:40.374674+00:00",
+      "effective_weight": 1.0,
+      "title_original": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
+      "cross_check": 1
     },
     {
       "title": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
@@ -196,7 +179,7 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:40.736136+00:00",
+      "collected_at": "2026-12-31T04:05:40.374768+00:00",
       "effective_weight": 1.0,
       "title_original": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
       "cross_check": 1
@@ -213,10 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T03:05:41.626993+00:00",
+      "collected_at": "2026-12-31T04:05:40.548974+00:00",
       "effective_weight": 1.0,
       "title_original": "Naver’s Big Crypto Ambition Hits a Wall as South Korea Rejects $11.3 Billion Dunamu Takeover",
       "cross_check": 1
+    },
+    {
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-30T16:36:58+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.5,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-31T04:05:39.905966+00:00",
+      "effective_weight": 0.88,
+      "title_original": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "cross_check": 3
     }
   ]
 }
