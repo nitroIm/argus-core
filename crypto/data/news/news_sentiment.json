@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T04:05:41.322893+00:00",
-  "total_news": 92,
+  "generated_at": "2026-12-31T05:05:52.465023+00:00",
+  "total_news": 90,
   "avg_sentiment": -0.166,
   "mood": "🔴 МЕДВЕЖЬЕ",
-  "bullish_count": 17,
-  "bearish_count": 30,
-  "neutral_count": 45,
+  "bullish_count": 16,
+  "bearish_count": 28,
+  "neutral_count": 46,
   "fake_count": 0,
   "cross_confirmed": 12,
   "by_source": {
@@ -20,19 +20,19 @@
       "bear": 5
     },
     "Bitcoin.com": {
-      "total": 10,
+      "total": 9,
       "bull": 3,
-      "bear": 3
+      "bear": 2
     },
     "CryptoSlate": {
       "total": 8,
-      "bull": 2,
+      "bull": 1,
       "bear": 3
     },
     "CryptoPotato": {
-      "total": 21,
+      "total": 20,
       "bull": 6,
-      "bear": 9
+      "bear": 8
     },
     "Bitcoinist": {
       "total": 6,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:39.780065+00:00",
+      "collected_at": "2026-12-31T05:05:50.996769+00:00",
       "effective_weight": 1.04,
       "title_original": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
       "cross_check": 1
@@ -75,26 +75,9 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:39.780379+00:00",
+      "collected_at": "2026-12-31T05:05:50.997287+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "cross_check": 1
-    },
-    {
-      "title": "Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound",
-      "url": "https://news.bitcoin.com/exchanges/coinbase-2026-highlights-stock-trading-700-job-cuts-719m-profit-rebound/",
-      "source": "Bitcoin.com",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-30T23:00:00+00:00",
-      "sentiment": 1.0,
-      "bull_weight": 1.0,
-      "bear_weight": 0.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:40.229762+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Coinbase’s 2026 Highlights: Stock Trading, 700 Job Cuts, and a $719M Profit Rebound",
       "cross_check": 1
     },
     {
@@ -109,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:41.289370+00:00",
+      "collected_at": "2026-12-31T05:05:52.408979+00:00",
       "effective_weight": 0.96,
       "title_original": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
       "cross_check": 2
@@ -126,10 +109,27 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:39.905892+00:00",
+      "collected_at": "2026-12-31T05:05:51.117915+00:00",
       "effective_weight": 0.88,
       "title_original": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "cross_check": 2
+    },
+    {
+      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+      "source": "Decrypt",
+      "source_weight": 1.1,
+      "lang": "en",
+      "pub_date": "2026-12-30T11:01:03+00:00",
+      "sentiment": 1.0,
+      "bull_weight": 1.2,
+      "bear_weight": 0.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-31T05:05:51.118065+00:00",
+      "effective_weight": 0.88,
+      "title_original": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+      "cross_check": 8
     }
   ],
   "top_bearish": [
@@ -145,7 +145,7 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:39.780411+00:00",
+      "collected_at": "2026-12-31T05:05:50.997346+00:00",
       "effective_weight": 1.04,
       "title_original": "Bittensor stops producing blocks amid suspected crypto exploit",
       "cross_check": 1
@@ -162,7 +162,7 @@
       "bear_weight": 1.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:40.374674+00:00",
+      "collected_at": "2026-12-31T05:05:51.573951+00:00",
       "effective_weight": 1.0,
       "title_original": "Leveraged funds increased their net bearish XRP exposure to nearly 46 million tokens",
       "cross_check": 1
@@ -179,26 +179,9 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:40.374768+00:00",
+      "collected_at": "2026-12-31T05:05:51.574094+00:00",
       "effective_weight": 1.0,
       "title_original": "Cardano’s Mithril budget drops tools that could turn an hour of operator setup into five minutes",
-      "cross_check": 1
-    },
-    {
-      "title": "Naver’s Big Crypto Ambition Hits a Wall as South Korea Rejects $11.3 Billion Dunamu Takeover",
-      "url": "https://cryptopotato.com/navers-big-crypto-ambition-hits-a-wall-as-south-korea-rejects-11-3-billion-dunamu-takeover/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2026-12-30T22:25:52+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.5,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:40.548974+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Naver’s Big Crypto Ambition Hits a Wall as South Korea Rejects $11.3 Billion Dunamu Takeover",
       "cross_check": 1
     },
     {
@@ -213,10 +196,27 @@
       "bear_weight": 1.5,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2026-12-31T04:05:39.905966+00:00",
+      "collected_at": "2026-12-31T05:05:51.117995+00:00",
       "effective_weight": 0.88,
       "title_original": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
       "cross_check": 3
+    },
+    {
+      "title": "Bitcoin Survives ‘Going to Zero’ Fears as Strategist Calls the Bottom",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-survives-going-to-zero-fears-as-strategist-calls-the-bottom/",
+      "source": "Bitcoin.com",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2026-12-30T13:00:00+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 1.2,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2026-12-31T05:05:51.449466+00:00",
+      "effective_weight": 0.8,
+      "title_original": "Bitcoin Survives ‘Going to Zero’ Fears as Strategist Calls the Bottom",
+      "cross_check": 1
     }
   ]
 }
