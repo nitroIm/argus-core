@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T11:05:37.064592+00:00",
+  "generated_at": "2027-01-01T12:05:37.451509+00:00",
   "total_news": 89,
-  "avg_sentiment": -0.274,
+  "avg_sentiment": -0.29,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 16,
   "bearish_count": 28,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.418658+00:00",
+      "collected_at": "2027-01-01T12:05:36.819467+00:00",
       "effective_weight": 1.0,
       "title_original": "XRP ETF investors face a cost that even a doubling in price cannot erase",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.418949+00:00",
+      "collected_at": "2027-01-01T12:05:36.819833+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin’s quantum upgrade could leave your coins exactly where they are",
       "cross_check": 2
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.419081+00:00",
+      "collected_at": "2027-01-01T12:05:36.819992+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin erases 74% of its New Year’s Eve rally with $50,000 barely holding",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.419144+00:00",
+      "collected_at": "2027-01-01T12:05:36.820069+00:00",
       "effective_weight": 0.8,
       "title_original": "Open interest in CME’s standard Bitcoin futures fell 7%. What did traders unwind?",
       "cross_check": 1
@@ -126,13 +126,30 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.517727+00:00",
+      "collected_at": "2027-01-01T12:05:36.899931+00:00",
       "effective_weight": 0.8,
       "title_original": "$68,600, $93,000, $100K: The Bitcoin Price Levels Bulls Need to Watch",
       "cross_check": 1
     }
   ],
   "top_bearish": [
+    {
+      "title": "Bitcoin (BTC) Price Predictions for 2027 Range From $10,000 to $140,000",
+      "url": "https://cryptopotato.com/bitcoin-btc-price-predictions-for-2027-range-from-10000-to-140000/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2027-01-01T11:22:46+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2027-01-01T12:05:36.899416+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin (BTC) Price Predictions for 2027 Range From $10,000 to $140,000",
+      "cross_check": 2
+    },
     {
       "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,7 +162,7 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.099371+00:00",
+      "collected_at": "2027-01-01T12:05:36.554631+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "cross_check": 2
@@ -162,7 +179,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.099436+00:00",
+      "collected_at": "2027-01-01T12:05:36.554715+00:00",
       "effective_weight": 1.04,
       "title_original": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
       "cross_check": 1
@@ -179,10 +196,10 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.517363+00:00",
+      "collected_at": "2027-01-01T12:05:36.899480+00:00",
       "effective_weight": 1.0,
       "title_original": "Top Ripple (XRP) Price Predictions for 2027",
-      "cross_check": 1
+      "cross_check": 2
     },
     {
       "title": "Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026",
@@ -196,26 +213,9 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.517472+00:00",
+      "collected_at": "2027-01-01T12:05:36.899611+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Breaks Its Historical Cycle With a Painful 43.6% Drop in 2026",
-      "cross_check": 1
-    },
-    {
-      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-      "source": "Decrypt",
-      "source_weight": 1.1,
-      "lang": "en",
-      "pub_date": "2026-12-31T16:01:03+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 3.2,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2027-01-01T11:05:36.151442+00:00",
-      "effective_weight": 0.88,
-      "title_original": "How AI and Quantum Fears Crashed Bitcoin in 2026",
       "cross_check": 1
     }
   ]
