@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T17:05:35.854167+00:00",
-  "total_news": 90,
-  "avg_sentiment": -0.436,
+  "generated_at": "2027-01-01T18:05:37.949077+00:00",
+  "total_news": 92,
+  "avg_sentiment": -0.474,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 12,
-  "bearish_count": 29,
-  "neutral_count": 49,
+  "bearish_count": 30,
+  "neutral_count": 50,
   "fake_count": 0,
-  "cross_confirmed": 11,
+  "cross_confirmed": 14,
   "by_source": {
     "Cointelegraph": {
       "total": 23,
@@ -15,7 +15,7 @@
       "bear": 7
     },
     "Decrypt": {
-      "total": 17,
+      "total": 18,
       "bull": 2,
       "bear": 5
     },
@@ -30,9 +30,9 @@
       "bear": 1
     },
     "CryptoPotato": {
-      "total": 22,
+      "total": 23,
       "bull": 5,
-      "bear": 10
+      "bear": 11
     },
     "Bitcoinist": {
       "total": 5,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:35.029902+00:00",
+      "collected_at": "2027-01-01T18:05:37.226597+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP ETF investors face a cost that even a doubling in price cannot erase",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:34.638764+00:00",
+      "collected_at": "2027-01-01T18:05:36.955042+00:00",
       "effective_weight": 0.65,
       "title_original": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:34.639266+00:00",
+      "collected_at": "2027-01-01T18:05:36.955446+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
       "cross_check": 2
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:35.819174+00:00",
+      "collected_at": "2027-01-01T18:05:37.900893+00:00",
       "effective_weight": 0.6,
       "title_original": "21Shares решила закрыть ETF на Ethereum, Solana и Dogecoin в США",
       "cross_check": 2
@@ -126,13 +126,47 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:34.728007+00:00",
+      "collected_at": "2027-01-01T18:05:37.014011+00:00",
       "effective_weight": 0.55,
       "title_original": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
       "cross_check": 2
     }
   ],
   "top_bearish": [
+    {
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "source_weight": 1.3,
+      "lang": "en",
+      "pub_date": "2027-01-01T17:13:39+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 0.8,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2027-01-01T18:05:36.954349+00:00",
+      "effective_weight": 1.95,
+      "title_original": "Where crypto’s biggest predictions went wrong in 2026",
+      "cross_check": 4
+    },
+    {
+      "title": "Bitcoin’s Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure",
+      "url": "https://cryptopotato.com/bitcoins-brutal-2026-a-year-of-heavy-losses-capital-flight-and-mining-pressure/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2027-01-01T17:33:46+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.8,
+      "freshness": 1.5,
+      "fake_score": 0.0,
+      "collected_at": "2027-01-01T18:05:37.316973+00:00",
+      "effective_weight": 1.5,
+      "title_original": "Bitcoin’s Brutal 2026: A Year of Heavy Losses, Capital Flight and Mining Pressure",
+      "cross_check": 1
+    },
     {
       "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
       "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -145,27 +179,10 @@
       "bear_weight": 1.0,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:34.638206+00:00",
+      "collected_at": "2027-01-01T18:05:36.954571+00:00",
       "effective_weight": 1.3,
       "title_original": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
       "cross_check": 1
-    },
-    {
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "source_weight": 1.3,
-      "lang": "en",
-      "pub_date": "2026-12-31T17:32:01+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 1.0,
-      "freshness": 0.8,
-      "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:34.638342+00:00",
-      "effective_weight": 1.04,
-      "title_original": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "cross_check": 2
     },
     {
       "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
@@ -179,10 +196,10 @@
       "bear_weight": 0.8,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:35.029861+00:00",
+      "collected_at": "2027-01-01T18:05:37.226545+00:00",
       "effective_weight": 1.0,
       "title_original": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
-      "cross_check": 4
+      "cross_check": 5
     },
     {
       "title": "Bitcoin Makes Negative History, Quantum Fears Fade, Strategy Stays Quiet: Weekly Crypto Recap",
@@ -196,26 +213,9 @@
       "bear_weight": 2.2,
       "freshness": 1.0,
       "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:35.140314+00:00",
+      "collected_at": "2027-01-01T18:05:37.317075+00:00",
       "effective_weight": 1.0,
       "title_original": "Bitcoin Makes Negative History, Quantum Fears Fade, Strategy Stays Quiet: Weekly Crypto Recap",
-      "cross_check": 3
-    },
-    {
-      "title": "Bitcoin (BTC) Price Predictions for 2027 Range From $10,000 to $140,000",
-      "url": "https://cryptopotato.com/bitcoin-btc-price-predictions-for-2027-range-from-10000-to-140000/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2027-01-01T11:22:46+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 0.8,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2027-01-01T17:05:35.140407+00:00",
-      "effective_weight": 1.0,
-      "title_original": "Bitcoin (BTC) Price Predictions for 2027 Range From $10,000 to $140,000",
       "cross_check": 3
     }
   ]
