@@ -4743,5 +4743,20 @@
       "volume",
       "rsi_low"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 49447.34,
+    "exit": 49071.98,
+    "pnl_pct": 0.56,
+    "pnl_usd": 0.5,
+    "reason": "TIME_EXIT_DAY",
+    "mode": "intraday",
+    "close_time": "2027-01-01T19:02:03.322143+00:00",
+    "balance_after": 90.47,
+    "active_signals": [
+      "macd",
+      "ema"
+    ]
   }
 ]
