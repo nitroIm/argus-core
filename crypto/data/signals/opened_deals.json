@@ -10,5 +10,19 @@
     "rsi_low"
   ],
   "swing": {},
-  "intraday": {}
+  "intraday": {
+    "type": "SHORT",
+    "entry": 49447.34,
+    "sl": 49843.16285714285,
+    "tp1": 48853.60571428571,
+    "tp2": 48457.782857142854,
+    "size_left_pct": 100,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "open_time": "2027-01-01T00:16:47.224490+00:00",
+    "active_signals": [
+      "macd",
+      "ema"
+    ]
+  }
 }
