@@ -22,21 +22,5 @@
     "active_signals": [
       "ml"
     ]
-  },
-  "intraday": {
-    "type": "SHORT",
-    "entry": 46834.52,
-    "sl": 47259.31571428571,
-    "tp1": 46197.326428571425,
-    "tp2": 45772.53071428571,
-    "size_left_pct": 100.0,
-    "tp1_hit": false,
-    "tp2_hit": false,
-    "open_time": "2027-01-02T01:02:26.388414+00:00",
-    "active_signals": [
-      "macd",
-      "ema",
-      "volume"
-    ]
   }
 }

@@ -4818,5 +4818,21 @@
       "ema",
       "volume"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 46834.52,
+    "exit": 47259.31571428571,
+    "pnl_pct": -1.11,
+    "pnl_usd": -1.0,
+    "reason": "STOP_LOSS",
+    "mode": "intraday",
+    "close_time": "2027-01-02T02:16:57.429074+00:00",
+    "balance_after": 89.74,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume"
+    ]
   }
 ]
