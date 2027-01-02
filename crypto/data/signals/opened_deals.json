@@ -15,12 +15,28 @@
     "sl": 46492.13214285715,
     "tp1": 47186.801785714284,
     "tp2": 47705.4,
-    "size_left_pct": 100,
+    "size_left_pct": 100.0,
     "tp1_hit": false,
     "tp2_hit": false,
     "open_time": "2027-01-02T14:32:00.512694+00:00",
     "active_signals": [
       "ml"
+    ]
+  },
+  "intraday": {
+    "type": "SHORT",
+    "entry": 46864.8,
+    "sl": 47142.667857142864,
+    "tp1": 46447.99821428571,
+    "tp2": 45927.504,
+    "size_left_pct": 100,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "open_time": "2027-01-02T14:47:07.699081+00:00",
+    "active_signals": [
+      "ema",
+      "volume",
+      "rsi_mid"
     ]
   }
 }
