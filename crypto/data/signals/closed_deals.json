@@ -4878,5 +4878,19 @@
       "macd",
       "ema"
     ]
+  },
+  {
+    "type": "LONG",
+    "entry": 46770.0,
+    "exit": 46492.13214285715,
+    "pnl_pct": -0.79,
+    "pnl_usd": -0.76,
+    "reason": "STOP_LOSS",
+    "mode": "swing",
+    "close_time": "2027-01-02T15:31:46.491672+00:00",
+    "balance_after": 94.67,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
