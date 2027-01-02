@@ -4772,5 +4772,35 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 47385.59,
+    "exit": 46821.68214285714,
+    "pnl_pct": 0.99,
+    "pnl_usd": 0.27,
+    "reason": "TAKE_PROFIT_1",
+    "mode": "intraday",
+    "close_time": "2027-01-02T00:31:56.839845+00:00",
+    "balance_after": 90.74,
+    "active_signals": [
+      "macd",
+      "ema",
+      "volume"
+    ]
+  },
+  {
+    "type": "LONG",
+    "entry": 47284.59,
+    "exit": 46905.70071428571,
+    "pnl_pct": -1.0,
+    "pnl_usd": -0.98,
+    "reason": "STOP_LOSS",
+    "mode": "swing",
+    "close_time": "2027-01-02T00:31:56.848013+00:00",
+    "balance_after": 96.51,
+    "active_signals": [
+      "ml"
+    ]
   }
 ]
