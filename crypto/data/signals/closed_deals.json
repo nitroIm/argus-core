@@ -4863,5 +4863,20 @@
     "active_signals": [
       "ml"
     ]
+  },
+  {
+    "type": "SHORT",
+    "entry": 47318.89,
+    "exit": 46840.26,
+    "pnl_pct": 0.81,
+    "pnl_usd": 0.51,
+    "reason": "TRAILING_STOP",
+    "mode": "intraday",
+    "close_time": "2027-01-02T14:32:00.504796+00:00",
+    "balance_after": 90.57,
+    "active_signals": [
+      "macd",
+      "ema"
+    ]
   }
 ]
