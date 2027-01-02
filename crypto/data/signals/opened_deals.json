@@ -15,7 +15,7 @@
     "sl": 47761.528571428564,
     "tp1": 46821.68214285714,
     "tp2": 46437.8782,
-    "size_left_pct": 100,
+    "size_left_pct": 100.0,
     "tp1_hit": false,
     "tp2_hit": false,
     "open_time": "2027-01-02T00:02:07.965039+00:00",
@@ -25,5 +25,18 @@
       "volume"
     ]
   },
-  "swing": {}
+  "swing": {
+    "type": "LONG",
+    "entry": 47284.59,
+    "sl": 46905.70071428571,
+    "tp1": 47852.92392857142,
+    "tp2": 48231.81321428571,
+    "size_left_pct": 100,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "open_time": "2027-01-02T00:16:45.922472+00:00",
+    "active_signals": [
+      "ml"
+    ]
+  }
 }
