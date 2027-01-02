@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T04:05:59.954296+00:00",
+  "generated_at": "2027-01-02T05:05:39.920772+00:00",
   "total_news": 92,
-  "avg_sentiment": -0.425,
+  "avg_sentiment": -0.415,
   "mood": "🔴 МЕДВЕЖЬЕ",
   "bullish_count": 13,
   "bearish_count": 31,
@@ -58,7 +58,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.381538+00:00",
+      "collected_at": "2027-01-02T05:05:38.959681+00:00",
       "effective_weight": 0.8,
       "title_original": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
       "cross_check": 1
@@ -75,7 +75,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.381768+00:00",
+      "collected_at": "2027-01-02T05:05:38.959951+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP ETF investors face a cost that even a doubling in price cannot erase",
       "cross_check": 1
@@ -92,7 +92,7 @@
       "bear_weight": 0.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.426667+00:00",
+      "collected_at": "2027-01-02T05:05:39.087391+00:00",
       "effective_weight": 0.8,
       "title_original": "XRP Ledger Gets Busier, But the Market Is Not Showing the Same Enthusiasm",
       "cross_check": 1
@@ -109,7 +109,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.097815+00:00",
+      "collected_at": "2027-01-02T05:05:38.563088+00:00",
       "effective_weight": 0.65,
       "title_original": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
       "cross_check": 1
@@ -126,7 +126,7 @@
       "bear_weight": 0.0,
       "freshness": 0.5,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.098164+00:00",
+      "collected_at": "2027-01-02T05:05:38.563499+00:00",
       "effective_weight": 0.65,
       "title_original": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
       "cross_check": 2
@@ -145,7 +145,7 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.097197+00:00",
+      "collected_at": "2027-01-02T05:05:38.562411+00:00",
       "effective_weight": 1.04,
       "title_original": "Where crypto’s biggest predictions went wrong in 2026",
       "cross_check": 2
@@ -162,26 +162,9 @@
       "bear_weight": 1.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.097417+00:00",
+      "collected_at": "2027-01-02T05:05:38.562635+00:00",
       "effective_weight": 1.04,
       "title_original": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "cross_check": 1
-    },
-    {
-      "title": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
-      "url": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
-      "source": "CryptoPotato",
-      "source_weight": 1.0,
-      "lang": "en",
-      "pub_date": "2027-01-01T22:23:11+00:00",
-      "sentiment": -1.0,
-      "bull_weight": 0.0,
-      "bear_weight": 4.0,
-      "freshness": 1.0,
-      "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.426566+00:00",
-      "effective_weight": 1.0,
-      "title_original": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
       "cross_check": 1
     },
     {
@@ -196,10 +179,27 @@
       "bear_weight": 0.8,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.381723+00:00",
+      "collected_at": "2027-01-02T05:05:38.959901+00:00",
       "effective_weight": 0.8,
       "title_original": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027",
       "cross_check": 5
+    },
+    {
+      "title": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
+      "url": "https://cryptopotato.com/decembers-crypto-losses-finally-slowed-but-the-industrys-security-nightmare-didnt/",
+      "source": "CryptoPotato",
+      "source_weight": 1.0,
+      "lang": "en",
+      "pub_date": "2027-01-01T22:23:11+00:00",
+      "sentiment": -1.0,
+      "bull_weight": 0.0,
+      "bear_weight": 4.0,
+      "freshness": 0.8,
+      "fake_score": 0.0,
+      "collected_at": "2027-01-02T05:05:39.087275+00:00",
+      "effective_weight": 0.8,
+      "title_original": "December’s Crypto Losses Finally Slowed, but The Industry’s Security Nightmare Didn’t",
+      "cross_check": 1
     },
     {
       "title": "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
@@ -213,7 +213,7 @@
       "bear_weight": 3.0,
       "freshness": 0.8,
       "fake_score": 0.0,
-      "collected_at": "2027-01-02T04:05:59.426621+00:00",
+      "collected_at": "2027-01-02T05:05:39.087338+00:00",
       "effective_weight": 0.8,
       "title_original": "Bitcoin Crashes Below $48K, Wiping Out $150M in Longs as US-Iran Tensions Escalate",
       "cross_check": 1
